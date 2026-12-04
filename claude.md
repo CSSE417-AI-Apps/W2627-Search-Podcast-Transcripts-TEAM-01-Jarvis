@@ -1,8 +1,50 @@
-
-```
 # W2627-Search-Podcast-Transcripts-TEAM-01-Jarvis
 
-A  Project to enable users to use a web app to search through trasncripts associated with  podcasts. 
+A web app that lets users search podcast transcripts with semantic search. It will be deployed with Firebase Hosting. Later it will use Firestore vector search (with Vertex AI), but not at first.
+
+## Project plan
+
+We build in phases. Each phase gets its own folder.
+
+### Phase 0: Command-line search
+
+- **Folder:** `Phase_0_command_line_search`
+- **Goal:** Search a local vector database from the command line, for example `python search "power usage"`.
+- **Pipeline:** starts with `s1_discovery.py` and uses OpenAI Whisper for transcription. The steps are:
+  1. Discovery: find the podcast's episodes
+  2. Download the audio
+  3. Transcribe it
+  4. Chunk the transcripts
+  5. Index the chunks into a vector database (ChromaDB)
+- **Search:** a separate script that queries the ChromaDB index.
+
+Data layout:
+
+```
+data/
+  podcasts.json
+  {podcast_slug}/
+    episodes.json
+    audio/
+    raw_transcripts/
+    transcripts/
+    chunks/
+      500/
+      1000/
+  chromadb/
+```
+
+### Phase 1: Local web app with generated answers
+
+- **Folder:** `Phase_1_local_flask_app`
+- **Stack:** Flask, ChromaDB, Gemini
+- **Starting podcast:** Story@Rose (slug `story_at_rose`)
+
+### Phase 2: Deployed version of Phase 1
+
+- **Folder:** `Phase_2_deployed_app`
+
+### Phase 3: Production AI app with an automated pipeline
 
 ## Who you're working with 
 
@@ -31,4 +73,3 @@ I'm a student in CSSE 417 (Designing and Building AI Systems) at Rose-Hulman, wo
 - Read-only git commands (`status`, `diff`, `log`, `fetch`) are fine.
 - You may resolve merge conflicts by editing the conflicted files. If you start a merge yourself, use `git merge --no-commit` so a human makes the merge commit.
 - When asked to review a pull request, write the review comments in chat for a human to edit and post. Do not post them.
-```
