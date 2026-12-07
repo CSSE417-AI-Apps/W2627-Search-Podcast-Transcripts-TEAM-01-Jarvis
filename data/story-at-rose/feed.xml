@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0" xmlns:anchor="https://anchor.fm/xmlns" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:psc="http://podlove.org/simple-chapters">
+	<channel>
+		<title><![CDATA[Story@Rose]]></title>
+		<description><![CDATA[Story@Rose is a Rose-Hulman project dedicated to using the power of story to help people better understand themselves, build empathy for others’ perspectives, and positively influence the world around them. We all have narratives we tell about ourselves – some good, some bad – and college is a key time in people’s lives when they develop these narratives. This podcast will get you thinking about your own narrative as you hear from Rose-Hulman students telling stories about everything from their biggest success or failure to a key mentor in their lives to how they got interested in STEM.]]></description>
+		<link>https://www.rose-hulman.edu/storyatrose</link>
+		<generator>Anchor Podcasts</generator>
+		<lastBuildDate>Wed, 02 Dec 2026 17:14:12 GMT</lastBuildDate>
+		<atom:link href="https://anchor.fm/s/f5d67838/podcast/rss" rel="self" type="application/rss+xml"/>
+		<author><![CDATA[storyatrose]]></author>
+		<copyright><![CDATA[storyatrose]]></copyright>
+		<language><![CDATA[en-us]]></language>
+		<atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
+		<itunes:author>storyatrose</itunes:author>
+		<itunes:summary>Story@Rose is a Rose-Hulman project dedicated to using the power of story to help people better understand themselves, build empathy for others’ perspectives, and positively influence the world around them. We all have narratives we tell about ourselves – some good, some bad – and college is a key time in people’s lives when they develop these narratives. This podcast will get you thinking about your own narrative as you hear from Rose-Hulman students telling stories about everything from their biggest success or failure to a key mentor in their lives to how they got interested in STEM.</itunes:summary>
+		<itunes:type>episodic</itunes:type>
+		<itunes:owner>
+			<itunes:name>storyatrose</itunes:name>
+			<itunes:email>storyatrose@gmail.com</itunes:email>
+		</itunes:owner>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:category text="Education"/>
+		<itunes:image href="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41144734/41144734-1714999708007-8df467f358f07.jpg"/>
+		<item>
+			<title><![CDATA[The Pathway to STEM]]></title>
+			<description><![CDATA[<p>In this episode of <em>Stories@Rose</em>, we explore the pathway to STEM and the experiences that inspire students to pursue science, technology, engineering, and math. Through personal stories and insights, hear how curiosity, challenges, and opportunities shape the journey toward a future in STEM fields.</p>
+]]></description>
+			<link>https://podcasters.spotify.com/pod/show/storyatrose/episodes/The-Pathway-to-STEM-e37bs9i</link>
+			<guid isPermaLink="false">bf993988-e116-45fe-8234-8ce9c0154080</guid>
+			<dc:creator><![CDATA[storyatrose]]></dc:creator>
+			<pubDate>Tue, 26 Aug 2025 19:14:31 GMT</pubDate>
+			<enclosure url="https://anchor.fm/s/f5d67838/podcast/play/107392754/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-7-26%2Feba46e78-b732-0eae-651b-ee43baef3378.m4a" length="21763009" type="audio/x-m4a"/>
+			<itunes:summary>&lt;p&gt;In this episode of &lt;em&gt;Stories@Rose&lt;/em&gt;, we explore the pathway to STEM and the experiences that inspire students to pursue science, technology, engineering, and math. Through personal stories and insights, hear how curiosity, challenges, and opportunities shape the journey toward a future in STEM fields.&lt;/p&gt;
+</itunes:summary>
+			<itunes:explicit>false</itunes:explicit>
+			<itunes:duration>00:14:57</itunes:duration>
+			<itunes:image href="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41144734/41144734-1714999708007-8df467f358f07.jpg"/>
+			<itunes:season>2</itunes:season>
+			<itunes:episode>1</itunes:episode>
+			<itunes:episodeType>full</itunes:episodeType>
+		</item>
+		<item>
+			<title><![CDATA[The Ones Who Love Us Most]]></title>
+			<description><![CDATA[<p>Those who love us most may be our parents, siblings, family—biological or not.  Those who love us most help us in ways we don’t always understand or appreciate right away.  But their impact on our lives is without question.  Those who love us most know that we can and will achieve what we work towards in one way or another.  We can count on those who love us most to be with us always.</p>
+]]></description>
+			<link>https://podcasters.spotify.com/pod/show/storyatrose/episodes/The-Ones-Who-Love-Us-Most-e2q9vg7</link>
+			<guid isPermaLink="false">0aa02473-28c5-43c0-a67d-a1ed835d9d08</guid>
+			<dc:creator><![CDATA[storyatrose]]></dc:creator>
+			<pubDate>Tue, 29 Oct 2024 16:46:59 GMT</pubDate>
+			<enclosure url="https://anchor.fm/s/f5d67838/podcast/play/93699015/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-9-29%2Fbf0bba69-2044-d4dd-53ec-3b61425aa9b9.mp3" length="22938771" type="audio/mpeg"/>
+			<itunes:summary>&lt;p&gt;Those who love us most may be our parents, siblings, family—biological or not.  Those who love us most help us in ways we don’t always understand or appreciate right away.  But their impact on our lives is without question.  Those who love us most know that we can and will achieve what we work towards in one way or another.  We can count on those who love us most to be with us always.&lt;/p&gt;
+</itunes:summary>
+			<itunes:explicit>false</itunes:explicit>
+			<itunes:duration>00:15:55</itunes:duration>
+			<itunes:image href="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41144734/41144734-1714999708007-8df467f358f07.jpg"/>
+			<itunes:season>1</itunes:season>
+			<itunes:episode>3</itunes:episode>
+			<itunes:episodeType>full</itunes:episodeType>
+		</item>
+		<item>
+			<title><![CDATA[Mentorship]]></title>
+			<description><![CDATA[<p>A mentor is a “push in the right direction”.  We are all the constructs of those around us who push us to be better versions of ourselves.  Mentors help us see what we perhaps can’t envision about ourselves, for ourselves.  Mentors range from family and friends to teachers and coaches.  This episode highlights two students’ stories of mentors who helped them become who they are today.  These stories are a good reminder to seek to authentically learn from, and give back to, those around us.  As you listen, you may wish to consider who has supported you in doing what you do and in being who you are, today.</p>
+]]></description>
+			<link>https://podcasters.spotify.com/pod/show/storyatrose/episodes/Mentorship-e2oh8gt</link>
+			<guid isPermaLink="false">e41c53a4-dac7-4435-9a30-cadad0eecd3c</guid>
+			<dc:creator><![CDATA[storyatrose]]></dc:creator>
+			<pubDate>Tue, 17 Sep 2024 19:39:27 GMT</pubDate>
+			<enclosure url="https://anchor.fm/s/f5d67838/podcast/play/91840477/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-8-17%2F0858d8be-6da4-a0d2-14e5-3722ad513ea5.mp3" length="36527042" type="audio/mpeg"/>
+			<itunes:summary>&lt;p&gt;A mentor is a “push in the right direction”.  We are all the constructs of those around us who push us to be better versions of ourselves.  Mentors help us see what we perhaps can’t envision about ourselves, for ourselves.  Mentors range from family and friends to teachers and coaches.  This episode highlights two students’ stories of mentors who helped them become who they are today.  These stories are a good reminder to seek to authentically learn from, and give back to, those around us.  As you listen, you may wish to consider who has supported you in doing what you do and in being who you are, today.&lt;/p&gt;
+</itunes:summary>
+			<itunes:explicit>false</itunes:explicit>
+			<itunes:duration>00:25:21</itunes:duration>
+			<itunes:image href="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41144734/41144734-1714999708007-8df467f358f07.jpg"/>
+			<itunes:season>1</itunes:season>
+			<itunes:episode>2</itunes:episode>
+			<itunes:episodeType>full</itunes:episodeType>
+		</item>
+		<item>
+			<title><![CDATA[Overcoming Failure]]></title>
+			<description><![CDATA[<p>Things don&#39;t always go as well as we want them to go. In our first episode of Story@Rose, three Rose-Hulman Institute of Technology students tell their stories of failure. Harper Clementz, Brianna Camero-Sulak, and Christian Meyer share how they failed, how they overcame, and what they took away from the experience. From a soggy birthday to standing up for yourself to climbing mountains on and off the football field, we invite you to listen to these great stories from Rose-Hulman students. You can learn more about the story at Rose project at rose-hulman.edu/storyatrose. If you are a student at Rose-Hulman and interested in telling your story, We want to hear from you! Learn how you can tell your 5 to 10 minute story at rose-hulman.edu/storyatrose. Credits: </p>
+<p>Story@Rose Team: Michelle Marincel Payne, Julia Williams, Ben Jelen, and Brian Boswell </p>
+<p>Storytellers: Harper Clementz, Brianna Camero-Sulak, and Christian Meyer </p>
+<p>Voiced by: Brian Boswell </p>
+<p>Compiled and Edited by: Brian Boswell </p>
+<p>Produced by: Michelle Marincel Payne, Julia Williams, and Ben Jelen </p>
+<p>Supported by the Kern Entrepreneurial Engineering Network (KEEN), the Rose-Hulman Office of Communications and Marketing, and the Rose-Hulman Office of Learning and Technology. </p>
+]]></description>
+			<link>https://podcasters.spotify.com/pod/show/storyatrose/episodes/Overcoming-Failure-e2jae7d</link>
+			<guid isPermaLink="false">273b467e-7a39-4744-9038-418e6ffa2f3d</guid>
+			<dc:creator><![CDATA[storyatrose]]></dc:creator>
+			<pubDate>Mon, 06 May 2024 20:24:55 GMT</pubDate>
+			<enclosure url="https://anchor.fm/s/f5d67838/podcast/play/86374061/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-4-10%2Ffe0e06aa-6904-e06d-935b-43450719cc77.mp3" length="27574983" type="audio/mpeg"/>
+			<itunes:summary>&lt;p&gt;Things don&amp;#39;t always go as well as we want them to go. In our first episode of Story@Rose, three Rose-Hulman Institute of Technology students tell their stories of failure. Harper Clementz, Brianna Camero-Sulak, and Christian Meyer share how they failed, how they overcame, and what they took away from the experience. From a soggy birthday to standing up for yourself to climbing mountains on and off the football field, we invite you to listen to these great stories from Rose-Hulman students. You can learn more about the story at Rose project at rose-hulman.edu/storyatrose. If you are a student at Rose-Hulman and interested in telling your story, We want to hear from you! Learn how you can tell your 5 to 10 minute story at rose-hulman.edu/storyatrose. Credits: &lt;/p&gt;
+&lt;p&gt;Story@Rose Team: Michelle Marincel Payne, Julia Williams, Ben Jelen, and Brian Boswell &lt;/p&gt;
+&lt;p&gt;Storytellers: Harper Clementz, Brianna Camero-Sulak, and Christian Meyer &lt;/p&gt;
+&lt;p&gt;Voiced by: Brian Boswell &lt;/p&gt;
+&lt;p&gt;Compiled and Edited by: Brian Boswell &lt;/p&gt;
+&lt;p&gt;Produced by: Michelle Marincel Payne, Julia Williams, and Ben Jelen &lt;/p&gt;
+&lt;p&gt;Supported by the Kern Entrepreneurial Engineering Network (KEEN), the Rose-Hulman Office of Communications and Marketing, and the Rose-Hulman Office of Learning and Technology. &lt;/p&gt;
+</itunes:summary>
+			<itunes:explicit>false</itunes:explicit>
+			<itunes:duration>00:19:08</itunes:duration>
+			<itunes:image href="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41144734/41144734-1714999708007-8df467f358f07.jpg"/>
+			<itunes:season>1</itunes:season>
+			<itunes:episode>1</itunes:episode>
+			<itunes:episodeType>full</itunes:episodeType>
+		</item>
+	</channel>
+</rss>
