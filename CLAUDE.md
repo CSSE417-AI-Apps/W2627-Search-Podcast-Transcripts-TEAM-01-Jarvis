@@ -15,42 +15,46 @@ ChromaDB is the vector database for Phases 0–1. Firestore vector search comes 
 
 Each phase folder stands alone: no shared module across phases, so some duplication is fine. Phase-specific notes go in a `CLAUDE.md` inside that phase's folder; read it before working on that phase.
 
-**Podcasts:** start with Story@Rose (`story-at-rose`), then add more. The target is 2+ podcasts and 200+ episodes with timestamped text. Check each feed for `<podcast:transcript type="text/vtt">` before transcribing anything.
+**Podcasts:** we started with Story@Rose (`story-at-rose`). Suggested next: RosePod: Classes to Careers, Tech Won't Save Us (has VTT transcripts, so it tests the VTT path), The Weekly Show with Jon Stewart, and Good Hang with Amy Poehler. The target is 2+ podcasts and 200+ episodes with timestamped text. Check each feed for `<podcast:transcript type="text/vtt">` before transcribing anything.
 
-## Names (slugs)
+Read [docs/decisions.md](docs/decisions.md) for why past choices were made. Add new decisions at the bottom.
 
-Every podcast and episode is named by a slug made from its title, and slugs are the folder and file names.
+## Folder and file names
 
-- Lowercase ASCII letters and numbers only (accents become plain letters), with hyphens between words. Apostrophes, straight or curly (`’`), are dropped. For example, `#142: AI & You — Part 2!` → `142-ai-you-part-2`.
-- At most 60 characters, cut at exactly 60 even mid-word (with no trailing hyphen).
-- **Podcast slugs** live in `podcasts.json` and can be edited by hand before anything runs.
-- **Episode slugs are given once and never recomputed.** `episodes.json` stores each episode's RSS `guid` next to its slug. Later runs match by `guid` and reuse the saved slug, even if the title changes. If two episodes get the same slug, number them by date: the oldest keeps the plain slug, then `-2`, `-3` and so on.
+- **Podcast folders** are named by the podcast's `folder_name` in `podcasts.json`: a short slug of its title (lowercase, hyphens between words, e.g. `tech-wont-save-us`). Edit it by hand if you like.
+- **Episode files** are named by the episode's `filename` in `episodes.json`: a 16-character hex hash of its RSS `guid` (`hashlib.blake2b(guid.encode("utf-8"), digest_size=8).hexdigest()`), with no extension. Each stage adds its own extension. The guid never changes, so neither does the filename, and no saved state is needed.
+- Use `hashlib`, never Python's built-in `hash()`, which is randomized each time Python starts.
+- An episode with a missing or duplicate guid is skipped (with a warning), since its filename wouldn't be unique.
+- To find which episode a file is, look up its `filename` in `episodes.json`.
 
 ## Data layout (Phases 0–1)
 
 ```
 data/
-  podcasts.json                          hand-written: slug, title, feed URL, enabled     [committed]
-  {podcast}/show.json                    show info and cover art                          [committed]
-  {podcast}/episodes.json                s1: every episode, oldest first                  [committed]
-  {podcast}/raw_transcripts/{slug}.vtt   s2: the feed's VTT, as published                 [gitignored]
-  {podcast}/audio/{slug}.mp3|.m4a        s2: only when there's no VTT                     [gitignored]
-  {podcast}/transcripts/{slug}.json      s3: {slug, source, segments[]}                   [committed]
-  {podcast}/chunks/{size}/{slug}.json    s4: sizes 500 and 1000                           [gitignored]
-  chromadb/                              s5: one collection per size, `chunks_{size}`     [gitignored]
-  logs/                                  long runs                                        [gitignored]
+  podcasts.json                                  hand-written: folder_name, title, feed_url       [committed]
+  {folder_name}/feed.xml                         s1: the RSS feed, exact bytes as downloaded       [committed]
+  {folder_name}/show.json                        s1: title, image, link, author, description       [committed]
+  {folder_name}/episodes.json                    s1: every episode, oldest first                   [committed]
+  {folder_name}/raw_transcripts/{filename}.vtt   s2: the feed's VTT, as published                  [gitignored]
+  {folder_name}/audio/{filename}.mp3|.m4a        s2: only when there's no VTT                      [gitignored]
+  {folder_name}/transcripts/{filename}.json      s3: {filename, source, segments[]}                [committed]
+  {folder_name}/chunks/{size}/{filename}.json    s4: sizes 500 and 1000                            [gitignored]
+  chromadb/                                      s5: one collection per size, `chunks_{size}`      [gitignored]
+  logs/                                          long runs                                         [gitignored]
 ```
 
-Episode fields in `episodes.json`: `guid, slug, title, date` (ISO 8601), `description` (plain text), `audio_url, audio_type, duration_seconds, vtt_url` (null if none).
+Episode fields in `episodes.json`: `guid, filename, title, date` (ISO 8601), `description` (plain text), `audio_url, audio_type, duration_seconds, vtt_url` (null if none).
+
+`feed.xml` is committed so `git diff` shows what changed in a feed and teammates parse identical input.
 
 Rule of thumb: commit what's slow to make (transcripts: Whisper takes hours), ignore what's big (audio, ChromaDB) or quick to rebuild (VTTs, chunks). Never commit audio, chunks or ChromaDB.
 
 ## Pipeline conventions
 
 - One script per stage (`s1_discover.py` … `s6_search.py`). **Run every script from the repo root** by path, e.g. `python phase_0_command_line_search/s4_chunk.py`, so the VS Code Run button works and `data/...` paths are relative to the repo root.
-- A stage reads the previous stage's folder and writes its own. It **skips finished work**, so a crash costs nothing. Support `--limit N`, `--force` and `--podcast`.
+- A stage reads the previous stage's folder and writes its own. It **skips finished work**, so a crash costs nothing. Support `--limit N`, `--force` and `--podcast FOLDER_NAME` where they make sense.
 - Downloads stream to `{file}.part` and are renamed only when complete.
-- Chunk IDs are `{podcast}/{slug}/{NNN}` and must be identical on rebuild.
+- Chunk IDs are `{folder_name}/{filename}/{NNN}` and must be identical on rebuild.
 - Keep timestamps through every stage. Chunks group **whole segments** (never split one), so `start`/`end` are exact.
 - Chunk sizes are in **characters**, not tokens: 500 (100 overlap) and 1000 (150 overlap).
 - Every transcript starts with header segments (`Podcast episode title: …`, `Podcast episode description: …`, speaker `Episode info`, `start = end = 0`). Downstream stages treat them as ordinary transcript.
@@ -90,7 +94,8 @@ We're instructors building the reference solution. Skip the tutoring; be a capab
 
 ## Code style
 
-- Every Python script has a `main()` function and ends with `if __name__ == "__main__": main()`. Helper functions get short docstrings. Use this layout unless there's a good reason not to.
+- Suggested layout: the main function first, then helper functions, each with a short docstring, then `if __name__ == "__main__":` at the bottom calling it.
+- A script with separate steps can call one function per step instead of a single `main()` (e.g. `s1_discover.py` calls `fetch_feeds()` then `parse_feeds()`), so a step can be commented out.
 
 ## Git rules (CSSE 417)
 
