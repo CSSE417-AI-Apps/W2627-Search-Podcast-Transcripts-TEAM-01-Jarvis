@@ -14,3 +14,4 @@ Choices a teammate might otherwise undo, and why. Add new ones at the bottom.
 - **Gemini is a "librarian":** it points listeners to where to listen, not what the answer is.
 - **Whisper is `faster-whisper`** with `large-v3-turbo`, and only runs when a feed has no VTT.
 - **Chunks are 500 characters (100 overlap) and 1000 (150 overlap).** Characters, not tokens. Both sizes are indexed so we can compare them.
+- **`show.json` has `title`, `image`, `link` and `description`, with no `author`.** A missing tag is stored as `null`, so every file has the same keys.

@@ -33,7 +33,7 @@ Read [docs/decisions.md](docs/decisions.md) for why past choices were made. Add 
 data/
   podcasts.json                                  hand-written: folder_name, title, feed_url       [committed]
   {folder_name}/feed.xml                         s1: the RSS feed, exact bytes as downloaded       [committed]
-  {folder_name}/show.json                        s1: title, image, link, author, description       [committed]
+  {folder_name}/show.json                        s1: title, image, link, description               [committed]
   {folder_name}/episodes.json                    s1: every episode, oldest first                   [committed]
   {folder_name}/raw_transcripts/{filename}.vtt   s2: the feed's VTT, as published                  [gitignored]
   {folder_name}/audio/{filename}.mp3|.m4a        s2: only when there's no VTT                      [gitignored]
