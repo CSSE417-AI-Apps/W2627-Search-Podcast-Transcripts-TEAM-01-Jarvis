@@ -7,7 +7,7 @@
   <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" xmlns="http://www.w3.org/2005/Atom" />
   <title>Tech Won&#39;t Save Us</title>
 
-  <lastBuildDate>Thu, 03 Dec 2026 03:00:02 -0500</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 03:00:01 -0500</lastBuildDate>
   <link>https://techwontsave.us/</link>
   <language>en-us</language>
   <copyright>© 2026 Tech Won&#39;t Save Us</copyright>
@@ -43,6 +43,26 @@
     <itunes:category text="Books" />
   </itunes:category>
   <podcast:person role="host" href="https://parismarx.com" img="https://storage.buzzsprout.com/kylj0f4w6918cp8ot7mu0dsi55a4">Paris Marx</podcast:person>
+  <item>
+    <itunes:title>Why the Internet Feels Like It’s Falling Apart w/ Tim Maughan</itunes:title>
+    <title>Why the Internet Feels Like It’s Falling Apart w/ Tim Maughan</title>
+    <itunes:summary><![CDATA[Microsoft is going down, governments are getting hacked, flights across the United States are being grounded. What’s going on? Tim Maughan joins Paris Marx to discuss how these crashes are not the work of some rogue AI, but the result of decades of centralizing digital services and a more recent loss of institutional knowledge through mass layoffs that creates weak infrastructure at a time when hostile tools are easier to access than ever. Tim Maughan is the author of Infinite Detail. The pod...]]></itunes:summary>
+    <description><![CDATA[<p>Microsoft is going down, governments are getting hacked, flights across the United States are being grounded. What’s going on? Tim Maughan joins Paris Marx to discuss how these crashes are not the work of some rogue AI, but the result of decades of centralizing digital services and a more recent loss of institutional knowledge through mass layoffs that creates weak infrastructure at a time when hostile tools are easier to access than ever.</p><p>Tim Maughan is the author of <a href='https://bookshop.org/a/18331/9780374175412'><em>Infinite Detail</em></a>.</p><p>The podcast is made in partnership with <em>The Nation</em>. Production is by Kyla Hewson. Support the show on <a href='https://www.patreon.com/techwontsaveus'>Patreon</a>.</p><p>Also mentioned in this episode:</p><ul><li>Submit your mailbag question at mailbag [at] techwontsave [dot] us</li><li>Order your copy of Paris&apos; book at <a href='http://hyperscalebook.com/'>hyperscalebook.com</a>.</li><li>Find more of <a href='https://www.timmaughanbooks.com/'>Tim’s writing</a> on his website.</li><li>Forbes has put together a list of <a href='https://forbesmiddleeast.com/innovation/technology/when-the-digital-world-goes-dark-major-tech-outages-of-2026'>notable internet outages</a> this year.</li><li>Here’s a list of some of the larger <a href='https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-2026-tracking-the-job-losses-across-amazon-intel-disney-microsoft-apple-meta-and-others-131118570.html'>tech layoffs</a> in 2026.</li></ul><p><a rel="payment" href="https://patreon.com/techwontsaveus">Support the show</a></p>]]></description>
+    <content:encoded><![CDATA[<p>Microsoft is going down, governments are getting hacked, flights across the United States are being grounded. What’s going on? Tim Maughan joins Paris Marx to discuss how these crashes are not the work of some rogue AI, but the result of decades of centralizing digital services and a more recent loss of institutional knowledge through mass layoffs that creates weak infrastructure at a time when hostile tools are easier to access than ever.</p><p>Tim Maughan is the author of <a href='https://bookshop.org/a/18331/9780374175412'><em>Infinite Detail</em></a>.</p><p>The podcast is made in partnership with <em>The Nation</em>. Production is by Kyla Hewson. Support the show on <a href='https://www.patreon.com/techwontsaveus'>Patreon</a>.</p><p>Also mentioned in this episode:</p><ul><li>Submit your mailbag question at mailbag [at] techwontsave [dot] us</li><li>Order your copy of Paris&apos; book at <a href='http://hyperscalebook.com/'>hyperscalebook.com</a>.</li><li>Find more of <a href='https://www.timmaughanbooks.com/'>Tim’s writing</a> on his website.</li><li>Forbes has put together a list of <a href='https://forbesmiddleeast.com/innovation/technology/when-the-digital-world-goes-dark-major-tech-outages-of-2026'>notable internet outages</a> this year.</li><li>Here’s a list of some of the larger <a href='https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-2026-tracking-the-job-losses-across-amazon-intel-disney-microsoft-apple-meta-and-others-131118570.html'>tech layoffs</a> in 2026.</li></ul><p><a rel="payment" href="https://patreon.com/techwontsaveus">Support the show</a></p>]]></content:encoded>
+    <enclosure url="https://pscrb.fm/rss/p/www.buzzsprout.com/1004689/episodes/20244999-why-the-internet-feels-like-it-s-falling-apart-w-tim-maughan.mp3" length="52550339" type="audio/mpeg" />
+    <itunes:author>Paris Marx; Tim Maughan</itunes:author>
+    <guid isPermaLink="false">Buzzsprout-20244999</guid>
+    <pubDate>Thu, 10 Dec 2026 03:00:00 -0500</pubDate>
+    <podcast:transcript url="https://www.buzzsprout.com/1004689/20244999/transcript" type="text/html" />
+    <podcast:transcript url="https://www.buzzsprout.com/1004689/20244999/transcript.json" type="application/json" />
+    <podcast:transcript url="https://www.buzzsprout.com/1004689/20244999/transcript.srt" type="application/x-subrip" />
+    <podcast:transcript url="https://www.buzzsprout.com/1004689/20244999/transcript.vtt" type="text/vtt" />
+    <itunes:duration>4239</itunes:duration>
+    <itunes:keywords>microsoft, hacking, cloud, openai, ai agents, rogue ai, chatbot, system outages, vibe coding, artificial intelligence</itunes:keywords>
+    <itunes:episode>358</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <itunes:title>Elon Musk’s Autopilot Put Profit Before Safety w/ Ed Niedermeyer</itunes:title>
     <title>Elon Musk’s Autopilot Put Profit Before Safety w/ Ed Niedermeyer</title>

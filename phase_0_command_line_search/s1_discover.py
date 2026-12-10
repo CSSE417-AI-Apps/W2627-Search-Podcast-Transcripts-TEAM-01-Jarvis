@@ -1,4 +1,7 @@
-"""Stage 1: download each podcast's RSS feed and save it as data/{folder_name}/feed.xml.
+"""Stage 1: download each podcast's RSS feed, then parse it into show.json and episodes.json.
+
+For each podcast in data/podcasts.json, writes data/{folder_name}/feed.xml (the server's
+exact bytes), show.json and episodes.json.
 
 Run from the repo root:
     python phase_0_command_line_search/s1_discover.py
@@ -31,7 +34,7 @@ NAMESPACES = {
 
 def main():
     """Run each step for every podcast in podcasts.json."""
-    # fetch_feeds()  # uncomment to re-download every feed.xml
+    fetch_feeds()  # comment out to re-parse the saved feed.xml files without downloading
     parse_feeds()
 
 

@@ -8,7 +8,7 @@
     <copyright></copyright>
     <description>On Mondays, Jon Stewart hosts The Daily Show, but on Wednesdays, he's back in your ears with The Weekly Show -- a podcast featuring in-depth conversations with a range of special guests. From experts and advocates, to stakeholders and thought leaders, we discuss the challenges, changes, and ideas that are shaping our world.</description>
     <image>
-      <url>https://megaphone-images.spotifycdn.com/podcasts/7ead1b94-1938-11ef-8fb8-c377abd83739/image/e02a906c269a651a42d3d01518995631.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress</url>
+      <url>https://megaphone-images.spotifycdn.com/podcasts/7ead1b94-1938-11ef-8fb8-c377abd83739/image/e02a906c269a651a42d3d01518995631.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress</url>
       <title>The Weekly Show with Jon Stewart</title>
       <link>https://art19.com/shows/jon-stewart</link>
     </image>
@@ -24,13 +24,146 @@
       <itunes:name>Comedy Central</itunes:name>
       <itunes:email>podcasts@qcodemedia.com</itunes:email>
     </itunes:owner>
-    <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/7ead1b94-1938-11ef-8fb8-c377abd83739/image/e02a906c269a651a42d3d01518995631.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"/>
+    <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/7ead1b94-1938-11ef-8fb8-c377abd83739/image/e02a906c269a651a42d3d01518995631.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"/>
     <itunes:category text="Comedy">
     </itunes:category>
     <itunes:category text="News">
       <itunes:category text="News Commentary"/>
       <itunes:category text="Politics"/>
     </itunes:category>
+    <item>
+      <title>Straight from the Source with Kaitlan Collins</title>
+      <description>As 2026 draws to a close, Jon is joined by CNN’s Kaitlan Collins, chief White House correspondent and anchor of “The Source.” Together, they discuss her path to covering the presidency, her reporting on this year’s top stories, and what to watch in the months ahead as the new Congress is seated and the 2028 campaign begins to take shape. Plus, Jon answers listeners’ questions about Trump ending the War on Christmas, Prince William or Prince Harry, and will we make it to 2028?!
+
+This episode is sponsored by:
+
+GROUND NEWS - Go to https://ground.news/js to see all sides of every story. Subscribe for 40% off the Vantage Subscription only for a limited time through https://ground.news/js.
+
+AURA FRAMES - Additional $5 off at https://auraframes.com/pdp/TWS promo code TWS.
+
+UPWORK - Visit https://Upwork.com/TWS right now and post your job for free.
+
+MINT MOBILE - Head to https://mintmobile.com/tws to get your new wireless plan for 15 bucks a month.
+
+QUINCE - Head to https://Quince.com/tws for free shipping on your order and 365-day returns. Now available in Canada and the UK, too.
+
+Follow The Weekly Show with Jon Stewart on social media for more:&amp;nbsp;
+
+&gt; YouTube: https://www.youtube.com/@weeklyshowpodcast 
+
+&gt; Instagram: https://www.instagram.com/weeklyshowpodcast
+
+&gt; TikTok: https://tiktok.com/@weeklyshowpodcast&amp;nbsp;
+
+&gt; X: https://x.com/weeklyshowpod&amp;nbsp;&amp;nbsp;
+
+&gt; BlueSky: https://bsky.app/profile/theweeklyshowpodcast.com
+
+Host/Executive Producer – Jon Stewart
+
+Executive Producer – James Dixon
+
+Executive Producer – Chris McShane
+
+Executive Producer – Caity Gray
+
+Producer – Brittany Mehmedovic&amp;nbsp;
+
+Producer – Gillian Spear
+
+Video Editor &amp; Engineer – Rob Vitolo
+
+Audio Editor &amp; Engineer – Nicole Boyce
+
+Associate Producer - Rebecca Rottenberg
+
+Music by Hansdle Hsu
+
+
+Learn more about your ad choices. Visit podcastchoices.com/adchoices</description>
+      <pubDate>Wed, 09 Dec 2026 08:30:00 -0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>Comedy Central</itunes:author>
+      <itunes:subtitle></itunes:subtitle>
+      <itunes:summary>As 2026 draws to a close, Jon is joined by CNN’s Kaitlan Collins, chief White House correspondent and anchor of “The Source.” Together, they discuss her path to covering the presidency, her reporting on this year’s top stories, and what to watch in the months ahead as the new Congress is seated and the 2028 campaign begins to take shape. Plus, Jon answers listeners’ questions about Trump ending the War on Christmas, Prince William or Prince Harry, and will we make it to 2028?!
+
+This episode is sponsored by:
+
+GROUND NEWS - Go to https://ground.news/js to see all sides of every story. Subscribe for 40% off the Vantage Subscription only for a limited time through https://ground.news/js.
+
+AURA FRAMES - Additional $5 off at https://auraframes.com/pdp/TWS promo code TWS.
+
+UPWORK - Visit https://Upwork.com/TWS right now and post your job for free.
+
+MINT MOBILE - Head to https://mintmobile.com/tws to get your new wireless plan for 15 bucks a month.
+
+QUINCE - Head to https://Quince.com/tws for free shipping on your order and 365-day returns. Now available in Canada and the UK, too.
+
+Follow The Weekly Show with Jon Stewart on social media for more:&amp;nbsp;
+
+&gt; YouTube: https://www.youtube.com/@weeklyshowpodcast 
+
+&gt; Instagram: https://www.instagram.com/weeklyshowpodcast
+
+&gt; TikTok: https://tiktok.com/@weeklyshowpodcast&amp;nbsp;
+
+&gt; X: https://x.com/weeklyshowpod&amp;nbsp;&amp;nbsp;
+
+&gt; BlueSky: https://bsky.app/profile/theweeklyshowpodcast.com
+
+Host/Executive Producer – Jon Stewart
+
+Executive Producer – James Dixon
+
+Executive Producer – Chris McShane
+
+Executive Producer – Caity Gray
+
+Producer – Brittany Mehmedovic&amp;nbsp;
+
+Producer – Gillian Spear
+
+Video Editor &amp; Engineer – Rob Vitolo
+
+Audio Editor &amp; Engineer – Nicole Boyce
+
+Associate Producer - Rebecca Rottenberg
+
+Music by Hansdle Hsu
+
+
+Learn more about your ad choices. Visit podcastchoices.com/adchoices</itunes:summary>
+      <content:encoded>
+        <![CDATA[<p>As 2026 draws to a close, Jon is joined by CNN’s Kaitlan Collins, chief White House correspondent and anchor of “The Source.” Together, they discuss her path to covering the presidency, her reporting on this year’s top stories, and what to watch in the months ahead as the new Congress is seated and the 2028 campaign begins to take shape. Plus, Jon answers listeners’ questions about Trump ending the War on Christmas, Prince William or Prince Harry, and will we make it to 2028?!</p>
+<p>This episode is sponsored by:</p>
+<p>GROUND NEWS - Go to <a href="https://ground.news/js">https://ground.news/js</a> to see all sides of every story. Subscribe for 40% off the Vantage Subscription only for a limited time through <a href="https://ground.news/js">https://ground.news/js</a>.</p>
+<p>AURA FRAMES - Additional $5 off at <a href="https://auraframes.com/pdp/TWS">https://auraframes.com/pdp/TWS</a> promo code TWS<strong>.</strong></p>
+<p>UPWORK - Visit <a href="https://upwork.com/TWS">https://Upwork.com/TWS</a> right now and post your job for free.</p>
+<p>MINT MOBILE - Head to <a href="https://mintmobile.com/tws">https://mintmobile.com/tws</a> to get your new wireless plan for 15 bucks a month.</p>
+<p>QUINCE - Head to <a href="https://quince.com/tws">https://Quince.com/tws</a> for free shipping on your order and 365-day returns. Now available in Canada and the UK, too.</p>
+<p>Follow The Weekly Show with Jon Stewart on social media for more:&nbsp;</p>
+<p>&gt; YouTube: <a href="https://www.youtube.com/@weeklyshowpodcast"><u>https://www.youtube.com/@weeklyshowpodcast</u></a> </p>
+<p>&gt; Instagram: <a href="https://www.instagram.com/weeklyshowpodcast"><u>https://www.instagram.com/weeklyshowpodcast</u></a></p>
+<p>&gt; TikTok: <a href="https://tiktok.com/@weeklyshowpodcast"><u>https://tiktok.com/@weeklyshowpodcast</u></a>&nbsp;</p>
+<p>&gt; X: <a href="https://x.com/weeklyshowpod"><u>https://x.com/weeklyshowpod</u></a><u>&nbsp;&nbsp;</u></p>
+<p>&gt; BlueSky: <a href="https://bsky.app/profile/theweeklyshowpodcast.com"><u>https://bsky.app/profile/theweeklyshowpodcast.com</u></a></p>
+<p>Host/Executive Producer – Jon Stewart</p>
+<p>Executive Producer – James Dixon</p>
+<p>Executive Producer – Chris McShane</p>
+<p>Executive Producer – Caity Gray</p>
+<p>Producer – Brittany Mehmedovic&nbsp;</p>
+<p>Producer – Gillian Spear</p>
+<p>Video Editor &amp; Engineer – Rob Vitolo</p>
+<p>Audio Editor &amp; Engineer – Nicole Boyce</p>
+<p>Associate Producer - Rebecca Rottenberg</p>
+<p>Music by Hansdle Hsu</p>
+<p><br></p><p> </p><p>Learn more about your ad choices. Visit <a href="https://podcastchoices.com/adchoices">podcastchoices.com/adchoices</a></p>]]>
+      </content:encoded>
+      <itunes:duration>5496</itunes:duration>
+      <itunes:explicit>yes</itunes:explicit>
+      <guid isPermaLink="false"><![CDATA[d849923a-f361-11f1-89d0-e781a40d1b34]]></guid>
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/433/claritaspod.com/measure/arttrk.com/p/DL4HT/traffic.megaphone.fm/QCD8704691188.mp3" length="0" type="audio/mpeg"/>
+    </item>
     <item>
       <title>Pitching a Healthcare Fix with Mark Cuban and Wendell Potter</title>
       <description>As policymakers struggle to build consensus around how to fix our broken healthcare system, Jon is joined by Mark Cuban, co-founder of Cost Plus Drugs, and Wendell Potter, former health insurance executive and president of the Center for Health &amp; Democracy. Together, they break down how powerful insurance interests and extractive middlemen profit off of our current system’s dysfunction, discuss the consequences for Americans seeking care, and debate which reforms would best respond to the scale of the challenge. Plus, Jon answers listeners’ questions about the Chuck Schumer vote and his career goals!
