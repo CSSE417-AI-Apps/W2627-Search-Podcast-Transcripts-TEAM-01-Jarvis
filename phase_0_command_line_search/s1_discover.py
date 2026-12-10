@@ -4,6 +4,8 @@ Run from the repo root:
     python phase_0_command_line_search/s1_discover.py
 """
 
+import email.utils
+import hashlib
 import html
 import json
 import os
@@ -21,7 +23,10 @@ TIMEOUT_SECONDS = 60
 
 # Tags like <itunes:image> are stored by ElementTree as {full URL}image.
 # Passing this dict to find() lets us write "itunes:image" instead.
-NAMESPACES = {"itunes": "http://www.itunes.com/dtds/podcast-1.0.dtd"}
+NAMESPACES = {
+    "itunes": "http://www.itunes.com/dtds/podcast-1.0.dtd",
+    "podcast": "https://podcastindex.org/namespace/1.0",
+}
 
 
 def main():
@@ -44,7 +49,7 @@ def fetch_feeds():
 
 
 def parse_feeds():
-    """Read each saved feed.xml (no network) and write show.json."""
+    """Read each saved feed.xml (no network) and write show.json and episodes.json."""
     for podcast in load_podcasts():
         folder = DATA_DIR / podcast["folder_name"]
         feed_path = folder / FEED_FILENAME
@@ -54,8 +59,10 @@ def parse_feeds():
         channel = ET.parse(feed_path).getroot().find("channel")
         show = parse_show(channel)
         write_json(show, folder / "show.json")
-        print(f"Parsed {show['title']} -> {folder / 'show.json'}")
-        # next: parse_episodes(channel) -> episodes.json
+        episodes = parse_episodes(channel)
+        write_json(episodes, folder / "episodes.json")
+        with_vtt = sum(1 for e in episodes if e["vtt_url"])
+        print(f"Parsed {show['title']}: {len(episodes)} episodes ({with_vtt} with VTT)")
 
 
 def parse_show(channel):
@@ -72,6 +79,70 @@ def parse_show(channel):
         # link (art19.com/shows/jon-stewart) returns 404; the other four work.
         "link": (channel.findtext("link") or "").strip(),
     }
+
+
+def parse_episodes(channel):
+    """Return every episode in the <channel> as a dict, oldest first.
+
+    Skips trailers, and episodes with a missing or duplicate guid (with a warning).
+    """
+    episodes = []
+    seen_guids = set()
+    trailers = 0
+    for item in channel.findall("item"):
+        title = (item.findtext("title") or "").strip()
+        if (item.findtext("itunes:episodeType", "", NAMESPACES)).strip() == "trailer":
+            trailers += 1
+            continue
+        guid = (item.findtext("guid") or "").strip()
+        if not guid:
+            print(f"  WARNING: skipping episode with no guid: {title}")
+            continue
+        if guid in seen_guids:
+            print(f"  WARNING: skipping episode with duplicate guid {guid}: {title}")
+            continue
+        seen_guids.add(guid)
+
+        published = email.utils.parsedate_to_datetime(item.findtext("pubDate"))
+        enclosure = item.find("enclosure")
+        if enclosure is None:
+            print(f"  WARNING: no audio (<enclosure>) for: {title}")
+        episodes.append({
+            "guid": guid,
+            "filename": hashlib.blake2b(guid.encode("utf-8"), digest_size=8).hexdigest(),
+            "title": title,
+            "date": published.date().isoformat(),
+            "description": html_to_text(item.findtext("description") or ""),
+            "audio_url": enclosure.get("url") if enclosure is not None else None,
+            "audio_type": enclosure.get("type") if enclosure is not None else None,
+            "duration_seconds": parse_duration(item.findtext("itunes:duration", None, NAMESPACES)),
+            "vtt_url": find_vtt_url(item),
+            "_published": published,  # full timestamp, only for sorting; removed below
+        })
+    if trailers:
+        print(f"  skipped {trailers} trailer(s)")
+    episodes.sort(key=lambda e: e["_published"])
+    for episode in episodes:
+        del episode["_published"]
+    return episodes
+
+
+def find_vtt_url(item):
+    """Return the url of the item's <podcast:transcript type="text/vtt">, or None."""
+    for transcript in item.findall("podcast:transcript", NAMESPACES):
+        if transcript.get("type") == "text/vtt":
+            return transcript.get("url")
+    return None
+
+
+def parse_duration(text):
+    """Convert an <itunes:duration> ("4536", "15:55" or "00:15:55") to whole seconds, or None."""
+    if not text or not text.strip():
+        return None
+    seconds = 0
+    for part in text.strip().split(":"):
+        seconds = seconds * 60 + float(part)
+    return int(seconds)
 
 
 def html_to_text(text):

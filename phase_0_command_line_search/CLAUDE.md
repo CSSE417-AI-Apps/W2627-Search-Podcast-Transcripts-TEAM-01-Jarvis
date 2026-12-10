@@ -24,7 +24,8 @@ Use only the standard library where we can: `urllib` and `xml.etree.ElementTree`
 **s1**
 - `fetch_feeds()` saves each feed as `data/{folder_name}/feed.xml`, the server's exact bytes. `parse_feeds()` reads only those saved files (no network), so to re-parse without downloading, comment out `fetch_feeds()`.
 - Each episode's `filename` is the guid hash from the root `CLAUDE.md`. It names every file for that episode in every later stage.
-- Skip episodes with a missing or duplicate guid, and print a warning for each.
+- Skip episodes with a missing or duplicate guid, and print a warning for each. Skip trailers (`<itunes:episodeType>trailer`); keep bonus episodes.
+- `<itunes:duration>` comes as plain seconds (`4536`) or `HH:MM:SS` (`00:15:55`); `parse_duration()` handles both.
 - Descriptions are stored as plain text (HTML stripped).
 - `vtt_url` comes from `<podcast:transcript type="text/vtt">`; it is `null` when absent. Only VTT is supported (not SRT, JSON, HTML or plain text) unless we decide to add a converter.
 - `audio_type` matters: Story@Rose's audio is `.m4a`, not `.mp3`.

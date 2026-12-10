@@ -43,7 +43,7 @@ data/
   logs/                                          long runs                                         [gitignored]
 ```
 
-Episode fields in `episodes.json`: `guid, filename, title, date` (ISO 8601), `description` (plain text), `audio_url, audio_type, duration_seconds, vtt_url` (null if none).
+Episode fields in `episodes.json`: `guid, filename, title, date` (ISO 8601 date only, `YYYY-MM-DD`), `description` (plain text), `audio_url, audio_type` (MIME type as in the feed), `duration_seconds, vtt_url` (null if none). Trailers are skipped.
 
 `feed.xml` is committed so `git diff` shows what changed in a feed and teammates parse identical input.
 
