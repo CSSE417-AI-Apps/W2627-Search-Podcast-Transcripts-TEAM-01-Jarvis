@@ -1,12 +1,15 @@
 """Stage 1: download each podcast's RSS feed, then parse it into show.json and episodes.json.
 
 For each podcast in data/podcasts.json, writes data/{folder_name}/feed.xml (the server's
-exact bytes), show.json and episodes.json.
+exact bytes), show.json and episodes.json. A feed that is already saved is not downloaded
+again unless you pass --force, so a plain run just re-parses the saved feeds.
 
 Run from the repo root:
-    python phase_0_command_line_search/s1_discover.py
+    python phase_0_command_line_search/s1_discover.py           # parse saved feeds (download missing ones)
+    python phase_0_command_line_search/s1_discover.py --force     # download every feed again for new episodes
 """
 
+import argparse
 import email.utils
 import hashlib
 import html
@@ -34,14 +37,28 @@ NAMESPACES = {
 
 def main():
     """Run each step for every podcast in podcasts.json."""
-    fetch_feeds()  # comment out to re-parse the saved feed.xml files without downloading
+    parser = argparse.ArgumentParser(description="Download podcast RSS feeds and write show.json and episodes.json.")
+    parser.add_argument(
+        "--force",
+        action="store_true",
+        help="download every feed again, even if feed.xml is already saved (to pick up new episodes)",
+    )
+    args = parser.parse_args()
+    fetch_feeds(force=args.force)
     parse_feeds()
 
 
-def fetch_feeds():
-    """Download every feed in podcasts.json and save the server's exact bytes as feed.xml."""
+def fetch_feeds(force=False):
+    """Download each feed in podcasts.json and save the server's exact bytes as feed.xml.
+
+    A feed that is already saved is skipped unless force is True.
+    """
+    already_saved = 0
     for podcast in load_podcasts():
         feed_path = DATA_DIR / podcast["folder_name"] / FEED_FILENAME
+        if feed_path.exists() and not force:
+            already_saved += 1
+            continue
         print(f"Fetching {podcast['title']} -> {feed_path}")
         try:
             size = download(podcast["feed_url"], feed_path)
@@ -49,6 +66,8 @@ def fetch_feeds():
             print(f"  FAILED: {e}")
             continue
         print(f"  saved {size:,} bytes")
+    if already_saved:
+        print(f"{already_saved} feed(s) already saved, not downloaded (use --force for new episodes)")
 
 
 def parse_feeds():
@@ -62,10 +81,11 @@ def parse_feeds():
         channel = ET.parse(feed_path).getroot().find("channel")
         show = parse_show(channel)
         write_json(show, folder / "show.json")
-        episodes = parse_episodes(channel)
+        episodes, trailers = parse_episodes(channel)
         write_json(episodes, folder / "episodes.json")
         with_vtt = sum(1 for e in episodes if e["vtt_url"])
-        print(f"Parsed {show['title']}: {len(episodes)} episodes ({with_vtt} with VTT)")
+        skipped = f", {trailers} trailer(s) skipped" if trailers else ""
+        print(f"Parsed {show['title']}: {len(episodes)} episodes ({with_vtt} with VTT{skipped})")
 
 
 def parse_show(channel):
@@ -85,9 +105,10 @@ def parse_show(channel):
 
 
 def parse_episodes(channel):
-    """Return every episode in the <channel> as a dict, oldest first.
+    """Return (episodes, trailers): every episode in the <channel> as a dict, oldest first,
+    and how many trailers were skipped.
 
-    Skips trailers, and episodes with a missing or duplicate guid (with a warning).
+    Also skips episodes with a missing or duplicate guid (with a warning).
     """
     episodes = []
     seen_guids = set()
@@ -122,12 +143,10 @@ def parse_episodes(channel):
             "vtt_url": find_vtt_url(item),
             "_published": published,  # full timestamp, only for sorting; removed below
         })
-    if trailers:
-        print(f"  skipped {trailers} trailer(s)")
     episodes.sort(key=lambda e: e["_published"])
     for episode in episodes:
         del episode["_published"]
-    return episodes
+    return episodes, trailers
 
 
 def find_vtt_url(item):

@@ -10,7 +10,7 @@ Run every stage from the repo root by path (`python phase_0_command_line_search/
 
 | Script | Reads | Writes | Notes |
 |---|---|---|---|
-| `s1_discover.py` | `data/podcasts.json`, RSS feeds | `data/{folder_name}/feed.xml`, `show.json`, `episodes.json` | Cheap. Two steps: `fetch_feeds()` saves each feed, then `parse_feeds()` parses the saved file. Always rewrites its outputs; filenames come out the same because they're hashes of the guid. |
+| `s1_discover.py` | `data/podcasts.json`, RSS feeds | `data/{folder_name}/feed.xml`, `show.json`, `episodes.json` | Cheap. Two steps: `fetch_feeds()` saves each feed (skipped if `feed.xml` exists, unless `--force`), then `parse_feeds()` parses the saved file. Always rewrites its outputs; filenames come out the same because they're hashes of the guid. |
 | `s2_download.py` | `episodes.json` | `raw_transcripts/{filename}.vtt` or `audio/{filename}.{mp3,m4a}` | Skip if `transcripts/{filename}.json` exists. VTT if `vtt_url`, else audio (extension from `audio_type`). No `audio_url`: warn, count, continue. Also `--audio-only`, `--transcripts-only`. |
 | `s3_transcribe.py` | raw VTT or audio | `transcripts/{filename}.json` | The slow one. Also `--whisper-only`. Rerunning refreshes every transcript's header from `episodes.json` (no Whisper). |
 | `s4_chunk.py` | `transcripts/` | `chunks/{size}/{filename}.json` | `--size 500` or `1000`. Seconds for everything. |
@@ -22,7 +22,7 @@ Use only the standard library where we can: `urllib` and `xml.etree.ElementTree`
 ## Details that are easy to get wrong
 
 **s1**
-- `fetch_feeds()` saves each feed as `data/{folder_name}/feed.xml`, the server's exact bytes. `parse_feeds()` reads only those saved files (no network), so to re-parse without downloading, comment out `fetch_feeds()`.
+- `fetch_feeds()` saves each feed as `data/{folder_name}/feed.xml`, the server's exact bytes. A feed that is already saved isn't downloaded again unless you pass `--force`, so a plain run re-parses without the network. `parse_feeds()` reads only the saved files.
 - Each episode's `filename` is the guid hash from the root `CLAUDE.md`. It names every file for that episode in every later stage.
 - Skip episodes with a missing or duplicate guid, and print a warning for each. Skip trailers (`<itunes:episodeType>trailer`); keep bonus episodes.
 - `<itunes:duration>` comes as plain seconds (`4536`) or `HH:MM:SS` (`00:15:55`); `parse_duration()` handles both.

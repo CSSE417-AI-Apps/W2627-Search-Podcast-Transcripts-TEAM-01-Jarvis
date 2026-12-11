@@ -95,7 +95,7 @@ We're instructors building the reference solution. Skip the tutoring; be a capab
 ## Code style
 
 - Suggested layout: the main function first, then helper functions, each with a short docstring, then `if __name__ == "__main__":` at the bottom calling it.
-- A script with separate steps can call one function per step instead of a single `main()` (e.g. `s1_discover.py` calls `fetch_feeds()` then `parse_feeds()`), so a step can be commented out.
+- A script with separate steps can call one function per step instead of a single `main()` (e.g. `s1_discover.py` calls `fetch_feeds()` then `parse_feeds()`).
 
 ## Git rules (CSSE 417)
 
