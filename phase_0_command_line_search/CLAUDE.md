@@ -11,7 +11,7 @@ Run every stage from the repo root by path (`python phase_0_command_line_search/
 | Script | Reads | Writes | Notes |
 |---|---|---|---|
 | `s1_discover.py` | `data/podcasts.json`, RSS feeds | `data/{folder_name}/feed.xml`, `show.json`, `episodes.json` | Cheap. Two steps: `fetch_feeds()` saves each feed (skipped if `feed.xml` exists, unless `--force`), then `parse_feeds()` parses the saved file. Always rewrites its outputs; filenames come out the same because they're hashes of the guid. |
-| `s2_download.py` | `episodes.json` | `raw_transcripts/{filename}.vtt` or `audio/{filename}.{mp3,m4a}` | Skip if `transcripts/{filename}.json` exists. VTT if `vtt_url`, else audio (extension from `audio_type`). No `audio_url`: warn, count, continue. Also `--audio-only`, `--transcripts-only`. |
+| `s2_download.py` | `episodes.json` | `raw_transcripts/{filename}.vtt` or `audio/{filename}.{mp3,m4a}` | Podcast name is positional (`s2_download.py rosepod`); `--podcast` also works. Skip if `transcripts/{filename}.json` exists, then if the VTT or audio is already there. VTT if `vtt_url`, else audio (extension from `audio_type`). No URL: warn, count, continue. |
 | `s3_transcribe.py` | raw VTT or audio | `transcripts/{filename}.json` | The slow one. Also `--whisper-only`. Rerunning refreshes every transcript's header from `episodes.json` (no Whisper). |
 | `s4_chunk.py` | `transcripts/` | `chunks/{size}/{filename}.json` | `--size 500` or `1000`. Seconds for everything. |
 | `s5_index.py` | `chunks/{size}/`, `episodes.json` | `data/chromadb/`, collection `chunks_{size}` | ~10 min for 70k chunks on CPU. `--force` deletes and rebuilds the collection. |
@@ -29,6 +29,11 @@ Use only the standard library where we can: `urllib` and `xml.etree.ElementTree`
 - Descriptions are stored as plain text (HTML stripped).
 - `vtt_url` comes from `<podcast:transcript type="text/vtt">`; it is `null` when absent. Only VTT is supported (not SRT, JSON, HTML or plain text) unless we decide to add a converter.
 - `audio_type` matters: Story@Rose's audio is `.m4a`, not `.mp3`.
+
+**s2**
+- "Already downloaded" means `raw_transcripts/{filename}.vtt` or any `audio/{filename}.*` that is **not** a `.part` file.
+- Complete means the stream ended and the size matches `Content-Length` (when sent). A VTT must also start with `WEBVTT`. Otherwise the `.part` file is deleted and the episode counts as failed.
+- `--limit N` counts only files actually downloaded, taken round-robin over the podcasts, oldest first within each.
 
 **s3**
 - Output: `{filename, source, segments: [{start, end, speaker, text}]}`, where `source` is `feed_vtt` or Whisper. Both paths produce the identical shape; nothing downstream knows which was used.
