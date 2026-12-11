@@ -7,6 +7,7 @@
 # Claude Code personal files
 CLAUDE.local.md
 .claude/settings.local.json
+.claude/hooks/
 
 # Python
 __pycache__/
@@ -16,8 +17,9 @@ venv/
 .pytest_cache/
 
 # Pipeline data: big or quick to rebuild.
-# Committed on purpose: data/podcasts.json, data/*/show.json,
-# data/*/episodes.json, data/*/transcripts/
+# Committed on purpose: data/podcasts.json, data/*/feed.xml, data/*/transcripts/
+data/*/show.json
+data/*/episodes.json
 data/*/audio/
 data/*/raw_transcripts/
 data/*/chunks/

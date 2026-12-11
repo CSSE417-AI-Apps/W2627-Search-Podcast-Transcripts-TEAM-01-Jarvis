@@ -33,8 +33,8 @@ Read [docs/decisions.md](docs/decisions.md) for why past choices were made. Add 
 data/
   podcasts.json                                  hand-written: folder_name, title, feed_url       [committed]
   {folder_name}/feed.xml                         s1: the RSS feed, exact bytes as downloaded       [committed]
-  {folder_name}/show.json                        s1: title, image, link, author, description       [committed]
-  {folder_name}/episodes.json                    s1: every episode, oldest first                   [committed]
+  {folder_name}/show.json                        s1: title, description, image, link              [gitignored]
+  {folder_name}/episodes.json                    s1: every episode, oldest first                   [gitignored]
   {folder_name}/raw_transcripts/{filename}.vtt   s2: the feed's VTT, as published                  [gitignored]
   {folder_name}/audio/{filename}.mp3|.m4a        s2: only when there's no VTT                      [gitignored]
   {folder_name}/transcripts/{filename}.json      s3: {filename, source, segments[]}                [committed]
@@ -43,11 +43,11 @@ data/
   logs/                                          long runs                                         [gitignored]
 ```
 
-Episode fields in `episodes.json`: `guid, filename, title, date` (ISO 8601), `description` (plain text), `audio_url, audio_type, duration_seconds, vtt_url` (null if none).
+Episode fields in `episodes.json`: `guid, filename, title, date` (ISO 8601 date only, `YYYY-MM-DD`), `description` (plain text), `audio_url, audio_type` (MIME type as in the feed), `duration_seconds, vtt_url` (null if none). Trailers are skipped.
 
-`feed.xml` is committed so `git diff` shows what changed in a feed and teammates parse identical input.
+`feed.xml` is committed so `git diff` shows what changed in a feed and teammates parse identical input. `show.json` and `episodes.json` are not: run `s1_discover.py` after cloning or pulling (it takes seconds) before any later stage.
 
-Rule of thumb: commit what's slow to make (transcripts: Whisper takes hours), ignore what's big (audio, ChromaDB) or quick to rebuild (VTTs, chunks). Never commit audio, chunks or ChromaDB.
+Rule of thumb: commit what's slow to make (transcripts: Whisper takes hours), ignore what's big (audio, ChromaDB) or quick to rebuild (`show.json`, `episodes.json`, VTTs, chunks). Never commit audio, chunks or ChromaDB.
 
 ## Pipeline conventions
 
@@ -95,7 +95,7 @@ We're instructors building the reference solution. Skip the tutoring; be a capab
 ## Code style
 
 - Suggested layout: the main function first, then helper functions, each with a short docstring, then `if __name__ == "__main__":` at the bottom calling it.
-- A script with separate steps can call one function per step instead of a single `main()` (e.g. `s1_discover.py` calls `fetch_feeds()` then `parse_feeds()`), so a step can be commented out.
+- A script with separate steps can call one function per step instead of a single `main()` (e.g. `s1_discover.py` calls `fetch_feeds()` then `parse_feeds()`).
 
 ## Git rules (CSSE 417)
 
