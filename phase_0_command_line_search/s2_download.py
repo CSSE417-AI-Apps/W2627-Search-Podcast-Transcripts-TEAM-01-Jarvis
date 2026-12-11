@@ -14,7 +14,6 @@ Run from the repo root:
     python phase_0_command_line_search/s2_download.py                       # every podcast
     python phase_0_command_line_search/s2_download.py rosepod               # one podcast
     python phase_0_command_line_search/s2_download.py rosepod --limit 2     # a small test
-    python phase_0_command_line_search/s2_download.py --transcripts-only    # only VTTs, no audio
 """
 
 import argparse
@@ -29,20 +28,14 @@ DATA_DIR = Path("data")
 PODCASTS_FILE = DATA_DIR / "podcasts.json"
 USER_AGENT = "podcast-transcript-search/0.1"
 TIMEOUT_SECONDS = 60
-CHUNK_BYTES = 1024 * 1024
+CHUNK_BYTES = 1024 * 1024  # read each download 1 MB at a time, so a large MP3 never has to fit in memory
 
-# audio_type (MIME type as the feed gives it) -> file extension.
+# audio_type (MIME type as the feed gives it) -> file extension: the types our feeds use.
+# Not the mimetypes module: it has no entry for audio/x-m4a (Story@Rose), and its answers
+# differ between Windows and Mac. A new type falls back to the URL's extension; add it here.
 AUDIO_EXTENSIONS = {
     "audio/mpeg": "mp3",
-    "audio/mp3": "mp3",
     "audio/x-m4a": "m4a",
-    "audio/m4a": "m4a",
-    "audio/mp4": "m4a",
-    "audio/aac": "aac",
-    "audio/ogg": "ogg",
-    "audio/opus": "opus",
-    "audio/wav": "wav",
-    "audio/x-wav": "wav",
 }
 
 COLUMNS = ["Episodes", "Downloaded", "Has transcript", "Already downloaded", "Failed", "No URL", "Not this run"]
@@ -91,9 +84,6 @@ def parse_args():
     parser.add_argument("--podcast", dest="podcast_option", metavar="FOLDER_NAME", help="same as the positional name")
     parser.add_argument("--limit", type=int, metavar="N", help="download at most N files in total, spread over the podcasts")
     parser.add_argument("--force", action="store_true", help="download again even if the file or transcript already exists")
-    only = parser.add_mutually_exclusive_group()
-    only.add_argument("--audio-only", action="store_true", help="download only audio (episodes with no VTT)")
-    only.add_argument("--transcripts-only", action="store_true", help="download only VTT transcripts from the feed, no audio")
     args = parser.parse_args()
 
     if args.podcast and args.podcast_option and args.podcast != args.podcast_option:
@@ -125,7 +115,8 @@ def choose_podcasts(name):
 def plan_podcast(folder_name, args, stats):
     """Return the list of downloads one podcast needs, in episodes.json order (oldest first).
 
-    Counts episodes skipped because they're done or already downloaded, and episodes with no URL.
+    Counts episodes skipped because they're done or already downloaded, episodes with no URL,
+    and (as failed) audio whose file extension can't be worked out.
     """
     folder = DATA_DIR / folder_name
     episodes_path = folder / "episodes.json"
@@ -148,27 +139,20 @@ def plan_podcast(folder_name, args, stats):
                 continue
 
         if episode.get("vtt_url"):
-            kind, url, path = "vtt", episode["vtt_url"], folder / "raw_transcripts" / f"{filename}.vtt"
+            url, path = episode["vtt_url"], folder / "raw_transcripts" / f"{filename}.vtt"
         elif episode.get("audio_url"):
             extension = audio_extension(episode)
-            kind, url = "audio", episode["audio_url"]
-            path = folder / "audio" / f"{filename}.{extension}" if extension else None
+            if extension is None:
+                print(f"  FAILED: {folder_name}/{filename} has unknown audio_type {episode.get('audio_type')!r}"
+                      " and no known extension in its URL; add the type to AUDIO_EXTENSIONS")
+                stats["Failed"] += 1
+                continue
+            url, path = episode["audio_url"], folder / "audio" / f"{filename}.{extension}"
         else:
             print(f"  WARNING: {folder_name}/{filename} has no vtt_url and no audio_url: {episode['title']}")
             stats["No URL"] += 1
             continue
-
-        if (args.audio_only and kind != "audio") or (args.transcripts_only and kind != "vtt"):
-            continue
-        queue.append({
-            "folder_name": folder_name,
-            "filename": filename,
-            "title": episode["title"],
-            "kind": kind,
-            "url": url,
-            "path": path,
-            "audio_type": episode.get("audio_type"),
-        })
+        queue.append({"folder_name": folder_name, "title": episode["title"], "url": url, "path": path})
 
     print(
         f"{folder_name}: {len(episodes)} episodes, {stats['Has transcript']} with a transcript, "
@@ -188,7 +172,7 @@ def already_downloaded(folder, filename):
 def audio_extension(episode):
     """Return the audio file extension from audio_type, or from the URL if audio_type is unknown.
 
-    Returns None (and warns) if neither gives a known audio extension.
+    Returns None if neither gives an extension in AUDIO_EXTENSIONS.
     """
     audio_type = (episode.get("audio_type") or "").split(";")[0].strip().lower()
     if audio_type in AUDIO_EXTENSIONS:
@@ -217,15 +201,11 @@ def pick_downloads(queues, limit):
 def download_one(item, number, total, stats):
     """Download one VTT or audio file, print a progress line, and count the result. Returns bytes downloaded."""
     title = item["title"] if len(item["title"]) <= 50 else item["title"][:47] + "..."
-    print(f"[{number}/{total}] {item['folder_name']}/{item['filename']} {item['kind']:5} {title} ... ", end="", flush=True)
-    if item["path"] is None:
-        print(f"FAILED: unknown audio_type {item['audio_type']!r} and no audio extension in the URL")
-        stats["Failed"] += 1
-        return 0
+    print(f"[{number}/{total}] {item['folder_name']}/{item['path'].name} {title} ... ", end="", flush=True)
 
     started = time.monotonic()
     try:
-        size = download(item["url"], item["path"], check_vtt=item["kind"] == "vtt")
+        size = download(item["url"], item["path"], check_vtt=item["path"].suffix == ".vtt")
     except KeyboardInterrupt:
         raise
     except Exception as e:

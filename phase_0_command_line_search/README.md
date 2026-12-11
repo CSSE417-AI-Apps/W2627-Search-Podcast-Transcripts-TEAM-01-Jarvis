@@ -9,7 +9,7 @@ For each episode in `data/{folder_name}/episodes.json`, it downloads the feed's 
 Run `s1_discover.py` first, so every podcast has an `episodes.json`.
 
 ```
-python phase_0_command_line_search/s2_download.py [PODCAST] [--limit N] [--force] [--audio-only | --transcripts-only]
+python phase_0_command_line_search/s2_download.py [PODCAST] [--limit N] [--force]
 ```
 
 | Option | What it does |
@@ -17,8 +17,6 @@ python phase_0_command_line_search/s2_download.py [PODCAST] [--limit N] [--force
 | `PODCAST` | The `folder_name` of one podcast in `data/podcasts.json`, e.g. `rosepod`. If you leave it out, every podcast in `podcasts.json` is downloaded. A name that isn't in `podcasts.json` prints the valid names. `--podcast PODCAST` works too. |
 | `--limit N` | Download at most N files in total, taken in turn from each podcast. Episodes that are skipped don't count toward N. |
 | `--force` | Download again even if the file or its transcript already exists. You rarely need this. |
-| `--audio-only` | Download only audio (episodes with no VTT). |
-| `--transcripts-only` | Download only VTTs, no audio. VTTs are small, so anyone can run this for every podcast. |
 
 ### It never redoes work
 
@@ -38,11 +36,10 @@ When a download fails (bad URL, timeout), the script prints the error, counts it
 python phase_0_command_line_search/s2_download.py rosepod --limit 2      # a small test
 python phase_0_command_line_search/s2_download.py story-at-rose --limit 3
 python phase_0_command_line_search/s2_download.py --limit 5              # 5 files spread over all podcasts
-python phase_0_command_line_search/s2_download.py --transcripts-only     # every podcast's VTTs
 python phase_0_command_line_search/s2_download.py jon-stewart            # all of one podcast
 ```
 
-At the end it prints a table with one row per podcast. The columns are episodes, downloaded this run, skipped (has a transcript / already downloaded), failed, no URL, and not this run (left out by `--limit` or `--audio-only`/`--transcripts-only`). Below the table it prints the run time and the GB downloaded.
+At the end it prints a table with one row per podcast. The columns are episodes, downloaded this run, skipped (has a transcript / already downloaded), failed, no URL, and not this run (left out by `--limit`). Below the table it prints the run time and the GB downloaded.
 
 ### Long runs: downloading the podcasts you own
 
