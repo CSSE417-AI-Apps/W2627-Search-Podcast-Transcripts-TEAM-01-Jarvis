@@ -37,7 +37,7 @@ data/
   {folder_name}/episodes.json                    s1: every episode, oldest first                   [gitignored]
   {folder_name}/raw_transcripts/{filename}.vtt   s2: the feed's VTT, as published                  [gitignored]
   {folder_name}/audio/{filename}.mp3|.m4a        s2: only when there's no VTT                      [gitignored]
-  {folder_name}/transcripts/{filename}.json      s3: {filename, source, segments[]}                [committed]
+  {folder_name}/transcripts/{filename}.json      s3: {title, guid, source, segments[]}             [committed]
   {folder_name}/chunks/{size}/{filename}.json    s4: sizes 500 and 1000                            [gitignored]
   chromadb/                                      s5: one collection per size, `chunks_{size}`      [gitignored]
   logs/                                          long runs                                         [gitignored]
@@ -57,7 +57,7 @@ Rule of thumb: commit what's slow to make (transcripts: Whisper takes hours), ig
 - Chunk IDs are `{folder_name}/{filename}/{NNN}` and must be identical on rebuild.
 - Keep timestamps through every stage. Chunks group **whole segments** (never split one), so `start`/`end` are exact.
 - Chunk sizes are in **characters**, not tokens: 500 (100 overlap) and 1000 (150 overlap).
-- Every transcript starts with header segments (`Podcast episode title: …`, `Podcast episode description: …`, speaker `Episode info`, `start = end = 0`). Downstream stages treat them as ordinary transcript.
+- Transcripts are just the transcript: segments of `{start, end, text}` in whole seconds, with no speaker names or title/description header. s4 adds header lines (`Podcast episode title: …`, `Podcast episode description: …`, `start = end = 0`) from `episodes.json` before chunking; later stages treat them as ordinary transcript.
 - Chroma metadata values are strings, numbers or booleans only. Copy episode fields (title, date, `audio_url`) onto every chunk.
 - Show users **similarity** (`1 − distance`, cosine), never raw distance.
 - Use the plain `chromadb` client and plain Python. No LangChain.
