@@ -3,6 +3,7 @@
 import os
 import platform
 import sys
+from pathlib import Path
 
 import ctranslate2  # the engine faster-whisper runs on; installed with it
 from faster_whisper import WhisperModel
@@ -16,6 +17,7 @@ def main():
     if not os.path.exists(AUDIO):
         sys.exit(f"Can't find {AUDIO}\nPut hello_world.wav in the same folder as this script.")
 
+    add_nvidia_dll_folders()
     for device, compute_type in whisper_devices():
         try:
             print("Whisper heard:", transcribe(device, compute_type))
@@ -23,6 +25,24 @@ def main():
         except Exception as error:
             print(f"Whisper didn't work on {device} ({error}).")
     sys.exit("Whisper didn't work on any device.")
+
+
+def add_nvidia_dll_folders():
+    """On Windows, let Whisper find the CUDA 12 libraries that pip installed into this venv.
+
+    requirements.txt installs them (nvidia-cublas-cu12, nvidia-cudnn-cu12) into nvidia/*/bin,
+    but ctranslate2 only searches PATH for them. This adds those folders to PATH for this run
+    only: Windows and other programs never see the change.
+    """
+    if platform.system() != "Windows":
+        return
+    try:
+        import nvidia  # the folder the nvidia-*-cu12 packages install into
+    except ImportError:
+        return  # not installed: cuda fails below and main() moves on to the CPU
+    for base in nvidia.__path__:
+        for bin_folder in sorted(Path(base).glob("*/bin")):
+            os.environ["PATH"] = str(bin_folder) + os.pathsep + os.environ["PATH"]
 
 
 def whisper_devices():
