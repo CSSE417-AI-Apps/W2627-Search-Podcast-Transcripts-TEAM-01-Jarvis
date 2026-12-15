@@ -1,2 +1,4 @@
 faster-whisper==1.2.1
 av==15.1.0 # faster-whisper 1.2.1 currently breaks with av>=16 so use an older version
+nvidia-cublas-cu12; sys_platform == "win32"  # CUDA libraries for Whisper on an NVIDIA GPU (Windows)
+nvidia-cudnn-cu12; sys_platform == "win32"
