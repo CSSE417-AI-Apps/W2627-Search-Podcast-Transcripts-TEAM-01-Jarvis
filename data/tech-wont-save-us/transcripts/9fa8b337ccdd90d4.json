@@ -1,0 +1,1997 @@
+{
+ "guid": "Buzzsprout-3431182",
+ "title": "Tech's Response to COVID-19 w/ Wendy Liu",
+ "source": "feed_vtt",
+ "segments": [
+  {
+   "start": 0,
+   "end": 0,
+   "text": "Podcast episode title: Tech's Response to COVID-19 w/ Wendy Liu"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "text": "Podcast episode description: Paris Marx is joined by Wendy Liu to talk about how the tech industry is responding to COVID-19, how tech workers may find their jobs at risk in the aftermath, and why we need to change the system to build tech for the public good instead of in service to private"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "text": "capital."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "text": "Wendy Liu is the author of \"Abolish Silicon Valley: How to Liberate Technology from Capitalism.\" She has also written for Tribune Magazine, Logic Magazine, and the New Statesman. Follow Wendy on Twitter as @dellsystem."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "text": "Tech Won't Save Us offers a critical perspective on tech, its worldview, and wider society with the goal of inspiring people to demand better tech and a better world. Follow the podcast (@techwontsaveus) and host Paris Marx (@parismarx) on Twitter."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "text": "Support the show"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "text": "Support the show"
+  },
+  {
+   "start": 0.24,
+   "end": 4.56,
+   "text": "Either we're gonna see more consolidation or the whole structure will be dramatically overthrown."
+  },
+  {
+   "start": 4.64,
+   "end": 5.84,
+   "text": "I'm hoping for the latter."
+  },
+  {
+   "start": 19.92,
+   "end": 26.88,
+   "text": "Hello and welcome to Tech Won's Save Us, a podcast that thinks there's no crisis Elon Musk won't try to turn into a PR opportunity."
+  },
+  {
+   "start": 27.12,
+   "end": 31.28,
+   "text": "I'm your host, Paris Marks, and today I'm joined by Wendy Liu."
+  },
+  {
+   "start": 31.52,
+   "end": 37.28,
+   "text": "Wendy is the author of Abolish Silicon Valley, How to Liberate Technology from Capitalism."
+  },
+  {
+   "start": 37.76,
+   "end": 41.92,
+   "text": "She's also written for Logic Magazine, Tribune Magazine, and The New Statesman."
+  },
+  {
+   "start": 42.88,
+   "end": 48.56,
+   "text": "Today we talk about her book as well as the impact of COVID-19 on the tech industry and workers."
+  },
+  {
+   "start": 49.6,
+   "end": 53.68,
+   "text": "Before we start the interview, I just want to say Tech Won't Save Us is a new podcast."
+  },
+  {
+   "start": 55.44,
+   "end": 56.72,
+   "text": "This is our first episode."
+  },
+  {
+   "start": 57.12,
+   "end": 63.36,
+   "text": "So if you like what you hear, consider going to Apple or anywhere else that you listen to podcasts and leaving a review."
+  },
+  {
+   "start": 64.16,
+   "end": 66.56,
+   "text": "Also feel free to share the interview."
+  },
+  {
+   "start": 67.12,
+   "end": 73.76,
+   "text": "Obviously that helps not just the podcast, but it would help Wendy and our other guests in the future as well to promote their books and what they're doing."
+  },
+  {
+   "start": 74.48,
+   "end": 78.96,
+   "text": "You can also follow Tech Won't Save Us on Twitter where our handle is at Tech Won't Save Us."
+  },
+  {
+   "start": 79.2,
+   "end": 80.72,
+   "text": "My handle is at ParisMarks."
+  },
+  {
+   "start": 81.12,
+   "end": 83.92,
+   "text": "And you can also follow Wendy at at Dell System."
+  },
+  {
+   "start": 84.64,
+   "end": 86.4,
+   "text": "Thanks for tuning in and enjoy the interview."
+  },
+  {
+   "start": 87.44,
+   "end": 90.0,
+   "text": "Wendy Lou, welcome to Tech Won's Save Us."
+  },
+  {
+   "start": 90.4,
+   "end": 91.36,
+   "text": "Thanks for having me on."
+  },
+  {
+   "start": 92.08,
+   "end": 101.76,
+   "text": "Obviously, we're in this kind of like unprecedented moment, this like really extraordinary situation with COVID-19 kind of shutting things down across the world."
+  },
+  {
+   "start": 102.24,
+   "end": 106.8,
+   "text": "Um and tech is obviously having a very specific response to that."
+  },
+  {
+   "start": 107.12,
+   "end": 126.57,
+   "text": "Um you know, we're seeing Amazon, Instacart are really benefiting from having everyone at home and people needing to order all of these different items um to try to avoid going to the shops and in response they're not treating their workers so great, and those workers are starting to kind of push"
+  },
+  {
+   "start": 126.57,
+   "end": 128.08,
+   "text": "back and demand better."
+  },
+  {
+   "start": 128.4,
+   "end": 138.0,
+   "text": "So what are you sort of seeing in the response to these tech companies and what is your reaction to how they're taking advantage of this crisis?"
+  },
+  {
+   "start": 138.48,
+   "end": 144.16,
+   "text": "I think what's really interesting is that we're seeing this crisis be good for some companies and bad for others."
+  },
+  {
+   "start": 144.32,
+   "end": 153.12,
+   "text": "So for example, Yelp is suffering because people aren't going out to restaurants right now, and they've had to do massive layoffs in here in San Francisco."
+  },
+  {
+   "start": 153.36,
+   "end": 162.32,
+   "text": "Whereas companies like Instacart and Amazon and you know, Uber Eat Uber Uber, because of Uber Eats mostly, um, they're they're benefiting somewhat from the surge."
+  },
+  {
+   "start": 162.56,
+   "end": 166.08,
+   "text": "But I think what's true across the board is that it's not workers who are benefiting."
+  },
+  {
+   "start": 166.16,
+   "end": 171.12,
+   "text": "It is the companies, the workers themselves, at best, they'll get a little more business."
+  },
+  {
+   "start": 171.2,
+   "end": 178.64,
+   "text": "You know, like if they're peace workers, if they're contract workers, they're gonna maybe make more money, but they're just they're busier and they're probably not gonna make that much money."
+  },
+  {
+   "start": 178.8,
+   "end": 188.0,
+   "text": "And so the fact that Amazon is hiring all these workers, uh, I think what gets lost in the mainstream discussion of this is that these workers are not gonna be greeted like royalty."
+  },
+  {
+   "start": 188.24,
+   "end": 198.08,
+   "text": "They're gonna have the same horrible working conditions that workers at Amazon have always had, and that it will take, you know, it will take like a lot of uh struggle to be able to change that."
+  },
+  {
+   "start": 198.32,
+   "end": 216.71,
+   "text": "And I think what's interesting in the tech industry is that while some see this as like a chance to, you know, adjust their priorities, to um to like hunker down and and uh focus on their business model, there are other people in the industry who see it as an opportunity to create a startup and just"
+  },
+  {
+   "start": 216.71,
+   "end": 219.28,
+   "text": "like find promising startups to invest in."
+  },
+  {
+   "start": 219.44,
+   "end": 231.36,
+   "text": "And so Paul Graham, who uh was the co-founder of Why Combinator and who I'm not sure what he does now other than just like make spicy tweets all day, but he said that He loves spicy tweets."
+  },
+  {
+   "start": 231.52,
+   "end": 232.8,
+   "text": "We we we all love spicy tweets."
+  },
+  {
+   "start": 232.88,
+   "end": 235.44,
+   "text": "I've been blocked by him, but I I still see his tweets sometimes."
+  },
+  {
+   "start": 235.6,
+   "end": 251.39,
+   "text": "Um, he was saying that like it is a good time for investors to invest in like promising startups because I don't know, I guess he doesn't understand survivorship bias, but the the idea is that during a downturn, the people who are motivated enough to work on their startup when the whole world is"
+  },
+  {
+   "start": 251.39,
+   "end": 256.72,
+   "text": "falling apart are just like the most determined, ruthless people and that you should invest in them."
+  },
+  {
+   "start": 256.8,
+   "end": 258.24,
+   "text": "And it's like that's one reading."
+  },
+  {
+   "start": 258.4,
+   "end": 271.51,
+   "text": "The other reading is that these people are just like delusional, that they're so trapped in their bubble that all they care about is whatever probably pointless startup they're working on instead of recognizing that the world around them is collapsing and that that there are other things that are"
+  },
+  {
+   "start": 271.51,
+   "end": 275.92,
+   "text": "more important than whatever idea they came up with, which is probably something blockchain related."
+  },
+  {
+   "start": 276.24,
+   "end": 277.92,
+   "text": "Always always blockchain, right?"
+  },
+  {
+   "start": 278.16,
+   "end": 279.6,
+   "text": "And cryptocurrencies."
+  },
+  {
+   "start": 279.84,
+   "end": 282.4,
+   "text": "But yeah, so I think that's completely right."
+  },
+  {
+   "start": 282.64,
+   "end": 286.56,
+   "text": "We're seeing that workers in general are not particularly benefiting."
+  },
+  {
+   "start": 286.8,
+   "end": 292.96,
+   "text": "Um, you know, there's these stories of Uber workers who are kind of demanding better treatment from the company."
+  },
+  {
+   "start": 293.12,
+   "end": 298.32,
+   "text": "Um, the company responded by saying that they were going to do these this two weeks of paid leave."
+  },
+  {
+   "start": 298.48,
+   "end": 307.52,
+   "text": "Um, but now we're seeing stories from the workers who are saying, like, I even tested positive, I have my doctor's note, and Uber still won't give me the money that like they promised me, right?"
+  },
+  {
+   "start": 307.84,
+   "end": 311.12,
+   "text": "And and like these, I'm not sure if you saw this story I saw the other day."
+  },
+  {
+   "start": 311.36,
+   "end": 317.52,
+   "text": "These Instacart workers who are seeing these orders come in with like massive tips, like 50 plus dollars."
+  },
+  {
+   "start": 317.84,
+   "end": 322.0,
+   "text": "Then they make the order like and and they want to take this order because the tip is so large."
+  },
+  {
+   "start": 322.24,
+   "end": 326.24,
+   "text": "And then when they finish it and they deliver the order, the customer changes it later, right?"
+  },
+  {
+   "start": 326.56,
+   "end": 333.84,
+   "text": "And like that's partly on the customer, but like why is that feature even built into the app in the first place, you know?"
+  },
+  {
+   "start": 334.16,
+   "end": 334.48,
+   "text": "Yeah."
+  },
+  {
+   "start": 335.12,
+   "end": 350.08,
+   "text": "And like I see even like when we talk about the companies themselves, um Brian Merchant has written about how they're they're kind of taking advantage of this and we're seeing the Amazonification of the economy."
+  },
+  {
+   "start": 350.4,
+   "end": 361.04,
+   "text": "With all these traditional businesses shut down, these tech companies that kind of operate under this model can take advantage of it to kind of grow their piece of the economic tie, right?"
+  },
+  {
+   "start": 361.84,
+   "end": 371.28,
+   "text": "And so this this kind of creates these these issues where as you say, workers aren't benefiting and it's all going to the shareholders."
+  },
+  {
+   "start": 371.68,
+   "end": 379.68,
+   "text": "Um are there are there any other like big examples of this that you're seeing that are really standing out to you?"
+  },
+  {
+   "start": 380.16,
+   "end": 388.88,
+   "text": "And do you think it presents problems like when we start to come out of COVID-19, uh when we start to come out of this crisis?"
+  },
+  {
+   "start": 389.04,
+   "end": 395.12,
+   "text": "Um like what are we going to be dealing with on the other side of this because of what tech companies are doing now?"
+  },
+  {
+   "start": 395.52,
+   "end": 397.04,
+   "text": "It's it's pretty terrifying."
+  },
+  {
+   "start": 397.12,
+   "end": 402.8,
+   "text": "And so, I mean, the the Amazon situation is probably the the one I'm worried about the most."
+  },
+  {
+   "start": 402.96,
+   "end": 408.64,
+   "text": "But at the same time, it's not just like it's not just Amazon who's looking at this as an opportunity."
+  },
+  {
+   "start": 408.72,
+   "end": 414.24,
+   "text": "You know, I think private equity is like the traditional villain here, and this is just what they do."
+  },
+  {
+   "start": 414.4,
+   "end": 419.12,
+   "text": "They find um distressed assets and they buy them up and then do whatever they want with them."
+  },
+  {
+   "start": 419.2,
+   "end": 427.84,
+   "text": "And like after the financial crisis, we saw all of these houses that were foreclosed upon and snatched up by private equity uh and just like milked for the all they were worth."
+  },
+  {
+   "start": 428.08,
+   "end": 437.84,
+   "text": "And I so I think, yeah, after this is over, we're definitely gonna see more consolidation, you know, unless, unless either we're gonna see more consolidation or the whole structure will be dramatically overthrown."
+  },
+  {
+   "start": 437.92,
+   "end": 440.88,
+   "text": "I'm hoping for the latter, but I think we'll have to resign ourselves to the former."
+  },
+  {
+   "start": 441.12,
+   "end": 441.44,
+   "text": "Yeah."
+  },
+  {
+   "start": 441.68,
+   "end": 444.16,
+   "text": "But I think um work is gonna change."
+  },
+  {
+   "start": 444.4,
+   "end": 459.64,
+   "text": "And I I'm not like I don't really have a sense of how it's gonna look overall, but I feel like in tech, um, there are people who are working tech jobs that they thought were safe, that they had just like they they had, you know, there are people who have like not lived through the dot-com crash who"
+  },
+  {
+   "start": 459.64,
+   "end": 462.8,
+   "text": "don't really have a good memory of what things were like then."
+  },
+  {
+   "start": 462.96,
+   "end": 476.38,
+   "text": "And they kind of, you know, graduated from college, got a job working in a prestigious tech company, and assumed that they would keep climbing the career ladder, that if they ever got fired, you know, they would always find another job, and that their career path, unlike every other, was just like"
+  },
+  {
+   "start": 476.38,
+   "end": 476.88,
+   "text": "guaranteed."
+  },
+  {
+   "start": 477.12,
+   "end": 488.64,
+   "text": "And now we're seeing the beginning of layoffs and what happens when more layoffs happen, and then all these companies realize that like when the pandemic is over, they don't have to hire the same people back."
+  },
+  {
+   "start": 488.88,
+   "end": 494.88,
+   "text": "They could just try to, you know, hire people in Eastern Europe or hire them from China or India or something."
+  },
+  {
+   "start": 495.04,
+   "end": 511.2,
+   "text": "And this is something that like, you know, these companies have been doing for a while, but I think a lot of these high-tech companies, the the Facebooks, Googles, um, Netflix, whatever, they're they've been, I don't know, thought of in different terms where we, you know, we can just assume that"
+  },
+  {
+   "start": 511.2,
+   "end": 516.72,
+   "text": "they hire the best of the best in in quotes, people who graduated from like prestigious universities."
+  },
+  {
+   "start": 516.96,
+   "end": 519.28,
+   "text": "But you know, these companies meritocracy, right?"
+  },
+  {
+   "start": 519.44,
+   "end": 520.64,
+   "text": "Yeah, yeah, exactly, exactly."
+  },
+  {
+   "start": 520.8,
+   "end": 536.64,
+   "text": "But I think, you know, after this, after the pandemic, like if these companies have difficult um financial situations, they might think, well, why do we have to pay 500K like in terms of fully loaded cost for a software engineer in the Bay Area when we could just go to Eastern Europe?"
+  },
+  {
+   "start": 536.8,
+   "end": 553.94,
+   "text": "And the I think the the most um visible case of unionization among software engineers that happened recently was this company, um, Linetics, which, you know, based in San Francisco and a few other cities, uh, they fired all their software engineers and then outsourced those jobs to Eastern Europe"
+  },
+  {
+   "start": 553.94,
+   "end": 555.04,
+   "text": "because they could."
+  },
+  {
+   "start": 555.2,
+   "end": 563.44,
+   "text": "And you know what, companies have been doing this for like a pretty long time, and it's not it's not a situation that they're, you know, they're always gonna go for."
+  },
+  {
+   "start": 563.52,
+   "end": 568.48,
+   "text": "And they're always, there's always like variance among different, you know, CEOs and what they care about."
+  },
+  {
+   "start": 568.56,
+   "end": 571.28,
+   "text": "And if um, and it depends on the kind of product they're building."
+  },
+  {
+   "start": 571.36,
+   "end": 584.56,
+   "text": "Some products are harder to like offshore than others, but I think this is something we should be on the lookout for because like what is stopping companies from realizing that they can save on salary, like Zoom, for example, it's a US company."
+  },
+  {
+   "start": 584.72,
+   "end": 587.28,
+   "text": "I believe a lot of its software is built in China."
+  },
+  {
+   "start": 587.68,
+   "end": 598.24,
+   "text": "And, you know, there, I'm sure there are a lot more companies where they give the impression of being, you know, based in the Bay Area or whatever, but actually they've offshore a lot of their engineering at much lower labor costs."
+  },
+  {
+   "start": 598.32,
+   "end": 603.04,
+   "text": "And unless those workers unionize and demand better treatment, then it's just going to be a race to the bottom."
+  },
+  {
+   "start": 603.2,
+   "end": 604.4,
+   "text": "So that's something that worries me."
+  },
+  {
+   "start": 604.56,
+   "end": 608.88,
+   "text": "And I mean, to the what you're saying about Instacart, I mean, I think I think you're absolutely right in that."
+  },
+  {
+   "start": 608.96,
+   "end": 614.16,
+   "text": "It's partly to blame on the customer, but more so on the company, because the company is benefiting from the fact."
+  },
+  {
+   "start": 614.24,
+   "end": 618.24,
+   "text": "Like it, it knows that customers are doing this and it's allowing it."
+  },
+  {
+   "start": 618.4,
+   "end": 630.72,
+   "text": "And it's, you know, it's probably saying, like, well, if we didn't give customers the ability to do this, then they would just go with another app, in which case it's like they're aware that they're profiting from this feature and it's they know it's immoral."
+  },
+  {
+   "start": 630.88,
+   "end": 638.56,
+   "text": "So yeah, I think this just illustrates the, I don't know, the moral failings of this idea of customer obsession, which Amazon also loves."
+  },
+  {
+   "start": 638.72,
+   "end": 641.76,
+   "text": "And a lot of these companies are just like, all we have to do is satisfy the customer."
+  },
+  {
+   "start": 641.84,
+   "end": 643.68,
+   "text": "Well, sometimes the customer is a jerk."
+  },
+  {
+   "start": 643.84,
+   "end": 647.44,
+   "text": "Sometimes the customer is going to do things that are like bad for other people."
+  },
+  {
+   "start": 647.52,
+   "end": 650.64,
+   "text": "And your job as a platform is to prevent that from happening."
+  },
+  {
+   "start": 650.72,
+   "end": 652.8,
+   "text": "Because otherwise, then what what are you doing?"
+  },
+  {
+   "start": 652.96,
+   "end": 658.16,
+   "text": "Like, what are you what is the purpose of you having this power and making all this money?"
+  },
+  {
+   "start": 658.64,
+   "end": 660.24,
+   "text": "I think that's a really good point."
+  },
+  {
+   "start": 660.48,
+   "end": 678.72,
+   "text": "And with regard to what you're saying, like there are so many people working from home right now, and there are a lot of people who work in tech who might feel that like they have one of these kind of software jobs, they're one of these white-collar employees, so they are safe, right?"
+  },
+  {
+   "start": 679.28,
+   "end": 689.36,
+   "text": "I think there's been a lot more reporting that's been going on about this in the past few years, kind of the the sort of two-tier system that has developed at a lot of these tech companies."
+  },
+  {
+   "start": 689.52,
+   "end": 699.6,
+   "text": "I know Google is the one that sort of gets the most attention for this, where um you have the full-time workers who kind of get all the benefits, um, get the better pay."
+  },
+  {
+   "start": 700.0,
+   "end": 708.64,
+   "text": "But then there are contractors who are often doing the exact same sort of job, but they are paid worse, they don't get the benefits."
+  },
+  {
+   "start": 708.96,
+   "end": 719.2,
+   "text": "And we saw in response to COVID-19 that the full-time employees were able to work from home, but then initially the contractors were not, right?"
+  },
+  {
+   "start": 719.44,
+   "end": 726.4,
+   "text": "And they were told that they still needed to go into the office because it wasn't like in their contract, you know, and they couldn't go away."
+  },
+  {
+   "start": 726.96,
+   "end": 746.1,
+   "text": "Um But then there are also a lot of workers, especially with these startups that are going on and and with these companies that are trying to promote this concept of like remote work and working from anywhere anywhere and all this sort of stuff that take advantage of co-working spaces, WeWorks,"
+  },
+  {
+   "start": 746.1,
+   "end": 747.2,
+   "text": "things like that."
+  },
+  {
+   "start": 747.44,
+   "end": 753.28,
+   "text": "And obviously, WeWork has been in the news a lot in the past year with kind of the collapse that has happened."
+  },
+  {
+   "start": 753.52,
+   "end": 763.28,
+   "text": "Um, and you know, we we were all gawking a few months ago at how it looked like Adam Newman was getting this billion dollar payout, and now it looks like he's not gonna get that because SoftBank is pulling out."
+  },
+  {
+   "start": 763.6,
+   "end": 767.92,
+   "text": "So if we're looking at WeWork in particular, are they going to come back?"
+  },
+  {
+   "start": 768.08,
+   "end": 770.96,
+   "text": "What is going to happen with coworking in the future?"
+  },
+  {
+   "start": 771.12,
+   "end": 772.32,
+   "text": "Like, is that gonna be a thing?"
+  },
+  {
+   "start": 772.4,
+   "end": 774.0,
+   "text": "Like, what's going on here, right?"
+  },
+  {
+   "start": 774.24,
+   "end": 781.04,
+   "text": "Yeah, the WeWork case is so interesting just because like the times we're living in now are the worst possible times for WeWork."
+  },
+  {
+   "start": 781.12,
+   "end": 788.32,
+   "text": "And WeWork was already struggling before the pandemic, but they were struggling in a way that seemed like they could still turn it around."
+  },
+  {
+   "start": 788.56,
+   "end": 792.0,
+   "text": "And now it's like it's very unclear what's gonna happen."
+  },
+  {
+   "start": 792.24,
+   "end": 803.76,
+   "text": "I I think SouthBank is gonna try their best to do what they can with WeWork, even though it's not clear what they actually have other than just like contracts with um buildings, right?"
+  },
+  {
+   "start": 804.0,
+   "end": 809.6,
+   "text": "But SouthBank has said that they want to install a new management team and like try to turn profitable at some point."
+  },
+  {
+   "start": 809.84,
+   "end": 823.68,
+   "text": "But I I think what's really interesting about WeWork is the fact that like it's easy for us to make fun of the business model just because there isn't really anything innovative there and it's not financially, you know, it doesn't actually make sense financially, right?"
+  },
+  {
+   "start": 823.76,
+   "end": 829.84,
+   "text": "Because they're they're counting on um making profit through just like branding, essentially."
+  },
+  {
+   "start": 829.92,
+   "end": 838.16,
+   "text": "They they want to have these buildings that are WeWork branded with great like design and um aesthetics, but without anything, without actual technology."
+  },
+  {
+   "start": 838.4,
+   "end": 844.48,
+   "text": "And we can make fun of that, but at the same time, I think it's important to remember that this is what most of the economy relies on."
+  },
+  {
+   "start": 844.64,
+   "end": 845.92,
+   "text": "Like, what is Nike?"
+  },
+  {
+   "start": 846.24,
+   "end": 847.92,
+   "text": "What does Nike have that's technology?"
+  },
+  {
+   "start": 848.0,
+   "end": 851.84,
+   "text": "They they don't really have anything, they have a brand and they're good at coordinating."
+  },
+  {
+   "start": 851.92,
+   "end": 861.76,
+   "text": "Um they they have contracts with like basketball players, universities, sport, sporting events, and they've used that to try to like inflate the value of the brand."
+  },
+  {
+   "start": 861.92,
+   "end": 869.52,
+   "text": "Meanwhile, all the actual work is done by third-party suppliers who are paid like almost nothing to you know make the actual product."
+  },
+  {
+   "start": 869.68,
+   "end": 885.55,
+   "text": "And I think the I think what WeWork is trying to do is like it's actually closer to you know a Nike, where the whole point is to create of create this brand with this artificially high value, get people uh to just like have loyalty to the brand, even though there's no actual reason to be loyal to"
+  },
+  {
+   "start": 885.55,
+   "end": 886.08,
+   "text": "the brand."
+  },
+  {
+   "start": 886.16,
+   "end": 894.56,
+   "text": "And then through that, get this kind of like monopoly over real estate so that eventually it doesn't really matter if you like WeWork or not, you know, there's no choice."
+  },
+  {
+   "start": 894.64,
+   "end": 895.92,
+   "text": "Everything is a WeWork."
+  },
+  {
+   "start": 896.08,
+   "end": 908.88,
+   "text": "Um, and you know, I in a in a weird way, I almost feel bad for WeWork for not having achieved that because this is like the capitalist dream that, you know, that entrepreneurs were taught was uh attainable for them."
+  },
+  {
+   "start": 909.12,
+   "end": 913.04,
+   "text": "And I think in a sense, like Adam Newman, he did almost everything right."
+  },
+  {
+   "start": 913.12,
+   "end": 921.44,
+   "text": "Maybe he was just a little bit too uh, he was he was a little bit too off the rails, like you know, the whole walking around barefoot, just like saying really weird things."
+  },
+  {
+   "start": 921.6,
+   "end": 923.28,
+   "text": "I think, I think he could have made it."
+  },
+  {
+   "start": 923.36,
+   "end": 930.0,
+   "text": "I think in another world he would have been like hailed as Steve Jobs or something or Jeff Bezos and just he wasn't quite there."
+  },
+  {
+   "start": 930.08,
+   "end": 932.88,
+   "text": "So, you know, let's pour one out for uh Adam Newman."
+  },
+  {
+   "start": 932.96,
+   "end": 934.32,
+   "text": "He almost made it."
+  },
+  {
+   "start": 934.72,
+   "end": 936.64,
+   "text": "I I'm not sure I can join you on that one."
+  },
+  {
+   "start": 936.72,
+   "end": 937.52,
+   "text": "I'm very sorry."
+  },
+  {
+   "start": 938.32,
+   "end": 939.84,
+   "text": "I mean, I don't feel too bad for him."
+  },
+  {
+   "start": 939.92,
+   "end": 941.2,
+   "text": "He still has like six houses."
+  },
+  {
+   "start": 941.44,
+   "end": 947.28,
+   "text": "He bought like a$20 million house just like um in Marin, like uh across across the bridge."
+  },
+  {
+   "start": 947.36,
+   "end": 948.88,
+   "text": "And I've looked at photos of it."
+  },
+  {
+   "start": 949.04,
+   "end": 950.4,
+   "text": "It's like it's absurd."
+  },
+  {
+   "start": 950.48,
+   "end": 953.28,
+   "text": "Like no one deserves to live in a house like that."
+  },
+  {
+   "start": 953.52,
+   "end": 960.88,
+   "text": "Um sorry, so to your to your point earlier, you were talking about uh what's gonna happen to like like software engineering jobs, like white-collar tech jobs."
+  },
+  {
+   "start": 961.04,
+   "end": 968.56,
+   "text": "And I think the thing that I keep thinking about is there's always gonna be this like tech aristocracy, this like layer on top that coordinates everything."
+  },
+  {
+   "start": 968.64,
+   "end": 985.52,
+   "text": "And so what we're seeing um with other sectors that have automated more and have uh found a way to expand their operations is that even though you can, you know, you you might hire like 100,000 more workers doing jobs that are coded as low skill, you still need some people on top to coordinate that."
+  },
+  {
+   "start": 985.6,
+   "end": 990.08,
+   "text": "And so you can see this in like pretty much any company that uses any kind of technology."
+  },
+  {
+   "start": 990.24,
+   "end": 996.4,
+   "text": "Um, company like Uber, they have software engineers writing the algorithms that coordinate um among the drivers."
+  },
+  {
+   "start": 996.56,
+   "end": 1004.16,
+   "text": "For a call center, you have uh people who are writing the algorithms that like surveil call center workers and make sure that they're always like happy."
+  },
+  {
+   "start": 1004.32,
+   "end": 1014.0,
+   "text": "And I think with any of these companies, even as they automate away more of the work that software engineers would traditionally do, there's always gonna be a small layer of software engineers on top who are needed to like maintain that."
+  },
+  {
+   "start": 1014.16,
+   "end": 1019.76,
+   "text": "And those jobs are, you know, of course, those are gonna go to the people who are already kind of privileged in the industry."
+  },
+  {
+   "start": 1019.84,
+   "end": 1026.64,
+   "text": "It's gonna go to the white men who've gone to Stanford or whatever and who have been able to like, you know, have good resumes."
+  },
+  {
+   "start": 1026.8,
+   "end": 1026.96,
+   "text": "Yeah."
+  },
+  {
+   "start": 1027.04,
+   "end": 1043.21,
+   "text": "And I think as the industry gets more and more diverse, we're gonna see more of this stratification where the women, people of color, people who have non-traditional backgrounds, who just haven't been given as much um leeway in the industry, they're gonna get the like shitty contract jobs where, you"
+  },
+  {
+   "start": 1043.21,
+   "end": 1049.36,
+   "text": "know, there's no pay stability, there's no economic security, like it's just they're gonna get the the worst jobs."
+  },
+  {
+   "start": 1049.44,
+   "end": 1052.32,
+   "text": "And I think this is something that we see in like other industries as well."
+  },
+  {
+   "start": 1052.64,
+   "end": 1055.12,
+   "text": "Tech is not is not immune to that."
+  },
+  {
+   "start": 1055.28,
+   "end": 1066.24,
+   "text": "Um, the tr the economic trends that drive bifurcation of um of work, you know, that's gonna come to tech eventually, and it already is, like as you're saying with the contract workers at Google."
+  },
+  {
+   "start": 1066.64,
+   "end": 1077.84,
+   "text": "Yeah, and like I feel like we might even see um because you say that like this this automation also results in sort of greater surveillance of the workforce as well, right?"
+  },
+  {
+   "start": 1077.92,
+   "end": 1081.76,
+   "text": "And and keeping better track of everything that they're doing."
+  },
+  {
+   "start": 1082.0,
+   "end": 1096.4,
+   "text": "Um, and I was just reading the other day that with everyone working at home now, all of a sudden um like companies are investing a ton of money to buy these systems that can like track everything that you're doing on your computer."
+  },
+  {
+   "start": 1096.64,
+   "end": 1101.6,
+   "text": "And I remember like working in a call center when they had like they had these systems, right?"
+  },
+  {
+   "start": 1101.68,
+   "end": 1118.31,
+   "text": "So they could see like everything that you were doing, and you would just be like sitting there at your desk wondering like even like if you're taking a call, if you're not taking a call, like you're sitting there and you're like, is someone like is some manager somewhere sitting at their desk, like"
+  },
+  {
+   "start": 1118.31,
+   "end": 1122.08,
+   "text": "watching my screen and seeing everything that's happening right now?"
+  },
+  {
+   "start": 1122.48,
+   "end": 1141.22,
+   "text": "Like it's just mind-boggling, and then to think that like you're at home, you're like you know, you're like you're in the comfort of your home, you're in this private space, but like still they might be able to like log into your computer and like see what you're doing and see what you're typing at"
+  },
+  {
+   "start": 1141.22,
+   "end": 1143.6,
+   "text": "that moment, like it's madness, right?"
+  },
+  {
+   "start": 1143.92,
+   "end": 1151.2,
+   "text": "So like it I think it's really worrying that they're doing this in response to the working at home, but to what degree is this going to continue later?"
+  },
+  {
+   "start": 1151.52,
+   "end": 1163.84,
+   "text": "And and also like we're we're seeing these uh technologies increasingly um moving into our homes, moving into our cities that are tracking the things that we do in urban space, in our homes."
+  },
+  {
+   "start": 1164.0,
+   "end": 1170.72,
+   "text": "Um, like there was this story I saw the other day, you were telling me about it, that is kind of tracking people who aren't paying their rents, right?"
+  },
+  {
+   "start": 1170.96,
+   "end": 1183.2,
+   "text": "So this tech is being used in this way at work, at home, in cities, everywhere that is kind of surveilling us, and it makes me very worried about where we're going."
+  },
+  {
+   "start": 1183.44,
+   "end": 1189.04,
+   "text": "And so, like, I don't know if you have any thoughts on that or if you're seeing any further progression in that direction."
+  },
+  {
+   "start": 1189.2,
+   "end": 1189.92,
+   "text": "Um, yeah."
+  },
+  {
+   "start": 1190.24,
+   "end": 1205.04,
+   "text": "Yeah, I think what we're seeing now is this really dystopic future that maybe some of us have um I like I definitely did not see this coming when I, you know, first started learning about technology and the tech industry."
+  },
+  {
+   "start": 1205.2,
+   "end": 1211.6,
+   "text": "It was, it always felt to me like something that was just for the better betterment of humanity or something, right?"
+  },
+  {
+   "start": 1211.68,
+   "end": 1216.08,
+   "text": "Like I didn't have a good understanding of the negative use cases that technology could be put to."
+  },
+  {
+   "start": 1216.24,
+   "end": 1223.76,
+   "text": "But now it's I think it's it's becoming very clear that technology is going to be used for the most lucrative purposes."
+  },
+  {
+   "start": 1224.0,
+   "end": 1229.12,
+   "text": "And what that means is like extracting money from workers, extracting money from renters."
+  },
+  {
+   "start": 1229.28,
+   "end": 1239.52,
+   "text": "Um and I mean with uh with Zoom, I think what's interesting about Zoom is there's been some controversy over um if whether or not it's tracking the programs on your computer."
+  },
+  {
+   "start": 1239.68,
+   "end": 1241.44,
+   "text": "And it's like, yeah, of course, of course it is."
+  },
+  {
+   "start": 1241.52,
+   "end": 1242.4,
+   "text": "It's enterprise software."
+  },
+  {
+   "start": 1242.56,
+   "end": 1245.92,
+   "text": "The whole purpose of enterprise software is to make your workers more productive."
+  },
+  {
+   "start": 1246.08,
+   "end": 1249.28,
+   "text": "And maybe that comes in the form of you know surveillance."
+  },
+  {
+   "start": 1249.44,
+   "end": 1260.08,
+   "text": "Um, I'm sure there are people working on like machine learning to figure out uh if a worker's be more or less productive, so you don't have to like physically, you know, have a manager watching them."
+  },
+  {
+   "start": 1260.16,
+   "end": 1262.24,
+   "text": "It's just you're managed by an algorithm."
+  },
+  {
+   "start": 1262.32,
+   "end": 1266.32,
+   "text": "I mean, that's that's exactly what I'd invest in if I was like an investor with no morals."
+  },
+  {
+   "start": 1266.48,
+   "end": 1269.84,
+   "text": "This is just the the trend of where where technology is going."
+  },
+  {
+   "start": 1270.08,
+   "end": 1278.08,
+   "text": "And you know, to what you were saying about the about tracking people who don't pay rent, yeah, there's this company called Neighborly, which I think is hilarious that they've called themselves that."
+  },
+  {
+   "start": 1278.16,
+   "end": 1280.32,
+   "text": "It's spelled N-A-B-O-R-L-Y."
+  },
+  {
+   "start": 1281.12,
+   "end": 1282.88,
+   "text": "Of course, you have to misspell it, right?"
+  },
+  {
+   "start": 1283.04,
+   "end": 1285.2,
+   "text": "Like that's what every startup has to do."
+  },
+  {
+   "start": 1285.6,
+   "end": 1288.32,
+   "text": "It feels like something you'd find on HBO Silicon Valley."
+  },
+  {
+   "start": 1288.4,
+   "end": 1289.52,
+   "text": "Like it's it's that bad."
+  },
+  {
+   "start": 1289.68,
+   "end": 1297.2,
+   "text": "Um, and I think what's really sinister about them is that the the rhetoric around the company is that is that of like social justice language?"
+  },
+  {
+   "start": 1297.44,
+   "end": 1304.64,
+   "text": "They they talk about how they're like, you know, they they recognize that things are hard for renters, they're trying to help renters, but they're serving landlords."
+  },
+  {
+   "start": 1304.72,
+   "end": 1315.6,
+   "text": "And like tenants don't really have a product for it's like it's not built for tenants, it's built for landlords so they can figure out like, you know, which tenant should they accept?"
+  },
+  {
+   "start": 1315.68,
+   "end": 1319.76,
+   "text": "And like it's basically like credit scores or like background check for tenants."
+  },
+  {
+   "start": 1320.48,
+   "end": 1324.08,
+   "text": "Yeah, they're trying to help you by making sure that you can never rent a place in the future, right?"
+  },
+  {
+   "start": 1324.32,
+   "end": 1328.24,
+   "text": "Yeah, and and I think they so they they talk about how they're trying to end like discrimination."
+  },
+  {
+   "start": 1328.32,
+   "end": 1331.28,
+   "text": "And it's like it sounds like it sounds like they're they almost believe it."
+  },
+  {
+   "start": 1331.36,
+   "end": 1341.6,
+   "text": "Like the CEO seems like a guy who really believes what he's saying, and that the goal is to try to end discrimination based on like, I don't know, race or nationality or something like that."
+  },
+  {
+   "start": 1341.76,
+   "end": 1347.92,
+   "text": "But at the same time, it's very obviously about discrimination based on economic circumstances."
+  },
+  {
+   "start": 1348.08,
+   "end": 1359.04,
+   "text": "And like it's it's kind of funny to me how people like that can think, oh yeah, racism is bad, but discriminating against someone who works uh, you know, a low-wage job where they don't have a lot of savings, that's fine."
+  },
+  {
+   "start": 1359.12,
+   "end": 1360.08,
+   "text": "That's just good business."
+  },
+  {
+   "start": 1360.16,
+   "end": 1374.0,
+   "text": "And I think that to me speaks to the fundamental untenability of our economic system, where it's like, we've gone to the point where we've at least, you know, people who are more progressive agree that it's bad to discriminate for things like gender or race."
+  },
+  {
+   "start": 1374.24,
+   "end": 1378.08,
+   "text": "But it's okay to discriminate if someone just is unable to make money."
+  },
+  {
+   "start": 1378.24,
+   "end": 1380.32,
+   "text": "And it's like, that doesn't make any sense to me."
+  },
+  {
+   "start": 1380.4,
+   "end": 1395.28,
+   "text": "And so I think, yeah, coming to that realization was part of what made me just so frustrated with Silicon Valley and like, you know, the world in the first place, because there's this um, this veneer of like social justice language that if you look closer, it's not being lived up to."
+  },
+  {
+   "start": 1395.44,
+   "end": 1398.32,
+   "text": "Like all these tech companies that claim they're making the world a better place."
+  },
+  {
+   "start": 1398.48,
+   "end": 1408.0,
+   "text": "Once you take a look at what they're actually doing and how they really operate behind the scenes, you realize that the the rhetoric is just it's just like PR."
+  },
+  {
+   "start": 1408.16,
+   "end": 1415.6,
+   "text": "I don't think they actually believe in it, or if they do, they've found a way to rationalize to themselves um like the fact that they're not living up to it."
+  },
+  {
+   "start": 1415.68,
+   "end": 1418.64,
+   "text": "And it's it's really, you know, it's really disorienting."
+  },
+  {
+   "start": 1418.72,
+   "end": 1419.68,
+   "text": "It's really tragic."
+  },
+  {
+   "start": 1420.16,
+   "end": 1424.88,
+   "text": "I think that's a good transition to move us into talking about your book as well."
+  },
+  {
+   "start": 1425.12,
+   "end": 1434.0,
+   "text": "Um, because obviously that kind of criticism of the way that Silicon Valley operates is is really core to what you're talking about, right?"
+  },
+  {
+   "start": 1434.4,
+   "end": 1451.8,
+   "text": "And before we get into your like specific criticisms and kind of your ideas for how we could make it better, I think that one of the most powerful aspects of your book is that you don't take this kind of like traditional left-wing nonfiction book where you kind of like give us the historical"
+  },
+  {
+   "start": 1451.8,
+   "end": 1468.96,
+   "text": "perspective and then give us a bit of theory, make your dig at neoliberalism, like kind of then kind of like give us our criticisms of like the near past and the present, and then give us a few chapters on like how to fix things, and then it's like, all right, perfect, here we go, right?"
+  },
+  {
+   "start": 1469.2,
+   "end": 1481.04,
+   "text": "Um because instead you treat it a bit more like a memoir, and you kind of bring us through your own personal development and how your ideas evolved over that time, right?"
+  },
+  {
+   "start": 1481.52,
+   "end": 1504.01,
+   "text": "So if you just want to tell me why you decided to structure it in that way and like how how that evolution worked for you and how you kind of went from really believing in these kind of mantras and kind of myths of the tech industry to seeing that, you know, maybe it's not all cracked up to be and"
+  },
+  {
+   "start": 1504.01,
+   "end": 1512.24,
+   "text": "doesn't work exactly the way that this top hierarchy that you're talking about is really presenting it to be."
+  },
+  {
+   "start": 1512.64,
+   "end": 1513.12,
+   "text": "Yeah, sure."
+  },
+  {
+   "start": 1513.28,
+   "end": 1530.0,
+   "text": "So I mean, first on the way I decided to structure the book, um, I wrote it as memoir, partly because that was the way that felt true to me, because I I wanted to make this case for how the tech industry had the seed of potential, but just blew it."
+  },
+  {
+   "start": 1530.08,
+   "end": 1533.68,
+   "text": "And for for reasons that were maybe outside the control of the people in the industry."
+  },
+  {
+   "start": 1533.84,
+   "end": 1536.24,
+   "text": "And I wanted to make clear that it was a structural problem."
+  },
+  {
+   "start": 1536.48,
+   "end": 1543.76,
+   "text": "And so when I thought about how I could make that case, I had this, I guess the audience I pictured in my mind was like a younger myself."
+  },
+  {
+   "start": 1543.84,
+   "end": 1547.68,
+   "text": "Like I was like, you know, me of like five years ago when I was just doing my startup."
+  },
+  {
+   "start": 1547.92,
+   "end": 1555.44,
+   "text": "How would I explain to me then that all of these problems exist and that the, you know, the the worldview that you've been led to believe is wrong?"
+  },
+  {
+   "start": 1555.68,
+   "end": 1558.96,
+   "text": "And I thought, well, I I don't know how I got to this point really."
+  },
+  {
+   "start": 1559.2,
+   "end": 1564.72,
+   "text": "All I know is like if I retrace my steps, I was a Silicon Valley believer like five years ago and now I'm not."
+  },
+  {
+   "start": 1564.8,
+   "end": 1572.0,
+   "text": "So I thought, if I want to reach people who are kind of like I was five years ago, I would have to take them through the steps that I went to."
+  },
+  {
+   "start": 1572.24,
+   "end": 1580.0,
+   "text": "Because otherwise, like I couldn't find a way to connect the dots without like going through my own personal story because that's just like how I lived it."
+  },
+  {
+   "start": 1580.16,
+   "end": 1583.2,
+   "text": "Um and I also wanted to write a book that wasn't just for leftists."
+  },
+  {
+   "start": 1583.36,
+   "end": 1595.04,
+   "text": "Like the hope with this book is that people who are either in tech or like interested in tech will read it, even if they've never heard of like anyone on the left before, and they'll think, oh, this is interesting."
+  },
+  {
+   "start": 1595.2,
+   "end": 1600.88,
+   "text": "Like there's this book is hinting at a way of thinking that I've never come across before."
+  },
+  {
+   "start": 1600.96,
+   "end": 1605.28,
+   "text": "And I want people to read the book and think, I should learn about the left."
+  },
+  {
+   "start": 1605.44,
+   "end": 1608.96,
+   "text": "Like I should read, you know, theory, I should go to events, I should talk to people."
+  },
+  {
+   "start": 1609.12,
+   "end": 1610.72,
+   "text": "That's kind of the point of the book."
+  },
+  {
+   "start": 1610.88,
+   "end": 1623.76,
+   "text": "Um, and yeah, I guess to kind of summarize how I got from there there to here, it was just, it was partly the time I lived through, I think, because my startup started in 2014, summer of 2014."
+  },
+  {
+   "start": 1623.84,
+   "end": 1630.0,
+   "text": "And at the time, that was like, at least from my perspective, that was like the peak of tech optimism."
+  },
+  {
+   "start": 1630.4,
+   "end": 1630.72,
+   "text": "Right?"
+  },
+  {
+   "start": 1630.8,
+   "end": 1632.64,
+   "text": "Like there are all these startups being formed."
+  },
+  {
+   "start": 1632.72,
+   "end": 1636.8,
+   "text": "Theranos had just been announced."
+  },
+  {
+   "start": 1636.96,
+   "end": 1639.52,
+   "text": "Uh there was a feature all over Fortune."
+  },
+  {
+   "start": 1639.6,
+   "end": 1644.24,
+   "text": "I think Fortune magazine was a was like the the first place to talk about Elizabeth Holmes."
+  },
+  {
+   "start": 1644.32,
+   "end": 1650.88,
+   "text": "And like I remember reading that story, summer of 2014, and sending it to all my co-founders and saying, guys, like this, she's so cool."
+  },
+  {
+   "start": 1651.04,
+   "end": 1652.32,
+   "text": "Like, she's such a boss."
+  },
+  {
+   "start": 1652.4,
+   "end": 1653.68,
+   "text": "I want to be like her."
+  },
+  {
+   "start": 1653.92,
+   "end": 1657.28,
+   "text": "Um and it was just, there are all these other startups coming out."
+  },
+  {
+   "start": 1657.44,
+   "end": 1658.48,
+   "text": "It just felt really exciting."
+  },
+  {
+   "start": 1658.56,
+   "end": 1672.72,
+   "text": "I think tech felt like this really fun, you know, dynamic place where uh it just it totally made sense for a motivated, ambitious young person to like try to join the tech industry and do a startup."
+  },
+  {
+   "start": 1673.12,
+   "end": 1677.04,
+   "text": "And then, you know, things kind of started taking a turn for the worst."
+  },
+  {
+   "start": 1677.28,
+   "end": 1679.28,
+   "text": "Maybe like 2015 for me."
+  },
+  {
+   "start": 1679.52,
+   "end": 1686.32,
+   "text": "Um a lot of stories came out about tech companies that were just not doing what they were supposed to be doing."
+  },
+  {
+   "start": 1686.4,
+   "end": 1692.32,
+   "text": "You know, Theranos, Theranos happened, like the fall of Theranos happened, um, Cambridge Analytica."
+  },
+  {
+   "start": 1693.2,
+   "end": 1696.64,
+   "text": "Uh, you know, Trump, Trump getting elected in 2016 was a big part of it."
+  },
+  {
+   "start": 1696.72,
+   "end": 1704.48,
+   "text": "But at the same time, there are all these other scandals around um tech in the way that tech was not actually doing what it was supposed to be doing."
+  },
+  {
+   "start": 1704.72,
+   "end": 1715.28,
+   "text": "There are all these stories about venture capitalists and um other like well-known people in well-known men in the tech industry abusing their positions of power to sexually harass women."
+  },
+  {
+   "start": 1715.76,
+   "end": 1728.88,
+   "text": "And I had I had a very until then I had a very um naive understanding of the tech industry where I really did believe in the idea of meritocracy and that people in the industry were just better than other industries."
+  },
+  {
+   "start": 1729.04,
+   "end": 1734.72,
+   "text": "Um, and so I found it difficult to square my knowledge of what was happening with my prior beliefs."
+  },
+  {
+   "start": 1734.8,
+   "end": 1742.16,
+   "text": "And so I was living through this weird time where um I was like watching what was happening in the world around me."
+  },
+  {
+   "start": 1742.32,
+   "end": 1759.81,
+   "text": "Uh, you know, everything from like Trump being elected to just the student debt crisis, the European debt crisis, um, learning about what life was like for most people who didn't go to a good college and realizing that like, oh, this is what the world is like, my own personal experience of assuming"
+  },
+  {
+   "start": 1759.81,
+   "end": 1767.36,
+   "text": "upward mobility, of like never having to, you know, never being broke, never having to worry about money, that was the exception."
+  },
+  {
+   "start": 1767.6,
+   "end": 1780.64,
+   "text": "And I think once that hit home for me, it I felt um, I was very confused, but I also found it hard to go back to the way I used to think about the world, which was just assuming that like the world is fine, it's a meritocracy."
+  },
+  {
+   "start": 1780.88,
+   "end": 1783.04,
+   "text": "If you work hard, you'll get what you deserve."
+  },
+  {
+   "start": 1783.12,
+   "end": 1785.84,
+   "text": "Um, because then it was very clear that that wasn't true."
+  },
+  {
+   "start": 1786.0,
+   "end": 1797.12,
+   "text": "And the the more I learned about when I started reading about like Uber drivers and how how little money they actually made, I that's when I kind of thought, like, oh, well, I feel like I've been lied to."
+  },
+  {
+   "start": 1797.2,
+   "end": 1801.28,
+   "text": "But if I if I if I've been lied to about that, then what else was I lied to about?"
+  },
+  {
+   "start": 1801.52,
+   "end": 1804.0,
+   "text": "And then, you know, it all kind of just started to unravel."
+  },
+  {
+   "start": 1804.08,
+   "end": 1808.88,
+   "text": "And I started reading books about the financial crisis, and then from there, books about capitalism."
+  },
+  {
+   "start": 1809.2,
+   "end": 1814.08,
+   "text": "I started like uh just, you know, going to like leftist events."
+  },
+  {
+   "start": 1814.16,
+   "end": 1818.48,
+   "text": "So when I when I moved, I moved to London to do a master's degree at the London School of Inequality."
+  },
+  {
+   "start": 1818.56,
+   "end": 1834.96,
+   "text": "And I mean, the degree was fine, but um I think what was the most eye-opening for me was like going to um protests and you know, like there'd be a bunch of Uber drivers or something who'd try to organize a strike and organize some sort of like protest at the Uber office."
+  },
+  {
+   "start": 1835.12,
+   "end": 1847.04,
+   "text": "And I'd go there and I'd be like, oh, I just I didn't realize that this was like a thing people could do, that there were workers who were angry and that there was also this established framework for figuring that out for like for struggling within capitalism."
+  },
+  {
+   "start": 1847.2,
+   "end": 1852.8,
+   "text": "Um so I mean, the the like year and a half that I spent in London was the the best time of my life."
+  },
+  {
+   "start": 1852.88,
+   "end": 1854.32,
+   "text": "Like it really just changed my life."
+  },
+  {
+   "start": 1854.48,
+   "end": 1856.08,
+   "text": "I was exposed to all these ideas."
+  },
+  {
+   "start": 1856.32,
+   "end": 1870.48,
+   "text": "Um yeah, and so part of the reason I wrote the book is because I wanted to distill my experience in and like help people understand that there is a path from being skeptical of the tech industry to doing something about it."
+  },
+  {
+   "start": 1870.72,
+   "end": 1873.84,
+   "text": "And you know, I'm not sure exactly what like doing something looks like."
+  },
+  {
+   "start": 1873.92,
+   "end": 1889.2,
+   "text": "It's it's more that I think um I'm thinking a lot about the people I know in the tech industry or the you know, the people who are like unhappy with their jobs in the tech industry, and they don't really have time to do a master's degree or to like go to all these events or read all these books."
+  },
+  {
+   "start": 1889.44,
+   "end": 1907.68,
+   "text": "But I think that they could they would find it valuable to have this um like a an attempt like my book to introduce them to these ideas that are you know maybe difficult to hear about otherwise because like it's not like left theory is that popular in mainstream media, uh, uh unfortunately."
+  },
+  {
+   "start": 1908.0,
+   "end": 1909.04,
+   "text": "It's a bit difficult to find, right?"
+  },
+  {
+   "start": 1909.28,
+   "end": 1916.96,
+   "text": "Yeah, although in recent years, like with you know with Bernie Sanders and AOC and stuff like people are talking about the left more, but it's still still not really mainstream."
+  },
+  {
+   "start": 1917.2,
+   "end": 1923.68,
+   "text": "Yeah, and the the perspective you get on it is always kind of I guess not necessarily how we would always describe it, right?"
+  },
+  {
+   "start": 1923.84,
+   "end": 1927.04,
+   "text": "When it's presented kind of from that liberal frame."
+  },
+  {
+   "start": 1927.28,
+   "end": 1939.36,
+   "text": "You know, there are a lot of people who even say that sometimes you often get the best kind of analyses of these things in the FT and some of like the business press because they actually kind of look at things the way that uh that we look at things, right?"
+  },
+  {
+   "start": 1939.84,
+   "end": 1961.47,
+   "text": "And so obviously when you uh get into your uh critique, which is uh really based on kind of that understanding and that evolution that uh you went through uh through those years, and probably not coincidentally, your uh evolution kind of coincided with uh this larger kind of change in uh the uh the"
+  },
+  {
+   "start": 1961.47,
+   "end": 1965.52,
+   "text": "public opinion and the public view of the tech industry."
+  },
+  {
+   "start": 1966.16,
+   "end": 1988.07,
+   "text": "Um and and you describe how kind of part of the issue here is that the system that tech is developed in results in like a a certain kind of technology that gets created because it needs to serve the profit motive, it needs to generate as much uh money as possible for the people who are investing in"
+  },
+  {
+   "start": 1988.07,
+   "end": 1988.8,
+   "text": "it, right?"
+  },
+  {
+   "start": 1989.28,
+   "end": 2008.8,
+   "text": "And so what are some of the uh solutions that you see to the way that tech is developed right now that would allow it to be developed in a way that actually serves the public good rather than the profit of you know, a really small number of really wealthy people?"
+  },
+  {
+   "start": 2009.12,
+   "end": 2010.16,
+   "text": "Yeah, that's a great question."
+  },
+  {
+   "start": 2010.32,
+   "end": 2011.52,
+   "text": "I I think so."
+  },
+  {
+   "start": 2011.6,
+   "end": 2022.48,
+   "text": "I I have a chapter in the book that's dedicated to like um the five different directions that I lay out for how we could reclaim our world from capital."
+  },
+  {
+   "start": 2022.56,
+   "end": 2037.36,
+   "text": "Because I see the problem here as you know, capital is directing the development of technology and it's directing it according to its interests, which could mean surveilling workers, surveilling tenants, um, can mean you know, locking people up in um in camps along the border."
+  },
+  {
+   "start": 2037.6,
+   "end": 2046.4,
+   "text": "Uh and the purposes to which technology is being put right now are just are not what most of us would choose if we had to say."
+  },
+  {
+   "start": 2046.56,
+   "end": 2054.32,
+   "text": "And so I think ultimately the goal is democratization of the development of technology and how we get there, I think there are like so many directions we can go to."
+  },
+  {
+   "start": 2054.48,
+   "end": 2058.8,
+   "text": "And I'm I'm pretty excited about like any steps in that direction."
+  },
+  {
+   "start": 2058.88,
+   "end": 2067.04,
+   "text": "But I think, you know, ultimately the world that I want to see will look very different to what we have today in a way that's like hard to imagine, right?"
+  },
+  {
+   "start": 2067.2,
+   "end": 2071.04,
+   "text": "Because the world that we live in now, I mean, I I live in San Francisco."
+  },
+  {
+   "start": 2071.2,
+   "end": 2076.72,
+   "text": "Um I don't I don't leave the house these days, but when I was leaving the house, I would walk past all these like startup billboards."
+  },
+  {
+   "start": 2076.8,
+   "end": 2080.64,
+   "text": "Um, I would walk past venture capital firms because they're a bunch in the area where I live."
+  },
+  {
+   "start": 2080.96,
+   "end": 2083.68,
+   "text": "And that's just like we just take that for granted."
+  },
+  {
+   "start": 2083.76,
+   "end": 2086.72,
+   "text": "That's such uh such a deep part of the social fabric."
+  },
+  {
+   "start": 2086.8,
+   "end": 2103.12,
+   "text": "Um, this idea of a venture capital firm uh directing like which startups get big, and that you know, you have these billionaires who, because they they either invested in the right thing or they won the startup lottery, um, they're they're not billionaires and they can do whatever they want."
+  },
+  {
+   "start": 2103.28,
+   "end": 2105.6,
+   "text": "And no one will ever hold them accountable for anything."
+  },
+  {
+   "start": 2105.76,
+   "end": 2107.2,
+   "text": "I think that all that has to change."
+  },
+  {
+   "start": 2107.28,
+   "end": 2108.56,
+   "text": "Like we can't have any more billionaires."
+  },
+  {
+   "start": 2108.72,
+   "end": 2110.16,
+   "text": "Just no, no more billionaires ever."
+  },
+  {
+   "start": 2110.32,
+   "end": 2110.96,
+   "text": "It's not okay."
+  },
+  {
+   "start": 2111.2,
+   "end": 2112.4,
+   "text": "I would I would like that, yeah."
+  },
+  {
+   "start": 2112.56,
+   "end": 2112.72,
+   "text": "Yeah."
+  },
+  {
+   "start": 2113.04,
+   "end": 2123.12,
+   "text": "What I noticed as well, like when I was in San Francisco, you would kind of see these these tech companies and these venture capital firms, but then the streets were just full of homeless people, right?"
+  },
+  {
+   "start": 2123.2,
+   "end": 2133.52,
+   "text": "Yes, yes, and like it's clear that there are a lot of people who are making a lot of money, but there are a lot of people who are really not benefiting from this at all and are actually being harmed by it."
+  },
+  {
+   "start": 2133.84,
+   "end": 2136.8,
+   "text": "Yeah, and this the way I see it is that's that's a feature, that's not a bug."
+  },
+  {
+   "start": 2136.96,
+   "end": 2138.48,
+   "text": "That's what the system is designed to do."
+  },
+  {
+   "start": 2138.56,
+   "end": 2140.48,
+   "text": "Like it's designed to increase inequality."
+  },
+  {
+   "start": 2140.64,
+   "end": 2145.12,
+   "text": "And what increasing inequality means is that some people will always be at the bottom."
+  },
+  {
+   "start": 2145.36,
+   "end": 2152.8,
+   "text": "And, you know, like the people who are in that system either have just have to find a way to live with that somehow, and they probably just tell themselves that they're better or something."
+  },
+  {
+   "start": 2152.88,
+   "end": 2153.84,
+   "text": "I don't, I don't know."
+  },
+  {
+   "start": 2153.92,
+   "end": 2160.88,
+   "text": "But um, going back to like things that we could do that that would be in the right direction, I think we should have more co-ops."
+  },
+  {
+   "start": 2161.2,
+   "end": 2166.08,
+   "text": "I think um some companies should be kind of nationalized or otherwise made to public utilities."
+  },
+  {
+   "start": 2166.16,
+   "end": 2167.92,
+   "text": "I think some things should be banned entirely."
+  },
+  {
+   "start": 2168.08,
+   "end": 2174.08,
+   "text": "I think like the amount of advertising that we see in our daily lives is just like, isn't it okay?"
+  },
+  {
+   "start": 2174.24,
+   "end": 2175.84,
+   "text": "This we can't have this any longer."
+  },
+  {
+   "start": 2175.92,
+   "end": 2177.92,
+   "text": "I think we need to step that back dramatically."
+  },
+  {
+   "start": 2178.0,
+   "end": 2185.52,
+   "text": "And that means companies like Google and Facebook that operate primarily with advertising money, they need to find a different business model."
+  },
+  {
+   "start": 2185.6,
+   "end": 2191.6,
+   "text": "Um, and that could just mean like maybe they're somehow like nationalized or otherwise made into like public goods."
+  },
+  {
+   "start": 2191.68,
+   "end": 2198.24,
+   "text": "Um, maybe their code is open source and taken care of by some sort of nonprofit or government entity."
+  },
+  {
+   "start": 2198.4,
+   "end": 2198.8,
+   "text": "I don't know."
+  },
+  {
+   "start": 2198.88,
+   "end": 2201.28,
+   "text": "I feel like there's a lot of ways that this could happen."
+  },
+  {
+   "start": 2201.44,
+   "end": 2209.52,
+   "text": "It's just ultimately comes down to like not having venture capitalists and then later like public shareholders owning these companies."
+  },
+  {
+   "start": 2209.6,
+   "end": 2211.2,
+   "text": "I think we need a different model."
+  },
+  {
+   "start": 2211.28,
+   "end": 2218.48,
+   "text": "Um, and a lot of the gig economy companies, they don't really have any anything other than just like this way of coordinating labor, right?"
+  },
+  {
+   "start": 2218.56,
+   "end": 2230.72,
+   "text": "Like they're the innovation that they've come up with is taking advantage of labor laws that are kind of confusing and finding a way to just like bulldoze over decades of worker struggle."
+  },
+  {
+   "start": 2230.96,
+   "end": 2235.44,
+   "text": "So that we can just fix just by like not allowing this loophole, right?"
+  },
+  {
+   "start": 2235.52,
+   "end": 2247.68,
+   "text": "Um, it's it's absolutely ridiculous that companies like Uber can claim they're the drivers are independent contractors and they they aren't responsible for anything when they're, you know, they direct how drivers can work."
+  },
+  {
+   "start": 2247.76,
+   "end": 2250.24,
+   "text": "Like they they have a lot of control over the way they work."
+  },
+  {
+   "start": 2250.32,
+   "end": 2252.0,
+   "text": "Um, and it's just it's absurd."
+  },
+  {
+   "start": 2252.08,
+   "end": 2254.0,
+   "text": "Uh I think we need to close that loophole."
+  },
+  {
+   "start": 2254.24,
+   "end": 2255.36,
+   "text": "What else?"
+  },
+  {
+   "start": 2255.84,
+   "end": 2259.84,
+   "text": "I think, yeah, in general, more public services, um, more worker rights."
+  },
+  {
+   "start": 2259.92,
+   "end": 2262.32,
+   "text": "Uh I think entrepreneurship should be thought of in a different way."
+  },
+  {
+   "start": 2262.4,
+   "end": 2264.24,
+   "text": "Like, I don't think we should get rid of entrepreneurship."
+  },
+  {
+   "start": 2264.32,
+   "end": 2270.88,
+   "text": "I think it's that entrepreneurship needs to be done without the profit motive, without like venture capitalists taking a stake."
+  },
+  {
+   "start": 2271.12,
+   "end": 2274.56,
+   "text": "And the the goal should be like delivering a public service, right?"
+  },
+  {
+   "start": 2274.64,
+   "end": 2289.36,
+   "text": "The your goal should be um starting something that is useful to a lot of people, whether or not you get rich, like just the idea that people can become wealthy through entrepreneurship, I think completely skews um the whatever good there is in entrepreneurship."
+  },
+  {
+   "start": 2289.52,
+   "end": 2296.96,
+   "text": "It has been completely twisted by the fact that people can get rich off of it, which is how you get to people like Adam Newman or Elizabeth Holmes."
+  },
+  {
+   "start": 2297.04,
+   "end": 2310.64,
+   "text": "You have people who just, I don't know if maybe they they meant well in the first place, but what you end up with is someone who's so corrupted by the idea of like money and power that they're not, they just like lie and they cheat and they're basically grifters."
+  },
+  {
+   "start": 2310.72,
+   "end": 2313.44,
+   "text": "And Billy McFarland of Fire Festival is another example."
+  },
+  {
+   "start": 2313.92,
+   "end": 2323.44,
+   "text": "Um, the the a system that incentivizes people to follow the money, follow like the money and the power and the fame, it's just gonna breed the worst kinds of people."
+  },
+  {
+   "start": 2323.6,
+   "end": 2324.24,
+   "text": "So yeah."
+  },
+  {
+   "start": 2324.72,
+   "end": 2326.72,
+   "text": "And I think that's really a key piece, right?"
+  },
+  {
+   "start": 2327.2,
+   "end": 2343.74,
+   "text": "If we take these people out of their powerful positions and their ability to direct everything that happens, and we put the workers in control so they are actually deciding how these things get built, then we can potentially have a much better future and develop technology that works for the common"
+  },
+  {
+   "start": 2343.74,
+   "end": 2347.28,
+   "text": "good instead of the private profits of these individuals, right?"
+  },
+  {
+   "start": 2348.08,
+   "end": 2354.88,
+   "text": "So I think your book has a lot of like really big ideas that people can think about, right?"
+  },
+  {
+   "start": 2355.12,
+   "end": 2358.4,
+   "text": "And uh obviously I'm going to recommend everyone go buy your book."
+  },
+  {
+   "start": 2358.96,
+   "end": 2365.84,
+   "text": "Um but if they want some other things to read as well, like obviously you need to buy Wendy's Abolish Silicon Valley."
+  },
+  {
+   "start": 2366.32,
+   "end": 2380.16,
+   "text": "But what are some other things that you've been reading lately that really stands out to you that you think would help say the listeners think about the things that you're thinking about or see a new way to imagine text feature?"
+  },
+  {
+   "start": 2380.48,
+   "end": 2381.04,
+   "text": "Great question."
+  },
+  {
+   "start": 2381.12,
+   "end": 2389.36,
+   "text": "So I've been reading a lot of labor history lately, and that's something that really is just blowing my mind because you know, I didn't learn any of this stuff in school."
+  },
+  {
+   "start": 2389.68,
+   "end": 2392.56,
+   "text": "I didn't learn it through like the media or anything."
+  },
+  {
+   "start": 2392.72,
+   "end": 2396.08,
+   "text": "This is all stuff that happened that I just had no idea about."
+  },
+  {
+   "start": 2396.16,
+   "end": 2402.0,
+   "text": "And I think that gave me a very naive and inaccurate understanding of how the world worked and my place in it."
+  },
+  {
+   "start": 2402.16,
+   "end": 2416.32,
+   "text": "And so I would definitely recommend anyone who has a job or may have a job in the future to just like read labor history and understand where um workers' rights came from and how and the kind of struggle it took to get to the point where we are now."
+  },
+  {
+   "start": 2416.64,
+   "end": 2417.44,
+   "text": "I recommend that."
+  },
+  {
+   "start": 2417.52,
+   "end": 2420.72,
+   "text": "Um, in terms of tech criticism, I love Logic magazine."
+  },
+  {
+   "start": 2420.8,
+   "end": 2424.72,
+   "text": "I think Logic Magazine has some of the most like fantastic writing on tech out there."
+  },
+  {
+   "start": 2424.88,
+   "end": 2429.6,
+   "text": "So I'd recommend to anyone just like pick up um pick up an issue, any issue."
+  },
+  {
+   "start": 2429.68,
+   "end": 2432.88,
+   "text": "Uh I read the Nature issue recently, and it's just it's stunning."
+  },
+  {
+   "start": 2432.96,
+   "end": 2434.4,
+   "text": "It's so beautiful."
+  },
+  {
+   "start": 2434.64,
+   "end": 2437.52,
+   "text": "Um, yeah, Logic magazine and labor history."
+  },
+  {
+   "start": 2437.76,
+   "end": 2439.12,
+   "text": "Those are my recommendations."
+  },
+  {
+   "start": 2439.6,
+   "end": 2449.28,
+   "text": "Fantastic recommendations, and they go together really well because Ben Tarnoff, of course, who is one of the founders of Logic Magazine, is also very focused on the history, right?"
+  },
+  {
+   "start": 2449.36,
+   "end": 2450.56,
+   "text": "And knowing the history."
+  },
+  {
+   "start": 2451.28,
+   "end": 2452.56,
+   "text": "Thank you so much, Wendy."
+  },
+  {
+   "start": 2452.64,
+   "end": 2455.2,
+   "text": "It's been great talking with you, and hopefully we'll talk again soon."
+  },
+  {
+   "start": 2455.44,
+   "end": 2456.24,
+   "text": "Yeah, thanks for having me."
+  },
+  {
+   "start": 2456.88,
+   "end": 2461.52,
+   "text": "Wendy Liu is the author of Abolish Silicon Valley, How to Liberate Technology from Capitalism."
+  },
+  {
+   "start": 2462.08,
+   "end": 2465.68,
+   "text": "It was published by Repeater Books, and you can buy it at repeaterbooks.com."
+  },
+  {
+   "start": 2466.16,
+   "end": 2471.28,
+   "text": "Hopefully from your local independent bookstore or library and anywhere else that sells books."
+  },
+  {
+   "start": 2472.0,
+   "end": 2473.6,
+   "text": "Thanks for listening to Tech Won't Save Us."
+  },
+  {
+   "start": 2474.16,
+   "end": 2477.76,
+   "text": "Make sure to leave a review on Apple or anywhere else you listen to podcasts."
+  },
+  {
+   "start": 2478.4,
+   "end": 2481.76,
+   "text": "Feel free to follow us on Twitter where our handle is at TechWon't Save Us."
+  },
+  {
+   "start": 2482.16,
+   "end": 2484.4,
+   "text": "You can follow me, ParisMarks, at ParisMarks."
+  },
+  {
+   "start": 2484.96,
+   "end": 2485.44,
+   "text": "Thanks for listening."
+  }
+ ]
+}

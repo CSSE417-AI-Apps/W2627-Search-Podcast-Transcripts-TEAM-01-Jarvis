@@ -65,3 +65,27 @@ Use only the standard library where we can: `urllib` and `xml.etree.ElementTree`
 - 2+ podcasts, 200+ episodes of timestamped text, both chunk sizes indexed.
 - Five questions we wrote, run against both sizes, with notes on which size wins and why.
 - A running list of search misses (queries that should have worked). It becomes the evaluation set in Lab 2.
+
+## Status (last updated 2026-12-14)
+
+s1 and s2 are done. **s3_transcribe.py is in progress**, being built a little at a time so a human can read the code as it appears (keep doing that: small additions, then stop and ask).
+
+Done in `s3_transcribe.py`: module docstring, imports, `main()` (calls `parse_args()`, then prints the args as a placeholder), `parse_args()` (optional positional podcast name or `--podcast`, `--limit N`, `--force`), and the `__main__` guard.
+
+Still to write, in this order:
+1. Pick the podcasts from `data/podcasts.json` (print valid names on a bad name), then loop over each `episodes.json`.
+2. Skip an episode if `transcripts/{filename}.json` exists (unless `--force`); honor `--limit`.
+3. VTT path: `raw_transcripts/{filename}.vtt` to segments (strip `<v …>` tags and other markup, split cues longer than 300 characters into sentences, share the cue's time span in proportion to length).
+4. Whisper path: `audio/{filename}.*` (not `.part`) with faster-whisper (settings in the s3 notes above; device order cuda, mps, cpu with fallback).
+5. Write `transcripts/{filename}.json` via a `.part` file and rename. Ctrl-C finishes the current episode, then stops. Summary table at the end.
+
+**Decisions that differ from the s3 notes above (update those notes when s3 is finished):**
+- Output is `{guid, title, source, segments: [{start, end, text}]}`. No `filename` field and **no speakers**: drop the `<v NAME>` tags and the `speaker` key. `source` is `feed_vtt` or `whisper`.
+- Open question: keep the header segments (`Podcast episode title: …`, `Podcast episode description: …`, `start = end = 0`) at the start of `segments`, text only? Root CLAUDE.md says every transcript has them; the plan is to keep them unless told otherwise. Settle this before s4.
+
+**Cleanup needed:** an earlier test run left transcripts in the *old* format (with speakers) in `data/tech-wont-save-us/transcripts/` (4 files) and `data/rosepod/transcripts/` (1 file). Delete them before the real run, or they'll be skipped as "done".
+
+**Facts learned:**
+- Use `.venv/bin/python` for the Whisper path: the default `python` has no `faster-whisper`. The VTT path needs only the standard library.
+- Whisper on this Mac (Apple silicon, `mps`, experimental) transcribed a 20-minute episode in about 110 s after the model loaded.
+- Only `tech-wont-save-us` (VTTs) and `rosepod` (9 mp3s) have been downloaded so far; the other podcasts still need `s2_download.py`.

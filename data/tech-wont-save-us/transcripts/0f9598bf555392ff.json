@@ -1,0 +1,2412 @@
+{
+ "filename": "0f9598bf555392ff",
+ "source": "feed_vtt",
+ "segments": [
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Podcast episode title: Bursting the Reality Bubble w/ Ziya Tong"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Podcast episode description: Paris Marx is joined by Ziya Tong to talk about how COVID-19 is helping us to see the world in a new way, and how that might open the door to reimagining how we organize society."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Our \"reality bubbles\" about work, the food system, technology, and our relationship to nature are being severely challenged, but the question remains whether we can seize this moment to build a better world in the pandemic's aftermath."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Ziya Tong is the author of \"The Reality Bubble: Blind Spots, Hidden Truths, and the Dangerous Illusions that Shape Our World\", a former co-host of Daily Planet on the Discovery Channel, and sits on the board of World Wildlife Fund International. Follow Ziya on Twitter as @ziyatong."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Tech Won't Save Us offers a critical perspective on tech, its worldview, and wider society with the goal of inspiring people to demand better tech and a better world. Follow the podcast (@techwontsaveus) and host Paris Marx (@parismarx) on Twitter."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Support the show"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "speaker": "Episode info",
+   "text": "Support the show"
+  },
+  {
+   "start": 0.16,
+   "end": 1.84,
+   "speaker": "SPEAKER_02",
+   "text": "We talk about the essential workers."
+  },
+  {
+   "start": 2.0,
+   "end": 6.719,
+   "speaker": "SPEAKER_02",
+   "text": "But I think if we were to drill down deeper, what we would see is all life is essential."
+  },
+  {
+   "start": 39.6,
+   "end": 43.28,
+   "speaker": "SPEAKER_00",
+   "text": "I'm your host, Paris Marks, and today I'm speaking with Zaya Tong."
+  },
+  {
+   "start": 43.6,
+   "end": 50.079,
+   "speaker": "SPEAKER_00",
+   "text": "Zaya is the author of The Reality Bubble: Blind Spots, Hidden Truths, and the Dangerous Illusions That Shape Our World."
+  },
+  {
+   "start": 50.32,
+   "end": 54.479,
+   "speaker": "SPEAKER_00",
+   "text": "She was the co-host of Discovery Channel's science news program, Daily Planet."
+  },
+  {
+   "start": 54.799,
+   "end": 62.079,
+   "speaker": "SPEAKER_00",
+   "text": "She also serves on the board of World Wildlife Fund International and was the Vice Chair of World Wildlife Fund in Canada."
+  },
+  {
+   "start": 62.32,
+   "end": 64.159,
+   "speaker": "SPEAKER_00",
+   "text": "She's also on the board of the Narwhal."
+  },
+  {
+   "start": 64.56,
+   "end": 72.48,
+   "speaker": "SPEAKER_00",
+   "text": "Today we'll be speaking about how COVID 19 must be used to break our own reality bubbles about the world that we live in and to usher us into a better future."
+  },
+  {
+   "start": 73.04,
+   "end": 74.959,
+   "speaker": "SPEAKER_00",
+   "text": "Tech Won's Save Us is a new podcast."
+  },
+  {
+   "start": 75.12,
+   "end": 79.439,
+   "speaker": "SPEAKER_00",
+   "text": "So if you do like what you hear, please leave us a five-star review on Apple Podcasts."
+  },
+  {
+   "start": 80.0,
+   "end": 84.959,
+   "speaker": "SPEAKER_00",
+   "text": "You can also follow the podcast on Twitter where it its handle is at TechWon't Save Us."
+  },
+  {
+   "start": 85.359,
+   "end": 86.799,
+   "speaker": "SPEAKER_00",
+   "text": "My handle is at ParisMarks."
+  },
+  {
+   "start": 87.28,
+   "end": 89.92,
+   "speaker": "SPEAKER_00",
+   "text": "And you can find Zaya Tong at at Zia Tong."
+  },
+  {
+   "start": 91.04,
+   "end": 91.599,
+   "speaker": "SPEAKER_00",
+   "text": "Enjoy the interview."
+  },
+  {
+   "start": 93.04,
+   "end": 95.04,
+   "speaker": "SPEAKER_00",
+   "text": "Zaya Tong, welcome to Tech Won't Save Us."
+  },
+  {
+   "start": 95.84,
+   "end": 97.12,
+   "speaker": "SPEAKER_02",
+   "text": "Thank you very much, Paris."
+  },
+  {
+   "start": 97.359,
+   "end": 98.64,
+   "speaker": "SPEAKER_02",
+   "text": "It's uh great to be on your podcast."
+  },
+  {
+   "start": 98.879,
+   "end": 99.92,
+   "speaker": "SPEAKER_00",
+   "text": "Yeah, it's great to speak with you."
+  },
+  {
+   "start": 100.56,
+   "end": 108.719,
+   "speaker": "SPEAKER_00",
+   "text": "Um so obviously I wanted to talk to talk to you because uh your book, The Reality Bubble, seems really relevant in this moment that we're in right now."
+  },
+  {
+   "start": 109.599,
+   "end": 116.56,
+   "speaker": "SPEAKER_00",
+   "text": "Um obviously we're seeing a ton of people losing their jobs right now, over twenty two million people in the United States."
+  },
+  {
+   "start": 117.2,
+   "end": 122.719,
+   "speaker": "SPEAKER_00",
+   "text": "And I'm sure that number will be even higher or um you know, by the time that this episode gets released."
+  },
+  {
+   "start": 122.959,
+   "end": 133.52,
+   "speaker": "SPEAKER_00",
+   "text": "Or we're seeing long food lines of people waiting to get food in their cars, or um like it's it's a very different image than sort of we saw during the Great Depression."
+  },
+  {
+   "start": 133.68,
+   "end": 138.56,
+   "speaker": "SPEAKER_00",
+   "text": "Or um we're seeing the numbers of uh cases and of deaths continuing to go up around the world."
+  },
+  {
+   "start": 139.199,
+   "end": 148.319,
+   "speaker": "SPEAKER_00",
+   "text": "And uh there are increasing warnings about uh what might happen once this really starts to hit uh um parts of Africa, parts of Latin America, other parts of Asia."
+  },
+  {
+   "start": 148.719,
+   "end": 159.84,
+   "speaker": "SPEAKER_00",
+   "text": "So I was just wondering, you know, before we really get into talking about your book, what your kind of responses to this virus so far and what you're sort of thinking and seeing as this all plays out."
+  },
+  {
+   "start": 160.24,
+   "end": 160.719,
+   "speaker": "SPEAKER_02",
+   "text": "Yeah."
+  },
+  {
+   "start": 160.96,
+   "end": 167.039,
+   "speaker": "SPEAKER_02",
+   "text": "Well, I think one of the things that people have been asking me is, you know, has the reality bubble itself burst, right?"
+  },
+  {
+   "start": 167.199,
+   "end": 175.52,
+   "speaker": "SPEAKER_02",
+   "text": "This idea of being in a bubble, like I know we all have heard of stock, uh stock market bubbles, tech bubbles, of course, real estate bubbles."
+  },
+  {
+   "start": 175.759,
+   "end": 182.96,
+   "speaker": "SPEAKER_02",
+   "text": "But this bubble in particular, I would say that it's only the outermost perimeter of the bubble that has actually burst, right?"
+  },
+  {
+   "start": 183.039,
+   "end": 185.36,
+   "speaker": "SPEAKER_02",
+   "text": "There's much deeper layers to mix metaphors."
+  },
+  {
+   "start": 185.439,
+   "end": 187.36,
+   "speaker": "SPEAKER_02",
+   "text": "It's almost like uh onion skin, right?"
+  },
+  {
+   "start": 187.439,
+   "end": 190.719,
+   "speaker": "SPEAKER_02",
+   "text": "Like you can get further and further with the amount of bubbles that you can burst."
+  },
+  {
+   "start": 190.879,
+   "end": 202.56,
+   "speaker": "SPEAKER_02",
+   "text": "But this outermost layer is uh a very important one because it sort of shows us how the system that we inhabit works, how it operates, how it functions, and who has been sustaining it for a long period of time."
+  },
+  {
+   "start": 202.8,
+   "end": 212.159,
+   "speaker": "SPEAKER_02",
+   "text": "So this realization that people are having for the first time is oh my gosh, there are people who are essential to, you know, the engine of the system."
+  },
+  {
+   "start": 212.24,
+   "end": 214.879,
+   "speaker": "SPEAKER_02",
+   "text": "We're calling them essential workers now, right?"
+  },
+  {
+   "start": 214.96,
+   "end": 224.8,
+   "speaker": "SPEAKER_02",
+   "text": "You know, these are the people that we really dismiss, that we have not paid well over the years, but these are the people who are responsible for our food, our energy, and our waste, our life support system."
+  },
+  {
+   "start": 225.039,
+   "end": 233.919,
+   "speaker": "SPEAKER_02",
+   "text": "So um it's just this most, this one little part, this first pinprick that we've kind of um that has sort of rattled us, right?"
+  },
+  {
+   "start": 234.0,
+   "end": 236.24,
+   "speaker": "SPEAKER_02",
+   "text": "And put us into a new frame of mind."
+  },
+  {
+   "start": 236.479,
+   "end": 243.599,
+   "speaker": "SPEAKER_02",
+   "text": "But yeah, I mean, obviously we're starting to see shocks all around the world when you're talking about these food lines."
+  },
+  {
+   "start": 243.759,
+   "end": 246.96,
+   "speaker": "SPEAKER_02",
+   "text": "That is something that we really need to start to pay attention to, right?"
+  },
+  {
+   "start": 247.039,
+   "end": 254.96,
+   "speaker": "SPEAKER_02",
+   "text": "Like the food supply chain, all these sorts of things now are um a lot more brittle and a lot more fragile than we had previously imagined."
+  },
+  {
+   "start": 255.28,
+   "end": 270.75,
+   "speaker": "SPEAKER_00",
+   "text": "Yeah, and of course, you say that I think you describe the reality bubble really well in the book when you say just as rocks hurtling at supersonic speed find it hard to penetrate Earth's atmosphere, unwelcome facts and unfamiliar ideas almost never make it through the membrane of the reality"
+  },
+  {
+   "start": 270.75,
+   "end": 271.12,
+   "speaker": "SPEAKER_00",
+   "text": "bubble."
+  },
+  {
+   "start": 271.279,
+   "end": 278.079,
+   "speaker": "SPEAKER_00",
+   "text": "It shields us from thinking about forces out there that are seemingly beyond our control and lets us get on with our lives."
+  },
+  {
+   "start": 278.319,
+   "end": 286.8,
+   "speaker": "SPEAKER_00",
+   "text": "So, how did you realize this idea of the reality bubble that we all kind of experience in our lives?"
+  },
+  {
+   "start": 287.12,
+   "end": 290.639,
+   "speaker": "SPEAKER_02",
+   "text": "Um, I think that we have a sense of that."
+  },
+  {
+   "start": 290.8,
+   "end": 301.36,
+   "speaker": "SPEAKER_02",
+   "text": "We all have a sense, and the reason why I think people loved movies like The Matrix, right, is kind of we know that there is a bit of this other kind of alternate reality that controls a lot of our behavior."
+  },
+  {
+   "start": 301.6,
+   "end": 315.04,
+   "speaker": "SPEAKER_02",
+   "text": "You know, if you're looking at, you know, the nine to five system that we work in, or sort of the absurdity of how we've structured space and like why is it that some people, you know, make you know a million dollars an hour and some people make 20 cents, right?"
+  },
+  {
+   "start": 315.199,
+   "end": 319.68,
+   "speaker": "SPEAKER_00",
+   "text": "This is a and we're seeing that kind of getting even worse right now, right?"
+  },
+  {
+   "start": 319.92,
+   "end": 326.16,
+   "speaker": "SPEAKER_02",
+   "text": "Yeah, and it's really like political philosophers and stoners who are always aware of and children, right?"
+  },
+  {
+   "start": 326.24,
+   "end": 327.279,
+   "speaker": "SPEAKER_02",
+   "text": "And the elderly."
+  },
+  {
+   "start": 327.439,
+   "end": 332.959,
+   "speaker": "SPEAKER_02",
+   "text": "There's people that are kind of outside of this bubble at all times that are like, wait a second, this is bullshit."
+  },
+  {
+   "start": 333.199,
+   "end": 334.48,
+   "speaker": "SPEAKER_02",
+   "text": "What's going on?"
+  },
+  {
+   "start": 334.72,
+   "end": 341.279,
+   "speaker": "SPEAKER_02",
+   "text": "But at the same time, there's this tremendous sense of normalcy that we all inhabit, you know, the way in which we go about our lives."
+  },
+  {
+   "start": 341.36,
+   "end": 347.12,
+   "speaker": "SPEAKER_02",
+   "text": "And, you know, we're we're species, we're primates, we we're primed to sort of conform to one another."
+  },
+  {
+   "start": 347.279,
+   "end": 355.6,
+   "speaker": "SPEAKER_02",
+   "text": "And we've created a large sort of um global organism right now that that is built and based on a tremendous amount of conformity."
+  },
+  {
+   "start": 355.68,
+   "end": 361.199,
+   "speaker": "SPEAKER_02",
+   "text": "And we're happy to do it because for the most part, it feeds us, for the most part, it gives us this energy and these superpowers."
+  },
+  {
+   "start": 361.279,
+   "end": 363.04,
+   "speaker": "SPEAKER_02",
+   "text": "We have a lot of independence and freedom."
+  },
+  {
+   "start": 363.199,
+   "end": 367.199,
+   "speaker": "SPEAKER_02",
+   "text": "So there's lots of good reasons to not rock the boat."
+  },
+  {
+   "start": 367.36,
+   "end": 370.639,
+   "speaker": "SPEAKER_02",
+   "text": "But at the same time, as you know, the book is also a science book."
+  },
+  {
+   "start": 370.72,
+   "end": 372.639,
+   "speaker": "SPEAKER_02",
+   "text": "It's a science and sort of political book."
+  },
+  {
+   "start": 372.72,
+   "end": 375.519,
+   "speaker": "SPEAKER_02",
+   "text": "It blends those two things together."
+  },
+  {
+   "start": 375.759,
+   "end": 384.8,
+   "speaker": "SPEAKER_02",
+   "text": "And I was also realizing more on the cosmos, like the TV series end of things, that scientists were able to see this other world in a very different way, right?"
+  },
+  {
+   "start": 384.879,
+   "end": 401.605,
+   "speaker": "SPEAKER_02",
+   "text": "And I've, you know, working at Daily Planet, I was always interviewing scientists, and whether they were rocket scientists or microbiologists or soil scientists, through their lens, you would see one aspect of the world that would reveal sometimes wondrous, sometimes horror, horror, horrifying"
+  },
+  {
+   "start": 401.605,
+   "end": 405.36,
+   "speaker": "SPEAKER_02",
+   "text": "things about the way in which our planet is currently functioning."
+  },
+  {
+   "start": 405.68,
+   "end": 413.6,
+   "speaker": "SPEAKER_02",
+   "text": "And, you know, the example I often give is the fact that, you know, not too long ago, scientists were able to image a supermassive black hole."
+  },
+  {
+   "start": 413.839,
+   "end": 419.759,
+   "speaker": "SPEAKER_02",
+   "text": "Now, this thing has been there the whole time, but our eyes couldn't see it, just as our eyes typically can't see atoms."
+  },
+  {
+   "start": 419.92,
+   "end": 422.56,
+   "speaker": "SPEAKER_02",
+   "text": "But with a scientific lens, we can begin to see these things."
+  },
+  {
+   "start": 422.72,
+   "end": 434.0,
+   "speaker": "SPEAKER_02",
+   "text": "So I wanted to start to apply this scientific lens to the world around me and start to see what I would see if I looked through this sort of prism, looked through all these different lenses of science."
+  },
+  {
+   "start": 434.16,
+   "end": 439.6,
+   "speaker": "SPEAKER_02",
+   "text": "And oh, don't mind me while I'm homebound and it seems like an aircraft is actually flying over, which is so unusual."
+  },
+  {
+   "start": 440.0,
+   "end": 440.24,
+   "speaker": "SPEAKER_00",
+   "text": "That's okay."
+  },
+  {
+   "start": 440.319,
+   "end": 441.6,
+   "speaker": "SPEAKER_00",
+   "text": "We're all stuck at home now, right?"
+  },
+  {
+   "start": 441.839,
+   "end": 443.439,
+   "speaker": "SPEAKER_02",
+   "text": "Oh, I know, exactly, exactly."
+  },
+  {
+   "start": 443.6,
+   "end": 448.8,
+   "speaker": "SPEAKER_02",
+   "text": "Normally, if you're filming, like when we were filming on Daily Planet, you'd stop everything when a plane went by."
+  },
+  {
+   "start": 448.959,
+   "end": 452.56,
+   "speaker": "SPEAKER_02",
+   "text": "And uh, this would be ideal filming times because they're so rare."
+  },
+  {
+   "start": 452.8,
+   "end": 461.519,
+   "speaker": "SPEAKER_02",
+   "text": "But anyway, so so yeah, uh, I hope that kind of gives you a sense of of what I mean in terms of of the bubble and being able to see it through a scientific lens."
+  },
+  {
+   "start": 461.92,
+   "end": 462.72,
+   "speaker": "SPEAKER_00",
+   "text": "It certainly does."
+  },
+  {
+   "start": 462.879,
+   "end": 471.04,
+   "speaker": "SPEAKER_00",
+   "text": "And I thought that was one of the really powerful parts of the book because for me, I'm not someone who has uh much of a science background."
+  },
+  {
+   "start": 471.759,
+   "end": 491.507,
+   "speaker": "SPEAKER_00",
+   "text": "But then you really start the book by like you you explain the reality bubble, obviously, but then you kind of go into taking us into space to kind of uh see beyond Earth and and these systems that we don't usually learn so much about, and then to kind of go right down to the microscopic level as"
+  },
+  {
+   "start": 491.507,
+   "end": 491.839,
+   "speaker": "SPEAKER_00",
+   "text": "well."
+  },
+  {
+   "start": 493.199,
+   "end": 504.24,
+   "speaker": "SPEAKER_00",
+   "text": "And and like there were just some things that you were talking about in the book, like how the water that we're all drinking is like the same water that's been around for billions of years and just been cycling around the planet."
+  },
+  {
+   "start": 504.319,
+   "end": 517.84,
+   "speaker": "SPEAKER_00",
+   "text": "Like it's so it's so obvious, but it's just small things like that that you don't really think about when we're just like in the system and and living our daily lives and not so much thinking about how nature impacts us."
+  },
+  {
+   "start": 518.159,
+   "end": 520.48,
+   "speaker": "SPEAKER_02",
+   "text": "Yeah, and I think that there's an aspect to that."
+  },
+  {
+   "start": 520.639,
+   "end": 531.12,
+   "speaker": "SPEAKER_02",
+   "text": "The reason why, you know, I really wanted to blend awe and enchantment in there is because you know, there's a wonder to being connected and being a part of nature and not being separate from it, right?"
+  },
+  {
+   "start": 531.2,
+   "end": 539.039,
+   "speaker": "SPEAKER_02",
+   "text": "And, you know, knowing that this water that is older than the sun is that ordinary stuff that comes out of your tap that becomes a part of you, you know?"
+  },
+  {
+   "start": 539.44,
+   "end": 545.2,
+   "speaker": "SPEAKER_02",
+   "text": "And you know, the the beginning of the book is really a look at human exceptionalism, in a sense, right?"
+  },
+  {
+   "start": 545.279,
+   "end": 556.799,
+   "speaker": "SPEAKER_02",
+   "text": "It's like, how did we become the species that kind of thinks that it's better than everything else, that kind of thinks that it's the center of the universe, and also simultaneously thinks that it's separate from any everything."
+  },
+  {
+   "start": 556.96,
+   "end": 569.279,
+   "speaker": "SPEAKER_02",
+   "text": "But if you're actually to look at that scientifically, it's not true, for one, but secondarily, the political ramifications of this human exceptionalism are dramatic and they impact the planet upon which we live."
+  },
+  {
+   "start": 569.36,
+   "end": 572.96,
+   "speaker": "SPEAKER_02",
+   "text": "And it's the reason why we're in such deep shit today, really, right?"
+  },
+  {
+   "start": 573.12,
+   "end": 580.0,
+   "speaker": "SPEAKER_02",
+   "text": "You know, it's because we're like us human beings, all powerful, you know, like we have dominion over the earth."
+  },
+  {
+   "start": 580.24,
+   "end": 587.759,
+   "speaker": "SPEAKER_02",
+   "text": "And um, it's uh what's shocking, of course, right now is that a tiny invisible speck of a virus has just shut us all down."
+  },
+  {
+   "start": 587.919,
+   "end": 595.6,
+   "speaker": "SPEAKER_02",
+   "text": "So the other key thing that this book is really about, as you know, because you've read it, is it's about invisible threats and invisible threats surround us everywhere."
+  },
+  {
+   "start": 595.679,
+   "end": 599.279,
+   "speaker": "SPEAKER_02",
+   "text": "But inside a bubble, inside of the bubble, you can't necessarily feel them."
+  },
+  {
+   "start": 599.519,
+   "end": 604.48,
+   "speaker": "SPEAKER_02",
+   "text": "Right now, you and I are, you know, I saw somebody post this and I thought it was quite clever."
+  },
+  {
+   "start": 604.639,
+   "end": 607.36,
+   "speaker": "SPEAKER_02",
+   "text": "The four classes that exist during COVID, right?"
+  },
+  {
+   "start": 607.519,
+   "end": 608.08,
+   "speaker": "SPEAKER_02",
+   "text": "19."
+  },
+  {
+   "start": 608.159,
+   "end": 614.879,
+   "speaker": "SPEAKER_02",
+   "text": "There's the billionaires, there's the zoomer class, there's the essential workers, and there's the unemployed, right?"
+  },
+  {
+   "start": 614.96,
+   "end": 616.879,
+   "speaker": "SPEAKER_02",
+   "text": "That's basically the four classes right now."
+  },
+  {
+   "start": 616.96,
+   "end": 619.2,
+   "speaker": "SPEAKER_02",
+   "text": "And you and I are the Zoomer class, right?"
+  },
+  {
+   "start": 619.36,
+   "end": 621.519,
+   "speaker": "SPEAKER_02",
+   "text": "Or the Skype class or whatever."
+  },
+  {
+   "start": 621.679,
+   "end": 633.919,
+   "speaker": "SPEAKER_02",
+   "text": "We're able to sit here and it seems like, you know, we are still in safe bubbles, because just by virtue of the fact that you and I can sit here and have a conversation means that all of our necessities are being taken care of by another class."
+  },
+  {
+   "start": 634.72,
+   "end": 637.36,
+   "speaker": "SPEAKER_00",
+   "text": "And it's a very privileged position for us to be in, of course."
+  },
+  {
+   "start": 637.84,
+   "end": 644.399,
+   "speaker": "SPEAKER_00",
+   "text": "Because we are able to stay safe because these other people are putting their lives at risk."
+  },
+  {
+   "start": 645.039,
+   "end": 664.095,
+   "speaker": "SPEAKER_00",
+   "text": "And and as you said, you know, earlier on, it's many of those uh people who are now saying are essential workers but who are up until a couple months ago or we had kind of denigrated and treated as though they didn't deserve a living wage or benefits or employment security or any of these things,"
+  },
+  {
+   "start": 664.095,
+   "end": 664.48,
+   "speaker": "SPEAKER_00",
+   "text": "right?"
+  },
+  {
+   "start": 664.879,
+   "end": 674.48,
+   "speaker": "SPEAKER_00",
+   "text": "Because they were seen as not having skills or um not having the kind of skills that are deemed as important in the society that we have built."
+  },
+  {
+   "start": 674.879,
+   "end": 675.2,
+   "speaker": "SPEAKER_02",
+   "text": "Yeah."
+  },
+  {
+   "start": 675.279,
+   "end": 686.96,
+   "speaker": "SPEAKER_02",
+   "text": "And so I hope, you know, there's one thing that is positive, or there's many actually positive things that have come from this in a way, and that is that human beings are nimble and we're able to shift our thinking and perception really quickly."
+  },
+  {
+   "start": 687.12,
+   "end": 690.399,
+   "speaker": "SPEAKER_02",
+   "text": "Like, I mean, if you think about it, in February, we were all living normal lives."
+  },
+  {
+   "start": 690.559,
+   "end": 696.159,
+   "speaker": "SPEAKER_02",
+   "text": "Within a month, you know, you have 7.7 billion primates completely in lockdown."
+  },
+  {
+   "start": 696.24,
+   "end": 698.24,
+   "speaker": "SPEAKER_02",
+   "text": "I mean, that's insanely uh vast."
+  },
+  {
+   "start": 698.48,
+   "end": 700.159,
+   "speaker": "SPEAKER_02",
+   "text": "It's incredible that we were able to do that."
+  },
+  {
+   "start": 700.32,
+   "end": 708.639,
+   "speaker": "SPEAKER_02",
+   "text": "But I also think that we'll hopefully, for a lot of people, have a deeper sense of gratitude and appreciation for different forms of work."
+  },
+  {
+   "start": 708.799,
+   "end": 725.919,
+   "speaker": "SPEAKER_02",
+   "text": "Um, hopefully a little less um adulation and lavishing all that ridiculousness upon celebrities and and you know, like I mean, there was an immediate backlash as we saw when all those celebrities decided to get out and sing Imagine from their mansions, because it's all apparent now."
+  },
+  {
+   "start": 726.08,
+   "end": 728.96,
+   "speaker": "SPEAKER_02",
+   "text": "The illusions are starting to crack and break open a little bit."
+  },
+  {
+   "start": 729.039,
+   "end": 734.0,
+   "speaker": "SPEAKER_02",
+   "text": "And all those things that we were kind of suckered by in the past, we're we're not as suckered by now."
+  },
+  {
+   "start": 734.399,
+   "end": 734.639,
+   "speaker": "SPEAKER_00",
+   "text": "Yeah."
+  },
+  {
+   "start": 734.799,
+   "end": 744.08,
+   "speaker": "SPEAKER_00",
+   "text": "And and I wonder now if if these illusions are co going to be broken and if we're going to start sort of breaking down some of these reality bubbles."
+  },
+  {
+   "start": 744.399,
+   "end": 750.559,
+   "speaker": "SPEAKER_00",
+   "text": "Obviously, there are a number of them that you talk about in the book that are are very relevant to this moment, right?"
+  },
+  {
+   "start": 751.12,
+   "end": 770.719,
+   "speaker": "SPEAKER_00",
+   "text": "And I think uh one of the biggest ones that stands out to me is uh we're hearing so much discussion now uh in the media and among political leaders about like these wet markets in China and where this kind of perception that the virus has come from these wet markets when there's actually been a lot"
+  },
+  {
+   "start": 770.719,
+   "end": 786.32,
+   "speaker": "SPEAKER_00",
+   "text": "of reporting that suggests that it's not as simple as kind of pointing the blame at uh wet markets or whatever, because it's kind of like what we would consider the equivalent to a farmer's market if I'm kind of understanding it properly."
+  },
+  {
+   "start": 786.879,
+   "end": 800.72,
+   "speaker": "SPEAKER_00",
+   "text": "Um but there's been a lot of reporting that uh that suggests that uh a lot of these viruses actually spring from uh the way that we've built our food system or um, especially the industrialization of the food system over the past number of decades."
+  },
+  {
+   "start": 801.519,
+   "end": 807.519,
+   "speaker": "SPEAKER_00",
+   "text": "Um and and but the food system in particular is one of the reality bubbles that you talk about in the book."
+  },
+  {
+   "start": 807.919,
+   "end": 817.12,
+   "speaker": "SPEAKER_00",
+   "text": "So could you discuss a I guess how we don't really see what actually goes on with our food system um and how that's really affecting us right now."
+  },
+  {
+   "start": 818.159,
+   "end": 818.399,
+   "speaker": "SPEAKER_02",
+   "text": "Sure."
+  },
+  {
+   "start": 818.559,
+   "end": 835.816,
+   "speaker": "SPEAKER_02",
+   "text": "Well, I mean, again, to to bring it back down to the fact that we're just animals and we're one species amongst 8.7 million other of these animals, and we're this animal that thinks that we're kind of um dominant over the rest, that we have rights that none of these other animals should have, and"
+  },
+  {
+   "start": 835.816,
+   "end": 839.36,
+   "speaker": "SPEAKER_02",
+   "text": "that we're the only sentiment, sentient and intelligent ones."
+  },
+  {
+   "start": 839.679,
+   "end": 853.279,
+   "speaker": "SPEAKER_02",
+   "text": "And you know, a lot of what's been happening, and my friend Astra Taylor wrote a great article in The Guardian yesterday about this, is it has a lot to do, yeah, it has a lot to do with just our eating meat, eating animals."
+  },
+  {
+   "start": 853.36,
+   "end": 860.399,
+   "speaker": "SPEAKER_02",
+   "text": "We eat a lot of different animals, and like every year we eat about 66 billion land animals, right?"
+  },
+  {
+   "start": 860.559,
+   "end": 863.2,
+   "speaker": "SPEAKER_02",
+   "text": "66 billion, this is not even counting fish."
+  },
+  {
+   "start": 863.36,
+   "end": 871.6,
+   "speaker": "SPEAKER_02",
+   "text": "I mean, think of all the fish that that that you know that that get killed or murdered or, you know, what nobody likes using those words though, right?"
+  },
+  {
+   "start": 871.759,
+   "end": 872.799,
+   "speaker": "SPEAKER_02",
+   "text": "Nobody likes saying that."
+  },
+  {
+   "start": 873.039,
+   "end": 881.039,
+   "speaker": "SPEAKER_02",
+   "text": "Because when when it's our sustenance, it's actually um, you know, we don't think of the fact that we're taking up another body that doesn't want to necessarily be eaten."
+  },
+  {
+   "start": 881.2,
+   "end": 883.6,
+   "speaker": "SPEAKER_02",
+   "text": "You get thrown into the vegan category or whatever."
+  },
+  {
+   "start": 883.84,
+   "end": 891.519,
+   "speaker": "SPEAKER_02",
+   "text": "But I think it's really important that we discuss it because, you know, we've got these industrialized systems, as you mentioned, that are largely invisible to most of us."
+  },
+  {
+   "start": 891.759,
+   "end": 900.799,
+   "speaker": "SPEAKER_02",
+   "text": "People love pandas, they love all these, you know, you know, I know, you know, I work with the World Wildlife Fund, so I know you know you put a you put a cat on the internet and people lose their freaking minds."
+  },
+  {
+   "start": 900.879,
+   "end": 902.32,
+   "speaker": "SPEAKER_02",
+   "text": "They love animals, right?"
+  },
+  {
+   "start": 902.559,
+   "end": 910.799,
+   "speaker": "SPEAKER_02",
+   "text": "But, you know, at the same time, the way in which we've created our food system is really rather horrifying to most of them."
+  },
+  {
+   "start": 910.96,
+   "end": 923.12,
+   "speaker": "SPEAKER_02",
+   "text": "Whether we're talking about the ones in the industrialized factory farms, whether we're talking about the ones that have had their homes raised in the Amazon, like all those jaguars and sloths, all those cute animals are disappearing so that we can have hamburgers."
+  },
+  {
+   "start": 923.279,
+   "end": 930.399,
+   "speaker": "SPEAKER_02",
+   "text": "And then there's other wild animals, right, that aren't part of that traditional system that maybe some other cultures may eat."
+  },
+  {
+   "start": 930.559,
+   "end": 936.96,
+   "speaker": "SPEAKER_02",
+   "text": "And we we kind of raise their environment too, so that our habitat bubbles are really close to those wildlife areas."
+  },
+  {
+   "start": 937.12,
+   "end": 948.879,
+   "speaker": "SPEAKER_02",
+   "text": "And basically, most of our problems right now, a lot of these sort of pandemics, whether it's avian flus that we're looking at or whether we're looking at the situation that we're in today, this has to do with eating meat."
+  },
+  {
+   "start": 949.12,
+   "end": 953.679,
+   "speaker": "SPEAKER_02",
+   "text": "And, you know, one of the things that people don't often talk about is the antibiotic resistance."
+  },
+  {
+   "start": 953.759,
+   "end": 959.44,
+   "speaker": "SPEAKER_02",
+   "text": "Like that one keeps me up at night because that's worse than what we're facing right now, potentially, right?"
+  },
+  {
+   "start": 959.519,
+   "end": 962.96,
+   "speaker": "SPEAKER_02",
+   "text": "Imagine not being able to take antibiotics, and that's starting."
+  },
+  {
+   "start": 963.2,
+   "end": 975.679,
+   "speaker": "SPEAKER_02",
+   "text": "Um, a good friend of mine, her son, had surgery in France, and you know, he he developed, you know, some problems that antibiotics couldn't fix very easily anymore because of antibiotic resistance."
+  },
+  {
+   "start": 975.759,
+   "end": 979.84,
+   "speaker": "SPEAKER_02",
+   "text": "And that has a lot to do with all of the antibiotics that were pumping into the animals."
+  },
+  {
+   "start": 980.08,
+   "end": 994.399,
+   "speaker": "SPEAKER_02",
+   "text": "So again, it's more about the fact that there's so many different animal species out there, but the way in which we uh assume dominion is incredibly unhealthy to them and then um you know reactively to us as well."
+  },
+  {
+   "start": 995.2,
+   "end": 995.6,
+   "speaker": "SPEAKER_00",
+   "text": "Of course."
+  },
+  {
+   "start": 996.24,
+   "end": 1009.679,
+   "speaker": "SPEAKER_00",
+   "text": "And you you talk about in the book how like j just the way that not only do we treat these animals in often this really terrible way."
+  },
+  {
+   "start": 1010.24,
+   "end": 1020.96,
+   "speaker": "SPEAKER_00",
+   "text": "Um but then to make the meat and kind of uh the products that come from these animals appear more uh palatable to most people."
+  },
+  {
+   "start": 1021.679,
+   "end": 1039.07,
+   "speaker": "SPEAKER_00",
+   "text": "Like uh you talk about fish being gassed with carbon monoxide so that the color is something that uh we would expect to see when we go to the supermarket or or eggs who have which have their yolks uh uh colored so that they're the right color yellow that we would expect to see or birds soaked in"
+  },
+  {
+   "start": 1039.07,
+   "end": 1039.599,
+   "speaker": "SPEAKER_00",
+   "text": "chlorine."
+  },
+  {
+   "start": 1040.24,
+   "end": 1044.079,
+   "speaker": "SPEAKER_00",
+   "text": "So not only is it bad for the animals, of course, at the start."
+  },
+  {
+   "start": 1044.96,
+   "end": 1053.759,
+   "speaker": "SPEAKER_00",
+   "text": "And not only is it uh putting us at risk by making it easier for these viruses to develop and to jump to humans or through animals."
+  },
+  {
+   "start": 1054.64,
+   "end": 1067.279,
+   "speaker": "SPEAKER_00",
+   "text": "Um it's making us less healthy and the the kind of terrible parts of it have to be hidden from us either by dying, by using these different gases or whatnot."
+  },
+  {
+   "start": 1067.599,
+   "end": 1076.88,
+   "speaker": "SPEAKER_00",
+   "text": "But there are also these laws, of course, in the United States, I'm not sure in other jurisdictions that hides us from really knowing the full extent of what's going on."
+  },
+  {
+   "start": 1077.44,
+   "end": 1078.24,
+   "speaker": "SPEAKER_02",
+   "text": "Yeah, exactly."
+  },
+  {
+   "start": 1078.4,
+   "end": 1082.48,
+   "speaker": "SPEAKER_02",
+   "text": "Those ag laws that we're getting here in Ontario as well."
+  },
+  {
+   "start": 1082.64,
+   "end": 1090.0,
+   "speaker": "SPEAKER_02",
+   "text": "So yeah, I think you know that there's there's one thing that I I mentioned a little bit with the book, because the book is essentially about blind spots, right?"
+  },
+  {
+   "start": 1090.079,
+   "end": 1092.0,
+   "speaker": "SPEAKER_02",
+   "text": "When you're in a bubble, you can't see clearly."
+  },
+  {
+   "start": 1092.24,
+   "end": 1103.519,
+   "speaker": "SPEAKER_02",
+   "text": "And I had a sort of you know, shower thought one day, which is in the 21st century, there are cameras everywhere, except where our food comes from, where our energy comes from, and where our waste goes, right?"
+  },
+  {
+   "start": 1103.599,
+   "end": 1109.44,
+   "speaker": "SPEAKER_02",
+   "text": "So these critical, critical sort of landscapes that allow us to survive are the things that we don't see."
+  },
+  {
+   "start": 1109.68,
+   "end": 1110.48,
+   "speaker": "SPEAKER_02",
+   "text": "And yeah, you're right."
+  },
+  {
+   "start": 1110.559,
+   "end": 1119.119,
+   "speaker": "SPEAKER_02",
+   "text": "When you talk about the carbon monoxide on the tuna to puff it up so that it turns like that bright orange, um, these are forms of chemical blindness in a way, right?"
+  },
+  {
+   "start": 1119.2,
+   "end": 1120.88,
+   "speaker": "SPEAKER_02",
+   "text": "And there's no harm in actually doing that."
+  },
+  {
+   "start": 1120.96,
+   "end": 1125.359,
+   "speaker": "SPEAKER_02",
+   "text": "What's harmful is you you may think that you're buying fresh fish, but that fish is not fresh."
+  },
+  {
+   "start": 1125.519,
+   "end": 1129.279,
+   "speaker": "SPEAKER_02",
+   "text": "That fish is killed a couple times, you know, you have no idea."
+  },
+  {
+   "start": 1129.44,
+   "end": 1135.119,
+   "speaker": "SPEAKER_02",
+   "text": "And the same thing when you're looking at the salmon, all that salmon that's farmed, of course, isn't naturally pink."
+  },
+  {
+   "start": 1135.279,
+   "end": 1143.2,
+   "speaker": "SPEAKER_02",
+   "text": "It's also, you know, given food additives to give it that pink color because most people wouldn't find gray salmon particularly palatable."
+  },
+  {
+   "start": 1143.44,
+   "end": 1145.599,
+   "speaker": "SPEAKER_02",
+   "text": "And so we're constantly deceiving ourselves."
+  },
+  {
+   "start": 1145.759,
+   "end": 1149.68,
+   "speaker": "SPEAKER_02",
+   "text": "We live in a world that is is is kind of created to deceive us."
+  },
+  {
+   "start": 1149.839,
+   "end": 1155.44,
+   "speaker": "SPEAKER_02",
+   "text": "I mean, people who work in advertising and marketing, you know, and lots of people do, because you know what?"
+  },
+  {
+   "start": 1155.68,
+   "end": 1163.039,
+   "speaker": "SPEAKER_02",
+   "text": "When people are getting out of school, and I can, you know, speak for lots of people that I know, and especially because I worked in that field for a time."
+  },
+  {
+   "start": 1163.2,
+   "end": 1168.16,
+   "speaker": "SPEAKER_02",
+   "text": "I did create um an ethical media division that advertised for Greenpeace, but that's a thing."
+  },
+  {
+   "start": 1168.319,
+   "end": 1169.92,
+   "speaker": "SPEAKER_02",
+   "text": "So I was like, I'm gonna advertise."
+  },
+  {
+   "start": 1170.0,
+   "end": 1173.119,
+   "speaker": "SPEAKER_02",
+   "text": "I want to do something that I want to sort of work with."
+  },
+  {
+   "start": 1173.759,
+   "end": 1179.359,
+   "speaker": "SPEAKER_02",
+   "text": "But it's it's a place where people who are creative, um, that's where they get hired, right?"
+  },
+  {
+   "start": 1179.44,
+   "end": 1191.279,
+   "speaker": "SPEAKER_02",
+   "text": "It's it's actually very hard and it takes a tremendous amount of courage in this world to be an artist because that's that's where you're creating a gift, and um, it doesn't necessarily fit into the economic model or the world."
+  },
+  {
+   "start": 1191.44,
+   "end": 1197.92,
+   "speaker": "SPEAKER_02",
+   "text": "And if you want to be able to feed yourself and if you want to have kids and do all that sort of stuff, you you have to move into a different landscape."
+  },
+  {
+   "start": 1198.0,
+   "end": 1202.88,
+   "speaker": "SPEAKER_02",
+   "text": "And I find that advertising and marketing is one of the easiest places for people who are creative to go."
+  },
+  {
+   "start": 1203.2,
+   "end": 1217.599,
+   "speaker": "SPEAKER_02",
+   "text": "But then your job is essentially to dupe other people into hyper consumption and this crazy model that has us buying shit that none of us actually need at a hyper speed so that we can create growth in our economy and then throw all that stuff away."
+  },
+  {
+   "start": 1217.68,
+   "end": 1221.2,
+   "speaker": "SPEAKER_02",
+   "text": "And then then we have all these environmental problems that we have."
+  },
+  {
+   "start": 1221.359,
+   "end": 1236.306,
+   "speaker": "SPEAKER_02",
+   "text": "But what a different world it would be if we had all these brilliant minds working in advertising and marketing, but getting us to think differently, getting us to make those big shifts in how we need to see the world, getting us to embrace things like quality again and having things for a long"
+  },
+  {
+   "start": 1236.306,
+   "end": 1236.559,
+   "speaker": "SPEAKER_02",
+   "text": "time."
+  },
+  {
+   "start": 1236.72,
+   "end": 1237.519,
+   "speaker": "SPEAKER_02",
+   "text": "You know what I mean?"
+  },
+  {
+   "start": 1237.68,
+   "end": 1241.839,
+   "speaker": "SPEAKER_02",
+   "text": "Like these ideas that we have of a disposable culture are so brand new."
+  },
+  {
+   "start": 1242.0,
+   "end": 1245.759,
+   "speaker": "SPEAKER_02",
+   "text": "They basically date back to the 50s, which is like my parents' generation."
+  },
+  {
+   "start": 1245.839,
+   "end": 1247.2,
+   "speaker": "SPEAKER_02",
+   "text": "That's one generation."
+  },
+  {
+   "start": 1247.44,
+   "end": 1253.839,
+   "speaker": "SPEAKER_02",
+   "text": "And we can we can flip it, we can flip the script, but we have to really shift some of our work models."
+  },
+  {
+   "start": 1253.92,
+   "end": 1256.799,
+   "speaker": "SPEAKER_02",
+   "text": "And that's what COVID gives us an opportunity to do right now."
+  },
+  {
+   "start": 1256.88,
+   "end": 1261.359,
+   "speaker": "SPEAKER_02",
+   "text": "You know, it's collapsed so many things, it's collapsed so many businesses, so many fields."
+  },
+  {
+   "start": 1261.519,
+   "end": 1266.64,
+   "speaker": "SPEAKER_02",
+   "text": "And the people who are going to come out of this, well, I mean, there's a couple situations here."
+  },
+  {
+   "start": 1266.799,
+   "end": 1284.681,
+   "speaker": "SPEAKER_02",
+   "text": "One, there's always um industry and big corporations and think tanks right now that are already doing their best to, you know, sort of a la Naomi Klein's shock doctrine method of pushing through things and processes and getting rid of, you know, EPA, that all that sort of stuff can happen right now,"
+  },
+  {
+   "start": 1284.681,
+   "end": 1285.039,
+   "speaker": "SPEAKER_02",
+   "text": "right?"
+  },
+  {
+   "start": 1285.2,
+   "end": 1286.96,
+   "speaker": "SPEAKER_02",
+   "text": "Environmental protections, et cetera."
+  },
+  {
+   "start": 1287.119,
+   "end": 1294.0,
+   "speaker": "SPEAKER_02",
+   "text": "But at the same time, this is an opportunity for people to really rethink the systems that sustain us."
+  },
+  {
+   "start": 1294.16,
+   "end": 1304.48,
+   "speaker": "SPEAKER_02",
+   "text": "Um, you know, right now, for the first time, people are starting to understand why being able to give people, you know, universal income might actually make sense, right?"
+  },
+  {
+   "start": 1304.559,
+   "end": 1309.279,
+   "speaker": "SPEAKER_02",
+   "text": "This is something that was seen as absurd and utterly left wing having a basic income."
+  },
+  {
+   "start": 1309.519,
+   "end": 1311.279,
+   "speaker": "SPEAKER_02",
+   "text": "Sure doesn't seem that way right now."
+  },
+  {
+   "start": 1311.44,
+   "end": 1315.839,
+   "speaker": "SPEAKER_02",
+   "text": "So so there's competing interests that are gonna come out, come out of this."
+  },
+  {
+   "start": 1315.92,
+   "end": 1318.799,
+   "speaker": "SPEAKER_02",
+   "text": "And I've been seeing it kind of like a Scooby-Doo ending, right?"
+  },
+  {
+   "start": 1318.88,
+   "end": 1326.24,
+   "speaker": "SPEAKER_02",
+   "text": "Like we have to uh We have to unmask the corporate evil a little bit here and um and and shift our strategies."
+  },
+  {
+   "start": 1327.279,
+   "end": 1330.88,
+   "speaker": "SPEAKER_00",
+   "text": "I just have to let you know, Scooby-Doo is one of my favorite cartoons growing up."
+  },
+  {
+   "start": 1331.039,
+   "end": 1333.839,
+   "speaker": "SPEAKER_00",
+   "text": "So I love that you brought up Scooby-Doo."
+  },
+  {
+   "start": 1334.24,
+   "end": 1337.279,
+   "speaker": "SPEAKER_00",
+   "text": "Um You know, I I think that's exactly right, right?"
+  },
+  {
+   "start": 1337.359,
+   "end": 1341.44,
+   "speaker": "SPEAKER_00",
+   "text": "We we do need to change the way that we're thinking about what's happening."
+  },
+  {
+   "start": 1341.599,
+   "end": 1353.759,
+   "speaker": "SPEAKER_00",
+   "text": "And obviously, for people like us in this Zoomer class that you talk about, we are kind of existing in this world where um everything that we're doing now is kind of dependent on technology, right?"
+  },
+  {
+   "start": 1354.799,
+   "end": 1362.4,
+   "speaker": "SPEAKER_00",
+   "text": "But even uh essential workers and everyone else are kind of depending on technology to talk to their family, talk to their friends more than they would have in the past."
+  },
+  {
+   "start": 1363.2,
+   "end": 1377.519,
+   "speaker": "SPEAKER_00",
+   "text": "Um we're we're reliant on technology so much more than just a few weeks ago, but that doesn't mean that um even then uh the influence of technology in our lives wasn't massive."
+  },
+  {
+   "start": 1378.64,
+   "end": 1389.759,
+   "speaker": "SPEAKER_00",
+   "text": "And and we see technology companies right now, Amazon in particular is the most obvious one or um that is trying to take advantage of this crisis in a very Naomi client sort of way."
+  },
+  {
+   "start": 1389.839,
+   "end": 1393.279,
+   "speaker": "SPEAKER_00",
+   "text": "Um Brian Merchant called it like a techified shock doctrine."
+  },
+  {
+   "start": 1393.839,
+   "end": 1403.759,
+   "speaker": "SPEAKER_00",
+   "text": "Um like tech and especially tech's relationship to uh surveillance is uh another of the things that uh you talked about in the book."
+  },
+  {
+   "start": 1403.92,
+   "end": 1409.039,
+   "speaker": "SPEAKER_00",
+   "text": "And I feel like that's uh one piece that is particularly worrying right now as well."
+  },
+  {
+   "start": 1409.519,
+   "end": 1411.759,
+   "speaker": "SPEAKER_00",
+   "text": "Because uh obviously everyone's relying on Zoom."
+  },
+  {
+   "start": 1412.24,
+   "end": 1419.599,
+   "speaker": "SPEAKER_00",
+   "text": "We're seeing these stories of how Zoom doesn't have kind of the um security that you might expect."
+  },
+  {
+   "start": 1420.319,
+   "end": 1432.64,
+   "speaker": "SPEAKER_00",
+   "text": "But then we're also seeing that governments and companies are using uh new tools in order to track where everyone is going or to see or if they encountered other people or and may have sped or spread coronavirus to them."
+  },
+  {
+   "start": 1433.359,
+   "end": 1449.92,
+   "speaker": "SPEAKER_00",
+   "text": "Um when it comes to technology, um what what are the aspects of it that we should be particularly concerned about, especially with how coronavirus might change the way that we use technology and the power of technology in our lives?"
+  },
+  {
+   "start": 1450.96,
+   "end": 1461.279,
+   "speaker": "SPEAKER_02",
+   "text": "Well, I think that um when you're looking at Zoom, it's been very interesting because of course the discussions about Zoom and issues to do with privacy take place on the internet."
+  },
+  {
+   "start": 1461.519,
+   "end": 1463.92,
+   "speaker": "SPEAKER_02",
+   "text": "And there's a lot of privacy nerds on the internet."
+  },
+  {
+   "start": 1464.24,
+   "end": 1468.799,
+   "speaker": "SPEAKER_02",
+   "text": "So um I've been glad to see that Zoom has been quick to respond to that."
+  },
+  {
+   "start": 1468.88,
+   "end": 1473.119,
+   "speaker": "SPEAKER_02",
+   "text": "You know, they're they're and and they seem to be a somewhat patchable system."
+  },
+  {
+   "start": 1473.279,
+   "end": 1477.68,
+   "speaker": "SPEAKER_02",
+   "text": "I I'm not seeing people too much about Zoom, a little bit, you know."
+  },
+  {
+   "start": 1477.839,
+   "end": 1481.759,
+   "speaker": "SPEAKER_02",
+   "text": "Obviously, you don't want to uh there's a lot of things you don't want to do on Zoom."
+  },
+  {
+   "start": 1481.839,
+   "end": 1488.079,
+   "speaker": "SPEAKER_02",
+   "text": "For example, you don't want to private message people on Zoom because you can export the text chat and then you can see what everybody's sending to each other."
+  },
+  {
+   "start": 1488.319,
+   "end": 1490.079,
+   "speaker": "SPEAKER_02",
+   "text": "There's lots of things like that."
+  },
+  {
+   "start": 1490.319,
+   "end": 1493.359,
+   "speaker": "SPEAKER_02",
+   "text": "Uh the contact tracing stuff is also another interesting thing."
+  },
+  {
+   "start": 1493.519,
+   "end": 1498.64,
+   "speaker": "SPEAKER_02",
+   "text": "I I mean, I I have serious problems with the deep surveillance state that we live in."
+  },
+  {
+   "start": 1498.72,
+   "end": 1510.96,
+   "speaker": "SPEAKER_02",
+   "text": "And and while I didn't listen to Edward Stones' recent talk, he is talking about the fact that this is a clear moment for that turnkey tyranny that he's been worrying, worrying about for a long time, which has you know taken place to a large degree."
+  },
+  {
+   "start": 1511.2,
+   "end": 1526.24,
+   "speaker": "SPEAKER_02",
+   "text": "Um but with the contact tracing, in terms of some of the stuff that I've seen right now, some of the um, some of the ways that they're going about using it, I think with Bluetooth and the MIT developed stuff, they're trying to develop it in such a way that um doesn't reveal too much about you."
+  },
+  {
+   "start": 1526.319,
+   "end": 1527.92,
+   "speaker": "SPEAKER_02",
+   "text": "Like people are being thoughtful about it."
+  },
+  {
+   "start": 1528.079,
+   "end": 1530.4,
+   "speaker": "SPEAKER_02",
+   "text": "There's problems with false positives, for example."
+  },
+  {
+   "start": 1530.559,
+   "end": 1535.119,
+   "speaker": "SPEAKER_02",
+   "text": "So if you're if you're using even Bluetooth, it can go through your your apartment building, right?"
+  },
+  {
+   "start": 1535.2,
+   "end": 1540.799,
+   "speaker": "SPEAKER_02",
+   "text": "So you might be, you know, you might be saying, hey, I was in touch with my neighbor when you never necessarily were in touch with your neighbor."
+  },
+  {
+   "start": 1540.96,
+   "end": 1543.519,
+   "speaker": "SPEAKER_02",
+   "text": "So there's always gonna be problems with technology."
+  },
+  {
+   "start": 1543.599,
+   "end": 1554.559,
+   "speaker": "SPEAKER_02",
+   "text": "I don't know if you're familiar with Barrillio, who's the um political philosopher from Italy, but he always wrote about this notion of every technology within every technology is the accident, right?"
+  },
+  {
+   "start": 1554.72,
+   "end": 1557.68,
+   "speaker": "SPEAKER_02",
+   "text": "Like if you design a bus, you've got a bus accident."
+  },
+  {
+   "start": 1557.839,
+   "end": 1561.359,
+   "speaker": "SPEAKER_02",
+   "text": "You design a plane, it's gonna, it's gonna fall out of the sky."
+  },
+  {
+   "start": 1561.44,
+   "end": 1565.44,
+   "speaker": "SPEAKER_02",
+   "text": "Like, you know, there's gonna be problems with any form of technology that we develop."
+  },
+  {
+   "start": 1565.839,
+   "end": 1569.279,
+   "speaker": "SPEAKER_02",
+   "text": "So, um, like you, I'm not a technological determinist."
+  },
+  {
+   "start": 1569.519,
+   "end": 1572.64,
+   "speaker": "SPEAKER_02",
+   "text": "I don't necessarily believe that technology can save the day."
+  },
+  {
+   "start": 1572.88,
+   "end": 1581.92,
+   "speaker": "SPEAKER_02",
+   "text": "But God help me, am I not happy that I have the ability to talk to people right now over the internet um in the middle of this bizarre isolating time?"
+  },
+  {
+   "start": 1582.16,
+   "end": 1588.799,
+   "speaker": "SPEAKER_02",
+   "text": "Because I simply could not imagine how how harsh those conditions would be."
+  },
+  {
+   "start": 1589.039,
+   "end": 1593.519,
+   "speaker": "SPEAKER_02",
+   "text": "But this provides us with a really opportune time to rethink and reorganize."
+  },
+  {
+   "start": 1593.599,
+   "end": 1595.839,
+   "speaker": "SPEAKER_02",
+   "text": "You know, these are structures that human beings have built."
+  },
+  {
+   "start": 1596.0,
+   "end": 1608.48,
+   "speaker": "SPEAKER_02",
+   "text": "And I'm a little bit older than you, and I know that certainly my generation is the one that actually created the infrastructure, didn't develop the internet, but certainly built it in that phase one dot com situation, right?"
+  },
+  {
+   "start": 1608.64,
+   "end": 1612.72,
+   "speaker": "SPEAKER_02",
+   "text": "And we we always have the ability when we shift our thinking to build and rebuild."
+  },
+  {
+   "start": 1612.799,
+   "end": 1616.16,
+   "speaker": "SPEAKER_02",
+   "text": "And everybody is going to become, you're gonna have a lot more tech workers."
+  },
+  {
+   "start": 1616.319,
+   "end": 1626.96,
+   "speaker": "SPEAKER_02",
+   "text": "What would be nice is if it wasn't so opaque and transparent and everybody wasn't just sitting on, you know, three platforms like Facebook or Twitter or freaking Instagram anymore."
+  },
+  {
+   "start": 1627.119,
+   "end": 1638.079,
+   "speaker": "SPEAKER_02",
+   "text": "You know, the internet used to be a real wild west because everybody was involved and everybody had a website and it was a lot cooler because it wasn't so homogeneous."
+  },
+  {
+   "start": 1638.24,
+   "end": 1648.24,
+   "speaker": "SPEAKER_02",
+   "text": "And what I would hope is we can break away from the homogeneity of the internet so that it's not just, you know, a corporate landscape and it has some human spice and flavor in it again."
+  },
+  {
+   "start": 1648.4,
+   "end": 1654.48,
+   "speaker": "SPEAKER_02",
+   "text": "And maybe that's a way in which we can start a different form of community building that we've lost in the last decade."
+  },
+  {
+   "start": 1654.88,
+   "end": 1656.4,
+   "speaker": "SPEAKER_00",
+   "text": "Yeah, I would love to see that."
+  },
+  {
+   "start": 1656.559,
+   "end": 1663.279,
+   "speaker": "SPEAKER_00",
+   "text": "I I guess I started using the internet like right as we were kind of starting to leave that phase of it, you know."
+  },
+  {
+   "start": 1663.599,
+   "end": 1664.16,
+   "speaker": "SPEAKER_01",
+   "text": "Right, right."
+  },
+  {
+   "start": 1664.72,
+   "end": 1668.4,
+   "speaker": "SPEAKER_00",
+   "text": "I I was reading Joanne McNeil's new book, Lurking."
+  },
+  {
+   "start": 1668.48,
+   "end": 1669.599,
+   "speaker": "SPEAKER_00",
+   "text": "I'm not sure if you've read it."
+  },
+  {
+   "start": 1669.92,
+   "end": 1689.216,
+   "speaker": "SPEAKER_00",
+   "text": "Um but it it kind of goes through that progression and kind of like the experience of the user on the internet from that stage that you're talking about up to what we're experiencing right now and how like the way we've with the the way we use the internet has changed, but also how that kind of"
+  },
+  {
+   "start": 1689.216,
+   "end": 1691.44,
+   "speaker": "SPEAKER_00",
+   "text": "changes us and affects us as well."
+  },
+  {
+   "start": 1691.599,
+   "end": 1693.359,
+   "speaker": "SPEAKER_00",
+   "text": "It's a really fascinating read."
+  },
+  {
+   "start": 1693.68,
+   "end": 1710.782,
+   "speaker": "SPEAKER_02",
+   "text": "I really, I really wonder actually, this is like just a side thought, but I have a VR headset and um I put it on a little while ago and I went into one of those chat rooms, and it was really interesting for me because it for the first time ever, I felt like I was in like I felt like I was in 1997"
+  },
+  {
+   "start": 1710.782,
+   "end": 1713.2,
+   "speaker": "SPEAKER_02",
+   "text": "internet because it was back there, right?"
+  },
+  {
+   "start": 1713.279,
+   "end": 1724.64,
+   "speaker": "SPEAKER_02",
+   "text": "Because it's not developed in like you know, certain aspects of it are super slick, but the chat rooms are like super weird, um weirdly human designed, clunky, bizarre."
+  },
+  {
+   "start": 1724.72,
+   "end": 1728.64,
+   "speaker": "SPEAKER_02",
+   "text": "And there was a part of it that I just fell in love with because I was like, oh, this is awful."
+  },
+  {
+   "start": 1728.72,
+   "end": 1733.839,
+   "speaker": "SPEAKER_00",
+   "text": "This is great, you know, like the corporations haven't completely taken it over yet."
+  },
+  {
+   "start": 1733.92,
+   "end": 1738.0,
+   "speaker": "SPEAKER_02",
+   "text": "So there's a bit more no, I mean it's it's definitely owned by a corporation."
+  },
+  {
+   "start": 1738.16,
+   "end": 1748.24,
+   "speaker": "SPEAKER_02",
+   "text": "There's definitely it's all corporate entities, but it it has it because not everybody has hopped on board yet, just like just like gay areas and gay neighborhoods."
+  },
+  {
+   "start": 1748.4,
+   "end": 1752.319,
+   "speaker": "SPEAKER_02",
+   "text": "You're like, come on, gays, come in, and then all of a sudden you've got like a beautiful neighborhood."
+  },
+  {
+   "start": 1752.4,
+   "end": 1755.599,
+   "speaker": "SPEAKER_02",
+   "text": "It's the same thing with with like our arts artists, right?"
+  },
+  {
+   "start": 1755.68,
+   "end": 1759.279,
+   "speaker": "SPEAKER_02",
+   "text": "You bring in artists and the same thing with like a VR landscape."
+  },
+  {
+   "start": 1759.359,
+   "end": 1767.44,
+   "speaker": "SPEAKER_02",
+   "text": "You can invite all those people, but what pisses me off is once it gets great, sometimes the people who originally built those structures are eked out of it."
+  },
+  {
+   "start": 1767.519,
+   "end": 1768.4,
+   "speaker": "SPEAKER_02",
+   "text": "You know what I mean?"
+  },
+  {
+   "start": 1768.64,
+   "end": 1774.24,
+   "speaker": "SPEAKER_02",
+   "text": "You don't you no longer have this wonderful landscape for artists um inside of the internet like we used to."
+  },
+  {
+   "start": 1774.4,
+   "end": 1776.64,
+   "speaker": "SPEAKER_02",
+   "text": "I know it's a little bit of a side rant, but yeah, I'm just saying."
+  },
+  {
+   "start": 1776.96,
+   "end": 1778.4,
+   "speaker": "SPEAKER_00",
+   "text": "Side rants are welcome."
+  },
+  {
+   "start": 1779.039,
+   "end": 1779.359,
+   "speaker": "unknown",
+   "text": "Yeah."
+  },
+  {
+   "start": 1779.68,
+   "end": 1785.119,
+   "speaker": "SPEAKER_00",
+   "text": "Um like in the book, you were also talking about kind of these systems that are that are being developed."
+  },
+  {
+   "start": 1785.279,
+   "end": 1801.168,
+   "speaker": "SPEAKER_00",
+   "text": "Um, you know, there's there's often a lot of focus, I think, on the the Chinese social credit system that they're trying to develop um to kind of rank like everything that people are doing and potentially creating blacklists for some people and benefits for others who potentially have a a good or"
+  },
+  {
+   "start": 1801.168,
+   "end": 1802.88,
+   "speaker": "SPEAKER_00",
+   "text": "negative um social credit score."
+  },
+  {
+   "start": 1803.44,
+   "end": 1811.839,
+   "speaker": "SPEAKER_00",
+   "text": "But like there are these kind of potentially really oppressive uh technological systems being developed around the world."
+  },
+  {
+   "start": 1811.92,
+   "end": 1822.48,
+   "speaker": "SPEAKER_00",
+   "text": "And and I feel like obviously a lot of people who talk about that often ignore the degree to which surveillance has expanded in the United States and other Western countries as well, right?"
+  },
+  {
+   "start": 1823.2,
+   "end": 1832.559,
+   "speaker": "SPEAKER_00",
+   "text": "Um and and obviously you talked about uh Edward Snowden and after 911 we saw this massive expansion in uh the powers of the surveillance state."
+  },
+  {
+   "start": 1832.799,
+   "end": 1836.799,
+   "speaker": "SPEAKER_00",
+   "text": "Or um I'm talking about the United States, but uh obviously that happened around the world."
+  },
+  {
+   "start": 1837.68,
+   "end": 1858.279,
+   "speaker": "SPEAKER_00",
+   "text": "Do you worry that governments uh might try to uh do something similar um after the after coronavirus, especially when we're seeing say companies like Amazon and Palantir and these other ones like trying to sell these facial recognition and surveillance technologies to um massive government agencies"
+  },
+  {
+   "start": 1858.279,
+   "end": 1859.519,
+   "speaker": "SPEAKER_00",
+   "text": "like the Pentagon?"
+  },
+  {
+   "start": 1859.839,
+   "end": 1861.599,
+   "speaker": "SPEAKER_02",
+   "text": "Yeah, well, I mean I think definitely."
+  },
+  {
+   "start": 1861.759,
+   "end": 1863.839,
+   "speaker": "SPEAKER_02",
+   "text": "I think that there's several things about that."
+  },
+  {
+   "start": 1864.0,
+   "end": 1868.72,
+   "speaker": "SPEAKER_02",
+   "text": "One is the unexpected results of what can happen with something like coronavirus."
+  },
+  {
+   "start": 1868.799,
+   "end": 1872.88,
+   "speaker": "SPEAKER_02",
+   "text": "So here we've been worried about facial recognition for ages, and now we have masks, right?"
+  },
+  {
+   "start": 1873.119,
+   "end": 1875.519,
+   "speaker": "SPEAKER_02",
+   "text": "So everything's masked for the first time."
+  },
+  {
+   "start": 1875.92,
+   "end": 1877.599,
+   "speaker": "SPEAKER_02",
+   "text": "That's pretty amazing."
+  },
+  {
+   "start": 1877.839,
+   "end": 1892.559,
+   "speaker": "SPEAKER_02",
+   "text": "Um but yeah, no, it's it's definitely um we're in a situation where we have to be quite careful because governments, at the same time, right now, they're very well aware that uh and have been preparing for social unrest for some time, right?"
+  },
+  {
+   "start": 1892.88,
+   "end": 1905.759,
+   "speaker": "SPEAKER_02",
+   "text": "Ultimately, when you're in the government, you're like, just despite the fact that I think that people who get elected don't want to think this way, they realize that they they're in charge, quote unquote, of large populations of people, very large populations of people."
+  },
+  {
+   "start": 1906.079,
+   "end": 1910.16,
+   "speaker": "SPEAKER_02",
+   "text": "If you're looking at China, what is it, 1.4, 1.57 billion people?"
+  },
+  {
+   "start": 1910.319,
+   "end": 1913.039,
+   "speaker": "SPEAKER_02",
+   "text": "That's a lot of freaking people to control, right?"
+  },
+  {
+   "start": 1913.2,
+   "end": 1920.64,
+   "speaker": "SPEAKER_02",
+   "text": "And when when there's disruptions like to food, oh my God, God help you if you're gonna be able to do anything without all hell breaking loose."
+  },
+  {
+   "start": 1920.799,
+   "end": 1924.96,
+   "speaker": "SPEAKER_02",
+   "text": "And I think they're always trying to manage all hell breaking loose."
+  },
+  {
+   "start": 1925.119,
+   "end": 1930.88,
+   "speaker": "SPEAKER_02",
+   "text": "But at the same time, what they do is they trap us in a system that makes us like that hamster wheel, right?"
+  },
+  {
+   "start": 1930.96,
+   "end": 1935.359,
+   "speaker": "SPEAKER_02",
+   "text": "So then we're stuck doing the same thing, which is ultimately very damaging in the end."
+  },
+  {
+   "start": 1935.759,
+   "end": 1943.92,
+   "speaker": "SPEAKER_02",
+   "text": "And that's really one of the biggest problems with surveillance is that it forces, like it forces us to not look at where our food comes from, right?"
+  },
+  {
+   "start": 1944.0,
+   "end": 1952.24,
+   "speaker": "SPEAKER_02",
+   "text": "Like you can, those activists, I have a good friend who's an activist, who's a photojournalist, who goes and shows what's happening in factory farms, they get put in prison."
+  },
+  {
+   "start": 1952.48,
+   "end": 1957.279,
+   "speaker": "SPEAKER_02",
+   "text": "Same thing that happened very recently, you know, um, even with the Witsuitan, right?"
+  },
+  {
+   "start": 1957.359,
+   "end": 1962.799,
+   "speaker": "SPEAKER_02",
+   "text": "When you're when you're looking at energy systems or you're blocking a pipeline, you end up going to jail too."
+  },
+  {
+   "start": 1962.88,
+   "end": 1966.799,
+   "speaker": "SPEAKER_02",
+   "text": "Or even if you're even if you're an activist who's showing where the pollution is going."
+  },
+  {
+   "start": 1967.039,
+   "end": 1973.92,
+   "speaker": "SPEAKER_02",
+   "text": "So surveillance is incredibly dangerous when it doesn't let us look at how our survival system operates."
+  },
+  {
+   "start": 1974.079,
+   "end": 1977.839,
+   "speaker": "SPEAKER_02",
+   "text": "And it forces us to sort of continue with the status quo quo."
+  },
+  {
+   "start": 1978.16,
+   "end": 1989.44,
+   "speaker": "SPEAKER_02",
+   "text": "And I think that, you know, with this huge loss of jobs that we're going to be seeing right now, we will start to see social unrest, you know, in many, many places around the world."
+  },
+  {
+   "start": 1989.759,
+   "end": 1997.759,
+   "speaker": "SPEAKER_02",
+   "text": "And um ultimately, though, there, the eyes are there to stop us from gathering."
+  },
+  {
+   "start": 1997.92,
+   "end": 2002.079,
+   "speaker": "SPEAKER_02",
+   "text": "And the problem is the coronavirus will also stop us from gathering."
+  },
+  {
+   "start": 2002.24,
+   "end": 2013.839,
+   "speaker": "SPEAKER_02",
+   "text": "So we need to find new ways of gathering and we need to find new ways to protest um together, you know, because it's going to be very difficult for people to gather en masse without, without worrying about getting sick in the near future."
+  },
+  {
+   "start": 2014.0,
+   "end": 2017.839,
+   "speaker": "SPEAKER_02",
+   "text": "So, how do you how do you fight for your rights when that is the case?"
+  },
+  {
+   "start": 2018.0,
+   "end": 2020.96,
+   "speaker": "SPEAKER_02",
+   "text": "Because traditionally we've always taken to the streets, right?"
+  },
+  {
+   "start": 2021.039,
+   "end": 2028.16,
+   "speaker": "SPEAKER_02",
+   "text": "So I think that um we need to be nimble and we need to think very, very differently in this in this next phase of activism."
+  },
+  {
+   "start": 2028.72,
+   "end": 2029.92,
+   "speaker": "SPEAKER_00",
+   "text": "Yeah, I completely agree."
+  },
+  {
+   "start": 2030.079,
+   "end": 2037.119,
+   "speaker": "SPEAKER_00",
+   "text": "And it certainly makes it more difficult when we think about, you know, obviously there's a lot of discussion now about what happens post-coronavirus, right?"
+  },
+  {
+   "start": 2037.359,
+   "end": 2052.48,
+   "speaker": "SPEAKER_00",
+   "text": "And and obviously there have been a lot of comparisons made because we are entering this really significant economic downturn right now about how it might be similar to uh the Great Depression and what happened in that over time."
+  },
+  {
+   "start": 2052.88,
+   "end": 2059.199,
+   "speaker": "SPEAKER_00",
+   "text": "And of course we can remember that just a few months ago we were talking about uh a Green New Deal."
+  },
+  {
+   "start": 2059.28,
+   "end": 2060.719,
+   "speaker": "SPEAKER_00",
+   "text": "We're still talking about it now, of course."
+  },
+  {
+   "start": 2061.36,
+   "end": 2068.0,
+   "speaker": "SPEAKER_00",
+   "text": "Um but now Bernie Sanders has dropped out, so it seems like it's uh going to me about be a more difficult thing to achieve."
+  },
+  {
+   "start": 2068.639,
+   "end": 2088.057,
+   "speaker": "SPEAKER_00",
+   "text": "Um and and if uh Joe Biden or hopefully not a re-elected Donald Trump um is going to take any action, um, there's going to need to be sustained pressure from below to uh make them adopt those sorts of policies, but that becomes a lot more difficult if uh, as you say, people can't turn out in the"
+  },
+  {
+   "start": 2088.057,
+   "end": 2094.88,
+   "speaker": "SPEAKER_00",
+   "text": "streets and and actually use their bodies to illustrate that they disagree and want something different."
+  },
+  {
+   "start": 2095.28,
+   "end": 2110.0,
+   "speaker": "SPEAKER_02",
+   "text": "What's interesting though is, you know, just even seeing the other day a different type of protest altogether, you know, America being America, people protesting in their cars and creating gridlock, you know, just getting in their cars, their little vehicle bubbles and protesting that way."
+  },
+  {
+   "start": 2110.079,
+   "end": 2116.239,
+   "speaker": "SPEAKER_02",
+   "text": "I think we'll find different ways of protesting and different ways of um of putting things forward."
+  },
+  {
+   "start": 2116.4,
+   "end": 2122.239,
+   "speaker": "SPEAKER_02",
+   "text": "Uh it's gonna be, but but we're about to enter some very, very, very hard times."
+  },
+  {
+   "start": 2122.559,
+   "end": 2132.719,
+   "speaker": "SPEAKER_02",
+   "text": "So so yeah, I I definitely it's very discouraging, of course, that you know, another centrist has been elected, obviously, in the states."
+  },
+  {
+   "start": 2132.88,
+   "end": 2144.8,
+   "speaker": "SPEAKER_02",
+   "text": "Um, but I do feel I feel grateful to be living in Canada right now, because despite my many criticisms of Justin Trudeau, I feel that this government has uh done a far better job than our neighbors down south."
+  },
+  {
+   "start": 2144.88,
+   "end": 2146.239,
+   "speaker": "SPEAKER_02",
+   "text": "There's no question about that."
+  },
+  {
+   "start": 2146.48,
+   "end": 2157.76,
+   "speaker": "SPEAKER_02",
+   "text": "And I still think that they do, I think that the question now is like, you know, this government here in Canada, because it it is science-based, um, it's been waiting for this opportunity, right?"
+  },
+  {
+   "start": 2157.84,
+   "end": 2159.28,
+   "speaker": "SPEAKER_02",
+   "text": "There's been a big leveler now."
+  },
+  {
+   "start": 2159.44,
+   "end": 2163.199,
+   "speaker": "SPEAKER_02",
+   "text": "People are just as unemployed in Nova Scotia as they are in Alberta."
+  },
+  {
+   "start": 2163.44,
+   "end": 2168.4,
+   "speaker": "SPEAKER_02",
+   "text": "Everybody needs um a new type of workforce and a new type of mobilization."
+  },
+  {
+   "start": 2168.559,
+   "end": 2172.719,
+   "speaker": "SPEAKER_02",
+   "text": "And the book that I'm reading right now is Seth Klein's new book."
+  },
+  {
+   "start": 2172.8,
+   "end": 2173.599,
+   "speaker": "SPEAKER_02",
+   "text": "It hasn't come out yet."
+  },
+  {
+   "start": 2173.679,
+   "end": 2175.92,
+   "speaker": "SPEAKER_02",
+   "text": "Um, I'm very lucky to have a chance to read it."
+  },
+  {
+   "start": 2176.0,
+   "end": 2187.28,
+   "speaker": "SPEAKER_02",
+   "text": "And you may want to interview him as well, because his book is really about um World War II scale mobilization and how Canada did it and how we can apply those lessons today."
+  },
+  {
+   "start": 2187.36,
+   "end": 2194.159,
+   "speaker": "SPEAKER_02",
+   "text": "And I think that that's a really critical discussion for us to all be having because there's ways in which we can shift societies."
+  },
+  {
+   "start": 2194.32,
+   "end": 2198.719,
+   "speaker": "SPEAKER_02",
+   "text": "We know it, we've done it before, um, but that needs to be made explicit."
+  },
+  {
+   "start": 2198.8,
+   "end": 2202.079,
+   "speaker": "SPEAKER_02",
+   "text": "So we need to have a better sense of okay, we're in this moment now."
+  },
+  {
+   "start": 2202.48,
+   "end": 2207.679,
+   "speaker": "SPEAKER_02",
+   "text": "We need to utilize uh some strategies to get us out of it and to employ people."
+  },
+  {
+   "start": 2207.92,
+   "end": 2215.039,
+   "speaker": "SPEAKER_02",
+   "text": "What is the best way to employ people and do it in a way that um doesn't get us into the same old rut that we were in before?"
+  },
+  {
+   "start": 2215.36,
+   "end": 2217.76,
+   "speaker": "SPEAKER_00",
+   "text": "Yeah, I'm also really looking forward to Seth's book."
+  },
+  {
+   "start": 2218.0,
+   "end": 2225.599,
+   "speaker": "SPEAKER_00",
+   "text": "I heard a talk by him last summer, I believe, where he was kind of giving the premise he was still working on at the time."
+  },
+  {
+   "start": 2225.76,
+   "end": 2236.48,
+   "speaker": "SPEAKER_00",
+   "text": "And I think it sounds absolutely fascinating, and it does kind of I I feel like one of the pieces that is often really important to these discussions is the role of history, right?"
+  },
+  {
+   "start": 2236.96,
+   "end": 2240.559,
+   "speaker": "SPEAKER_00",
+   "text": "Because so often we uh forget really important parts of our history."
+  },
+  {
+   "start": 2241.28,
+   "end": 2259.341,
+   "speaker": "SPEAKER_00",
+   "text": "And one of the things that Seth seems to be doing with this book is uh kind of reminding us what actually happened uh during World War II and uh the scale of the response that our governments are engaged in um and the degree to which they kind of put aside the market and really just started planning"
+  },
+  {
+   "start": 2259.341,
+   "end": 2264.88,
+   "speaker": "SPEAKER_00",
+   "text": "and organizing the economy to meet these goals that in that time they needed to win the war."
+  },
+  {
+   "start": 2265.119,
+   "end": 2278.239,
+   "speaker": "SPEAKER_00",
+   "text": "But in the future we might need uh, you know, to transition away from fossil fuels to put people back to work to get the economy back to a place where people are not really struggling."
+  },
+  {
+   "start": 2278.639,
+   "end": 2280.4,
+   "speaker": "SPEAKER_02",
+   "text": "Yeah, and I think that's the thing, right?"
+  },
+  {
+   "start": 2280.48,
+   "end": 2287.039,
+   "speaker": "SPEAKER_02",
+   "text": "Like you can tell that we're able to like they didn't even have a blueprint and they were able to do that back back then during the Second World War."
+  },
+  {
+   "start": 2287.28,
+   "end": 2290.719,
+   "speaker": "SPEAKER_02",
+   "text": "Um, but I I just yeah, yeah, it's tricky."
+  },
+  {
+   "start": 2290.8,
+   "end": 2292.239,
+   "speaker": "SPEAKER_02",
+   "text": "It's tricky for all of us."
+  },
+  {
+   "start": 2292.4,
+   "end": 2298.639,
+   "speaker": "SPEAKER_02",
+   "text": "We have to, I think you're very, very right in like remarking on history and what we need to learn from it in this present moment."
+  },
+  {
+   "start": 2298.8,
+   "end": 2303.36,
+   "speaker": "SPEAKER_02",
+   "text": "The thing though is that, you know, the threat needs to be palpable."
+  },
+  {
+   "start": 2303.519,
+   "end": 2305.44,
+   "speaker": "SPEAKER_02",
+   "text": "And right now the threat is palpable."
+  },
+  {
+   "start": 2305.519,
+   "end": 2310.88,
+   "speaker": "SPEAKER_02",
+   "text": "And one of the key things is we're seeing a level of urgency being delivered by the government."
+  },
+  {
+   "start": 2311.039,
+   "end": 2319.84,
+   "speaker": "SPEAKER_02",
+   "text": "So despite the fact that all these countries around the world declared climate emergencies, none of them acted as if there was an emergency."
+  },
+  {
+   "start": 2320.079,
+   "end": 2326.88,
+   "speaker": "SPEAKER_02",
+   "text": "Right now, we're seeing what it looks like when a government declares an emergency, you know, and we're like, okay, we'll listen to you, we'll do what you want to say."
+  },
+  {
+   "start": 2326.96,
+   "end": 2327.84,
+   "speaker": "SPEAKER_02",
+   "text": "It's really an emergency."
+  },
+  {
+   "start": 2327.92,
+   "end": 2330.079,
+   "speaker": "SPEAKER_02",
+   "text": "We believe you we believe it it's an emergency."
+  },
+  {
+   "start": 2330.239,
+   "end": 2334.96,
+   "speaker": "SPEAKER_02",
+   "text": "Whereas with the climate emergency, it was like there's a climate emergency and that was it."
+  },
+  {
+   "start": 2335.119,
+   "end": 2336.0,
+   "speaker": "SPEAKER_02",
+   "text": "You know what I mean?"
+  },
+  {
+   "start": 2336.239,
+   "end": 2342.079,
+   "speaker": "SPEAKER_02",
+   "text": "Trudeau didn't get up at 11:15 every single day and deliver a report to the country."
+  },
+  {
+   "start": 2342.239,
+   "end": 2343.84,
+   "speaker": "SPEAKER_02",
+   "text": "That's what needs to be happening."
+  },
+  {
+   "start": 2344.159,
+   "end": 2345.119,
+   "speaker": "SPEAKER_00",
+   "text": "I I completely agree."
+  },
+  {
+   "start": 2345.28,
+   "end": 2353.76,
+   "speaker": "SPEAKER_00",
+   "text": "And I had that same criticism when governments around the world started declaring these emergencies, and then it was like, but there's no like action, it's just words, right?"
+  },
+  {
+   "start": 2354.079,
+   "end": 2354.88,
+   "speaker": "SPEAKER_02",
+   "text": "Yeah, exactly."
+  },
+  {
+   "start": 2355.039,
+   "end": 2355.44,
+   "speaker": "SPEAKER_02",
+   "text": "Exactly."
+  },
+  {
+   "start": 2355.599,
+   "end": 2360.719,
+   "speaker": "SPEAKER_02",
+   "text": "So I mean it's you know, but the the threat again needs to be something sort of palpable."
+  },
+  {
+   "start": 2360.88,
+   "end": 2367.599,
+   "speaker": "SPEAKER_02",
+   "text": "And, you know, here it's an invisible threat, but but I think that people, there's a really random element to it, right?"
+  },
+  {
+   "start": 2367.679,
+   "end": 2370.559,
+   "speaker": "SPEAKER_02",
+   "text": "Like anybody, anybody could die, anybody could die."
+  },
+  {
+   "start": 2370.639,
+   "end": 2372.639,
+   "speaker": "SPEAKER_02",
+   "text": "And I think everybody feels that very personally."
+  },
+  {
+   "start": 2372.8,
+   "end": 2378.079,
+   "speaker": "SPEAKER_02",
+   "text": "Whereas with climate threats, of course, a lot of that has been um well, and and the same with COVID, right?"
+  },
+  {
+   "start": 2378.159,
+   "end": 2381.36,
+   "speaker": "SPEAKER_02",
+   "text": "There's a lot of inequality that distributes death in a very different way."
+  },
+  {
+   "start": 2381.519,
+   "end": 2389.84,
+   "speaker": "SPEAKER_02",
+   "text": "You know, um, black communities, obviously, poorer communities, indigenous communities are gonna feel both climate threats and COVID threats more intensely."
+  },
+  {
+   "start": 2390.96,
+   "end": 2396.719,
+   "speaker": "SPEAKER_02",
+   "text": "But yeah, yeah, it's it's definitely uh quite the grand awakener for all of us."
+  },
+  {
+   "start": 2397.36,
+   "end": 2409.119,
+   "speaker": "SPEAKER_00",
+   "text": "It does illustrate the importance of recognizing how these threats um affect us in a way that's not equal, right?"
+  },
+  {
+   "start": 2409.76,
+   "end": 2424.559,
+   "speaker": "SPEAKER_00",
+   "text": "Because as as you began the conversation by saying, you know, we are in the Zoomer class, we are relatively protected compared to the essential workers um that are just now considered essential."
+  },
+  {
+   "start": 2425.039,
+   "end": 2440.639,
+   "speaker": "SPEAKER_00",
+   "text": "Um and we're already seeing these stats come out of the United States showing that people in black communities or um or people who are Hispanic are dying a lot more often to a disproportionate degree from COVID-19."
+  },
+  {
+   "start": 2441.039,
+   "end": 2444.639,
+   "speaker": "SPEAKER_00",
+   "text": "Um and that's also going to happen with climate change."
+  },
+  {
+   "start": 2444.8,
+   "end": 2454.239,
+   "speaker": "SPEAKER_00",
+   "text": "It's going to hit the global south much more than the global north, even though we are the ones who primarily caused the change in the first place, right?"
+  },
+  {
+   "start": 2454.639,
+   "end": 2459.679,
+   "speaker": "SPEAKER_02",
+   "text": "And then also, you know, when we talk about that that chain of what is essential, right?"
+  },
+  {
+   "start": 2459.76,
+   "end": 2465.84,
+   "speaker": "SPEAKER_02",
+   "text": "I think that being human-centric and being human exceptionalists, we tend to think of it from a human-centered way."
+  },
+  {
+   "start": 2465.92,
+   "end": 2467.599,
+   "speaker": "SPEAKER_02",
+   "text": "We talk about the essential workers."
+  },
+  {
+   "start": 2467.76,
+   "end": 2472.159,
+   "speaker": "SPEAKER_02",
+   "text": "But I think if we were to drill down deeper, what we would see is all life is essential."
+  },
+  {
+   "start": 2472.4,
+   "end": 2487.28,
+   "speaker": "SPEAKER_02",
+   "text": "And until we recognize the essential nature of all the creatures that surround us and all the habitats and all the life forms, until we change our perspective with that, until we recognize that as essential, um, we're going to be stuck in the same situation."
+  },
+  {
+   "start": 2487.44,
+   "end": 2489.679,
+   "speaker": "SPEAKER_02",
+   "text": "Business will continue as usual."
+  },
+  {
+   "start": 2489.84,
+   "end": 2492.0,
+   "speaker": "SPEAKER_02",
+   "text": "That's the big shift that we have to make."
+  },
+  {
+   "start": 2492.32,
+   "end": 2493.84,
+   "speaker": "SPEAKER_00",
+   "text": "I think that's a great place to leave it."
+  },
+  {
+   "start": 2494.0,
+   "end": 2495.44,
+   "speaker": "SPEAKER_00",
+   "text": "Thank you so much, Zia Tong."
+  },
+  {
+   "start": 2495.679,
+   "end": 2497.44,
+   "speaker": "SPEAKER_02",
+   "text": "Thank you so much, Paris Marks."
+  },
+  {
+   "start": 2497.76,
+   "end": 2498.8,
+   "speaker": "SPEAKER_00",
+   "text": "Great to speak with you."
+  },
+  {
+   "start": 2506.239,
+   "end": 2513.679,
+   "speaker": "SPEAKER_00",
+   "text": "It was published by Penguin Random House, and you can surely find it at your local bookstore, library, or anywhere else that sells books."
+  },
+  {
+   "start": 2514.079,
+   "end": 2524.559,
+   "speaker": "SPEAKER_00",
+   "text": "Tech Won't Save Us is a new podcast, so if you did enjoy the episode, please leave us a five star review on Apple Podcasts and feel free to share it with anyone who you think would enjoy it."
+  },
+  {
+   "start": 2525.199,
+   "end": 2525.76,
+   "speaker": "SPEAKER_00",
+   "text": "Thanks so much."
+  }
+ ]
+}
