@@ -1,0 +1,2572 @@
+{
+ "guid": "55142c27-22df-4de8-a429-228f490f1015",
+ "title": "Engineering a Diverse Future in STEM",
+ "source": "whisper",
+ "segments": [
+  {
+   "start": 0,
+   "end": 0,
+   "text": "Podcast episode title: Engineering a Diverse Future in STEM"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "text": "Podcast episode description: When we talk about diversity in STEM fields, most people immediately think of the race or gender gaps. But for today's guest, promoting diversity in STEM means encouraging diversity in thought, behavior, interaction, and much more."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "text": "Dr. Carlotta Berry is the Lawrence J. Giacletto Endowed Chair and Professor of Electrical and Computer Engineering at Rose Hulman. Her areas of expertise include educational mobile robotics and enhanced human-robot interfaces."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "text": "Also specializing in recruitment and retention activities for underrepresented populations in electrical and computer engineering, she helped found the Rose Building Undergraduate Diversity (ROSE-BUD) program, which she co-advises."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "text": "In this episode of RosePod, Dr. Berry joins our student hosts Isaac and Reese, and shares her journey from aspiring math teacher to esteemed professor, touching on her educational experiences from Nashville to Vanderbilt and her commitment to diversifying STEM. Dr."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "text": "Berry discusses her initiatives to inspire young and diverse demographics through STEM outreach, including writing children’s books and engaging in hands-on STEM activities."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "text": "The episode also highlights Rose Hulman's supportive environment promoting group work and practical experience, aiming to produce well-rounded graduates prepared for challenging engineering and science careers."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "text": "Episode Quotes:On promoting STEM for people with diverse backgrounds"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "text": "10:17: I write children's books so that little kids can see themselves doing robotics, can see themselves doing programming at a level they understand. My engineering research is in robotics education, engineering education."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "text": "I have flower bots, open-source robots that are modular, that grow with the student. So if you're a little kid, then you are doing graphical programming, and I can still tell you the basics of robotics."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "text": "If you're a high school student, you may be doing Arduino programming, Raspberry Pi, or something like that."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "text": "But you start to grow them into STEM so that when, especially if it's a young lady or if it's a black or brown student, they're in class, and they're in middle school, and somebody goes, \"girls aren't good at math\" or \"there's no such thing as a black or brown engineer,\" they go—no, I saw one in a"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "text": "book. I know I can do this."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "text": "Why humanities is important in STEM"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "text": "05:30: Something I talk to, especially when I teach freshman design, is humanities. Students are notorious. I hate how many humanities courses I have to take. Why do I have to take ethics? Why do I have to take writing? Why do I have to write all these papers?"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "text": "Why do I have to do all these presentations? Well, you have to do it because if you're going to be an engineer, you want to be able to convince people to give you money for your great idea. And you want to be able to explain to people how it works. You're not designing in a vacuum here."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "text": "You're designing as an engineer for people. So if you don't get some people skills in there, you're going to have all these cool things down in your garage or in your basement that nobody is going to use."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "text": "That's why the humanities courses are equally as important as the STEM courses, the engineering and all of that, because of the major you have selected."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "text": "Pushing for multidisciplinary interaction"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "text": "0743: Another thing I push a lot, along with diversity, is multidisciplinary interaction. Can you, as a computer engineer, work with a mechanical engineer and help them understand the perspectives you have about your major so they can give you some of theirs as well?"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "text": "Because you're not going to only be working with computer engineers when you graduate. Sometimes, you're going to be working with a manager who doesn't even have a technical degree. Can you help your manager understand what you've been doing for the last week? Right?"
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "text": "That stuff is equally as important."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "text": "Show Links:Carlotta Berry | Rose-HulmanDr. C.A. Berry – Rose-Hulman Institute of TechnologyCarlotta Berry, Ph.D. | LinkedInCoded Bias | A.I."
+  },
+  {
+   "start": 0,
+   "end": 0,
+   "text": "Bias & Facial Recognition Discrimination | Documentary | PBSFIRST Robotics Competition TeamBranam and Kremer Innovation Centers | Rose-HulmanRose PowerCarlotta A. Berry: Children’s books, biography, latest updateThese Romance Novels Represent Black Women In ScienceRosebud"
+  },
+  {
+   "start": 4.46,
+   "end": 11.0,
+   "text": "Hello, and welcome to RosePod, the Rose-Hulman podcast. I'm one of your hosts, Reese Seeger."
+  },
+  {
+   "start": 11.4,
+   "end": 16.1,
+   "text": "And I'm Isaac Towne. And today we have yet another one of our very special guests,"
+  },
+  {
+   "start": 16.82,
+   "end": 21.0,
+   "text": "our Lawrence J. Giacoletto Endowed Chair and Professor of Electrical and Computer Engineering,"
+  },
+  {
+   "start": 21.14,
+   "end": 23.26,
+   "text": "Dr. Kolata Berry. How are you doing today?"
+  },
+  {
+   "start": 23.96,
+   "end": 25.76,
+   "text": "Good. Hello, and thank you for having me."
+  },
+  {
+   "start": 26.32,
+   "end": 29.72,
+   "text": "Absolutely. I mean, obviously, as computer engineer, we have to rep the department at"
+  },
+  {
+   "start": 29.72,
+   "end": 30.24,
+   "text": "some point, right?"
+  },
+  {
+   "start": 31.06,
+   "end": 32.44,
+   "text": "Please. Always."
+  },
+  {
+   "start": 33.26,
+   "end": 38.9,
+   "text": "Dr. Berry, do you want to tell us just a little bit about yourself and your journey and how you got to where you are now?"
+  },
+  {
+   "start": 39.48,
+   "end": 45.6,
+   "text": "Absolutely. So I am a professor of electrical and computer engineering and an endowed chair like Isaac introduced."
+  },
+  {
+   "start": 45.6,
+   "end": 53.2,
+   "text": "I have been at Rose-Hulman since 2006, and I came to Rose-Hulman from Nashville, Tennessee, which is my hometown."
+  },
+  {
+   "start": 54.04,
+   "end": 61.48,
+   "text": "And before coming to Rose, I taught for three years in electrical and computer engineering at Tennessee State University, which is a historically black university."
+  },
+  {
+   "start": 61.96,
+   "end": 67.98,
+   "text": "Before Tennessee State, I was at Vanderbilt for six years where I got my PhD in electrical and computer engineering."
+  },
+  {
+   "start": 68.74,
+   "end": 74.28,
+   "text": "And the thing most people really care about most and ask me about the most is my journey for how I got to where I was."
+  },
+  {
+   "start": 74.84,
+   "end": 80.54,
+   "text": "And I like to tell them that I started as a little girl playing with her Barbies and I really just wanted to be a school teacher."
+  },
+  {
+   "start": 80.54,
+   "end": 91.3,
+   "text": "I wanted to be a math teacher. And at some point in middle school, I had a principal tell my mom that I should go to magnet school because I was kind of, you know, living below my potential at my public school."
+  },
+  {
+   "start": 91.48,
+   "end": 98.04,
+   "text": "And it was while I was in high school that someone told me, math teachers are great, don't make that much money, you should really consider engineering."
+  },
+  {
+   "start": 98.82,
+   "end": 108.54,
+   "text": "So I then went to Spelman and Georgia Tech to get two bachelor's degrees in mathematics and electrical engineering because I had to make sure that the engineering thing was going to work out."
+  },
+  {
+   "start": 108.58,
+   "end": 111.5,
+   "text": "And if not, I was going to use my math degree and go be a teacher."
+  },
+  {
+   "start": 112.48,
+   "end": 112.82,
+   "text": "Fair enough."
+  },
+  {
+   "start": 113.28,
+   "end": 114.16,
+   "text": "Yeah, that's awesome."
+  },
+  {
+   "start": 114.42,
+   "end": 115.44,
+   "text": "Always good to have a backup plan."
+  },
+  {
+   "start": 115.44,
+   "end": 122.26,
+   "text": "And then do you want to talk a little bit about like diversity in the STEM fields and advocating for that and why it's important?"
+  },
+  {
+   "start": 122.72,
+   "end": 128.54,
+   "text": "Absolutely. So I started out telling you a little bit about my journey and really it's all kind of intersectional and tied together."
+  },
+  {
+   "start": 128.88,
+   "end": 135.36,
+   "text": "So while I was at Georgia Tech, although I did enjoy engineering and decided, OK, this is something I could do."
+  },
+  {
+   "start": 135.98,
+   "end": 140.18,
+   "text": "What I did not enjoy was the way that engineering was presented to me as a student."
+  },
+  {
+   "start": 140.18,
+   "end": 153.56,
+   "text": "I felt like my professors were extremely unfriendly, not very supportive, and because of the way that they engaged with the material and with the students, they made the journey to engineering a lot more difficult than it had to be."
+  },
+  {
+   "start": 153.94,
+   "end": 162.44,
+   "text": "Since I had gone to a small liberal arts women's college, historically black college first, I knew that there was another way to teach and to be an engineering professor."
+  },
+  {
+   "start": 162.44,
+   "end": 169.98,
+   "text": "So I had decided while I was at Georgia Tech that I would become an engineering professor because of lack of diversity."
+  },
+  {
+   "start": 170.18,
+   "end": 181.28,
+   "text": "So when I'm talking about diversity, I'm not just talking about racial diversity, but diversity in thought, diversity in behavior, diversity in interaction, the way that people engage with you, the way that people engage with the material."
+  },
+  {
+   "start": 181.28,
+   "end": 192.4,
+   "text": "Because I really thought there was a better way to make it interesting and exciting so that people were like, hey, I did pick the right major and they've made this look fun and like something that I would want to do."
+  },
+  {
+   "start": 192.4,
+   "end": 204.34,
+   "text": "But diversity is extremely important, and I do a lot of presentations on it, because if you don't have diversity teams in the room designing solutions to the world's problems, that's when bias and injustice show up."
+  },
+  {
+   "start": 204.56,
+   "end": 212.48,
+   "text": "For example, in artificial intelligence, when you have biased solutions, that's when you get facial recognition apps that don't recognize black and brown faces."
+  },
+  {
+   "start": 212.66,
+   "end": 218.68,
+   "text": "And then the police department uses those same apps to represent people, to arrest people for crimes that they did not commit."
+  },
+  {
+   "start": 218.68,
+   "end": 232.7,
+   "text": "So it's not just about having diverse teams to get the best solutions and to have good interdynamics, but it's also because consumers are going to use this technology and you want technology that works for the most people."
+  },
+  {
+   "start": 233.3,
+   "end": 233.82,
+   "text": "Yeah, for sure."
+  },
+  {
+   "start": 234.4,
+   "end": 237.88,
+   "text": "That's actually one of the topics we're going to be covering shortly in junior design,"
+  },
+  {
+   "start": 237.94,
+   "end": 239.52,
+   "text": "going over ethics and having to watch."
+  },
+  {
+   "start": 239.7,
+   "end": 244.98,
+   "text": "I think one of the documentaries you could watch was Coded Bias, the AI cameras in England"
+  },
+  {
+   "start": 244.98,
+   "end": 250.0,
+   "text": "that are like incorrectly characterizing those with darker skin as criminals when they weren't."
+  },
+  {
+   "start": 250.1,
+   "end": 250.5,
+   "text": "Absolutely."
+  },
+  {
+   "start": 250.5,
+   "end": 255.38,
+   "text": "I mean, just not even just that, but also now, you know, I saw one recently where AI was"
+  },
+  {
+   "start": 255.38,
+   "end": 256.06,
+   "text": "being used."
+  },
+  {
+   "start": 256.58,
+   "end": 258.36,
+   "text": "I use a lot of AI in my work as well."
+  },
+  {
+   "start": 258.36,
+   "end": 263.64,
+   "text": "But, you know, hey, I need to get an image of a, we're under house arrest, the little ankle bracelet."
+  },
+  {
+   "start": 263.94,
+   "end": 265.84,
+   "text": "And every picture that came up was a black kid."
+  },
+  {
+   "start": 265.96,
+   "end": 268.2,
+   "text": "And it's like, not only black people have ankle bracelets."
+  },
+  {
+   "start": 268.66,
+   "end": 270.06,
+   "text": "So that's exactly why."
+  },
+  {
+   "start": 270.18,
+   "end": 280.12,
+   "text": "And, you know, they've even had some with women where, you know, they design technologies that did not work well with female voices or with people with accents like chatbots and things like that."
+  },
+  {
+   "start": 280.7,
+   "end": 286.86,
+   "text": "And so that's why we all have to care about these solutions because you just never know how people are going to engage with this technology."
+  },
+  {
+   "start": 286.86,
+   "end": 292.06,
+   "text": "I do robotics, and Boston Dynamics is now selling their robots to police departments."
+  },
+  {
+   "start": 292.52,
+   "end": 293.68,
+   "text": "Why is that a concern for me?"
+  },
+  {
+   "start": 293.72,
+   "end": 296.5,
+   "text": "Because we know there can be racial injustice in policing."
+  },
+  {
+   "start": 297.18,
+   "end": 303.84,
+   "text": "So I now want myself as an engineer, my technologies to be used in a way that now may be dangerous"
+  },
+  {
+   "start": 303.84,
+   "end": 305.9,
+   "text": "or harmful to members of my community."
+  },
+  {
+   "start": 306.5,
+   "end": 311.68,
+   "text": "Yeah, and I think that's a great point to point out, like the consumer side of everything,"
+  },
+  {
+   "start": 311.68,
+   "end": 315.12,
+   "text": "because I think obviously diversity anywhere is important,"
+  },
+  {
+   "start": 315.38,
+   "end": 318.2,
+   "text": "but diversity, especially in the people"
+  },
+  {
+   "start": 318.2,
+   "end": 319.24,
+   "text": "who are creating things"
+  },
+  {
+   "start": 319.24,
+   "end": 321.84,
+   "text": "because your audience is completely diverse."
+  },
+  {
+   "start": 321.98,
+   "end": 323.02,
+   "text": "And I think that's something"
+  },
+  {
+   "start": 323.02,
+   "end": 325.0,
+   "text": "that isn't brought up that often, I feel like."
+  },
+  {
+   "start": 325.72,
+   "end": 326.2,
+   "text": "It's not."
+  },
+  {
+   "start": 326.32,
+   "end": 327.34,
+   "text": "And something I talk to,"
+  },
+  {
+   "start": 327.46,
+   "end": 330.54,
+   "text": "especially when I teach freshman design is humanities."
+  },
+  {
+   "start": 330.82,
+   "end": 331.88,
+   "text": "You know, students are notorious."
+  },
+  {
+   "start": 332.1,
+   "end": 334.18,
+   "text": "I hate how many humanities courses I have to take."
+  },
+  {
+   "start": 334.26,
+   "end": 335.46,
+   "text": "Why do I have to take ethics?"
+  },
+  {
+   "start": 335.56,
+   "end": 336.7,
+   "text": "Why do I have to take writing?"
+  },
+  {
+   "start": 336.78,
+   "end": 337.88,
+   "text": "Why do I have to write all these papers?"
+  },
+  {
+   "start": 338.0,
+   "end": 338.94,
+   "text": "Why do I have to do all these presentations?"
+  },
+  {
+   "start": 339.54,
+   "end": 340.52,
+   "text": "Well, you have to do it"
+  },
+  {
+   "start": 340.52,
+   "end": 344.96,
+   "text": "Because if you're going to be an engineer, you want to be able to convince people to"
+  },
+  {
+   "start": 344.96,
+   "end": 346.88,
+   "text": "give you money for your great idea."
+  },
+  {
+   "start": 347.48,
+   "end": 350.34,
+   "text": "And you want to be able to explain to people how it works."
+  },
+  {
+   "start": 350.78,
+   "end": 353.54,
+   "text": "You're not designing in a vacuum here."
+  },
+  {
+   "start": 353.84,
+   "end": 355.92,
+   "text": "You're designing as an engineer for people."
+  },
+  {
+   "start": 355.92,
+   "end": 359.88,
+   "text": "So if you don't get some people skills in there, you're going to have all these cool"
+  },
+  {
+   "start": 359.88,
+   "end": 363.48,
+   "text": "things down in your garage or in your basement that nobody is going to use."
+  },
+  {
+   "start": 363.66,
+   "end": 369.36,
+   "text": "That's why the humanities courses are equally as important as the STEM courses, the engineering"
+  },
+  {
+   "start": 369.36,
+   "end": 372.24,
+   "text": "and all of that because of the major you have selected."
+  },
+  {
+   "start": 372.76,
+   "end": 376.28,
+   "text": "I mean, technical communications, for example, I mean, that literally covers how to talk"
+  },
+  {
+   "start": 376.28,
+   "end": 380.72,
+   "text": "to people about information and be very succinct, not lose their attention, et cetera, et cetera."
+  },
+  {
+   "start": 380.84,
+   "end": 385.62,
+   "text": "I mean, you're absolutely right that like if you can't explain an idea, then who knows"
+  },
+  {
+   "start": 385.62,
+   "end": 386.92,
+   "text": "how someone's going to interpret it?"
+  },
+  {
+   "start": 387.48,
+   "end": 391.2,
+   "text": "Yeah, because I mean, like at the end of the day, like we work with people, we work for"
+  },
+  {
+   "start": 391.2,
+   "end": 395.98,
+   "text": "people, you know, and I think a lot of people tend to forget that throughout working towards"
+  },
+  {
+   "start": 395.98,
+   "end": 396.5,
+   "text": "their degree."
+  },
+  {
+   "start": 396.5,
+   "end": 401.2,
+   "text": "It's like the reasoning for all these other topics and classes that you need to take is"
+  },
+  {
+   "start": 401.2,
+   "end": 403.12,
+   "text": "because at the end of the day, it's about the people."
+  },
+  {
+   "start": 403.26,
+   "end": 404.02,
+   "text": "It's about the consumers."
+  },
+  {
+   "start": 404.02,
+   "end": 405.6,
+   "text": "It's about what you're doing."
+  },
+  {
+   "start": 406.04,
+   "end": 406.36,
+   "text": "Everything."
+  },
+  {
+   "start": 406.84,
+   "end": 406.96,
+   "text": "Yeah."
+  },
+  {
+   "start": 407.04,
+   "end": 408.36,
+   "text": "And that's one of the nice things about being a rose."
+  },
+  {
+   "start": 408.44,
+   "end": 411.86,
+   "text": "I mean, every tour, when we go into the nav, I say, I mean, look at the classrooms on the"
+  },
+  {
+   "start": 411.86,
+   "end": 412.34,
+   "text": "second floor."
+  },
+  {
+   "start": 412.6,
+   "end": 413.42,
+   "text": "It's a table."
+  },
+  {
+   "start": 413.52,
+   "end": 414.28,
+   "text": "The table has five chairs."
+  },
+  {
+   "start": 414.38,
+   "end": 415.02,
+   "text": "Each one has a TV."
+  },
+  {
+   "start": 415.16,
+   "end": 415.98,
+   "text": "Each one has a whiteboard."
+  },
+  {
+   "start": 416.44,
+   "end": 417.74,
+   "text": "I mean, it's meant for small group work."
+  },
+  {
+   "start": 418.12,
+   "end": 420.08,
+   "text": "The labs are meant for small group work."
+  },
+  {
+   "start": 420.2,
+   "end": 423.38,
+   "text": "I mean, all the tables are big enough to fit two people."
+  },
+  {
+   "start": 423.6,
+   "end": 423.84,
+   "text": "Yeah."
+  },
+  {
+   "start": 423.84,
+   "end": 427.88,
+   "text": "I mean, it's impossible to get through rows without working together because it's the same"
+  },
+  {
+   "start": 427.88,
+   "end": 431.3,
+   "text": "in the real world. You're working with people. You're not working by yourself to solve all the"
+  },
+  {
+   "start": 431.3,
+   "end": 436.34,
+   "text": "world's problems because that's not how anything works. Yeah. You're working with people for people."
+  },
+  {
+   "start": 436.88,
+   "end": 443.48,
+   "text": "Absolutely. It's about being collaborative. And it's also about learning how to talk to people"
+  },
+  {
+   "start": 443.48,
+   "end": 448.88,
+   "text": "who may not understand or engage with material the way that you do. So that means understanding"
+  },
+  {
+   "start": 448.88,
+   "end": 450.8,
+   "text": "that people have different ways of thinking, right?"
+  },
+  {
+   "start": 451.1,
+   "end": 452.98,
+   "text": "Can I explain this to someone"
+  },
+  {
+   "start": 452.98,
+   "end": 455.9,
+   "text": "who may not totally understand all the technical aspects?"
+  },
+  {
+   "start": 456.0,
+   "end": 457.4,
+   "text": "That's why another thing I push a lot"
+  },
+  {
+   "start": 457.4,
+   "end": 460.78,
+   "text": "along with the diversity is multidisciplinary interaction."
+  },
+  {
+   "start": 461.12,
+   "end": 462.76,
+   "text": "Can you as a computer engineer"
+  },
+  {
+   "start": 462.76,
+   "end": 464.74,
+   "text": "work with a mechanical engineer"
+  },
+  {
+   "start": 464.74,
+   "end": 467.04,
+   "text": "and help them to understand the perspectives"
+  },
+  {
+   "start": 467.04,
+   "end": 468.2,
+   "text": "you have about your major"
+  },
+  {
+   "start": 468.2,
+   "end": 470.18,
+   "text": "and they can give you some on theirs as well?"
+  },
+  {
+   "start": 470.32,
+   "end": 471.8,
+   "text": "Because you're not gonna only be working"
+  },
+  {
+   "start": 471.8,
+   "end": 473.4,
+   "text": "with computer engineers when you graduate."
+  },
+  {
+   "start": 473.6,
+   "end": 474.98,
+   "text": "Sometimes you're gonna be working with a manager"
+  },
+  {
+   "start": 474.98,
+   "end": 476.36,
+   "text": "who doesn't even have a technical degree."
+  },
+  {
+   "start": 476.84,
+   "end": 478.36,
+   "text": "Can you help your manager to understand"
+  },
+  {
+   "start": 478.36,
+   "end": 482.44,
+   "text": "what you've been doing for the last week, right? That stuff is equally as important."
+  },
+  {
+   "start": 483.16,
+   "end": 488.48,
+   "text": "Yeah. I'm in the intro to MEMS, the microelectromechanical systems class, and we have"
+  },
+  {
+   "start": 488.48,
+   "end": 492.84,
+   "text": "at least six or seven different majors in that class. And it's fascinating going through it"
+  },
+  {
+   "start": 492.84,
+   "end": 497.28,
+   "text": "because, I mean, initially we're talking about like semiconductor physics and stuff. I'm like,"
+  },
+  {
+   "start": 497.32,
+   "end": 501.32,
+   "text": "yeah, I know about this stuff. I learned about this stuff. And my mechanical engineering friends"
+  },
+  {
+   "start": 501.32,
+   "end": 506.0,
+   "text": "were like, this is really confusing. And now we're on the solid mechanics and they're like,"
+  },
+  {
+   "start": 506.0,
+   "end": 510.48,
+   "text": "I got this stuff like, oh, cool. This is like something that's completely new to me. But the"
+  },
+  {
+   "start": 510.48,
+   "end": 515.02,
+   "text": "way that it's being taught is being taught in a way that everyone can draw some sort of parallel"
+  },
+  {
+   "start": 515.02,
+   "end": 520.5,
+   "text": "to it, which is it's a really cool way of doing it. Sometimes that's really the best way to teach"
+  },
+  {
+   "start": 520.5,
+   "end": 525.66,
+   "text": "things to people is to try to scaffold it on something they understand. And no matter how"
+  },
+  {
+   "start": 525.66,
+   "end": 529.62,
+   "text": "simple that is, you know, and being able to do that, you have to do that a lot in robotics as"
+  },
+  {
+   "start": 529.62,
+   "end": 533.84,
+   "text": "well, because, you know, when I teach robotics, mechanical engineering students do not have as"
+  },
+  {
+   "start": 533.84,
+   "end": 537.7,
+   "text": "much software experience as the electrical computer, computer science, software engineering,"
+  },
+  {
+   "start": 538.04,
+   "end": 542.68,
+   "text": "but they all have to be able to do it. So you connect with them at a level that they understand"
+  },
+  {
+   "start": 542.68,
+   "end": 547.02,
+   "text": "and try to build from there. And know once again, that multidisciplinary team, just like that"
+  },
+  {
+   "start": 547.02,
+   "end": 552.1,
+   "text": "diverse team will help you to come up with the best solutions to the problem. Absolutely. And"
+  },
+  {
+   "start": 552.1,
+   "end": 555.66,
+   "text": "generally the solutions are more fun that way because you get a lot of different perspectives"
+  },
+  {
+   "start": 555.66,
+   "end": 560.62,
+   "text": "on it that can lead to a much more innovative solution than if it's just one major who has a"
+  },
+  {
+   "start": 560.62,
+   "end": 565.36,
+   "text": "very specific set of experiences. And then outside of that, like there's no extra thing you're"
+  },
+  {
+   "start": 565.36,
+   "end": 569.18,
+   "text": "throwing into the mix that kind of gives your solution that extra little bit of pizzazz."
+  },
+  {
+   "start": 569.74,
+   "end": 575.56,
+   "text": "Yeah. How do you overall think that we like promote, especially to like young kids,"
+  },
+  {
+   "start": 575.58,
+   "end": 581.24,
+   "text": "but also just people deciding about STEM? How do we promote to go into STEM for people from"
+  },
+  {
+   "start": 581.24,
+   "end": 587.44,
+   "text": "diverse backgrounds? So I do a lot of work in that area. Some of it outside of Rose,"
+  },
+  {
+   "start": 587.44,
+   "end": 591.9,
+   "text": "You know, I have a business and my business model is my STEM is for the streets."
+  },
+  {
+   "start": 592.04,
+   "end": 604.56,
+   "text": "And what I talk about is that if only my Rose Holman students get the benefit of my knowledge, then I'm doing my journey wrong because I need to also be recruiting more students to the field as well."
+  },
+  {
+   "start": 604.7,
+   "end": 608.0,
+   "text": "Ideally, more diverse students, more multidisciplinary students, et cetera."
+  },
+  {
+   "start": 608.62,
+   "end": 616.76,
+   "text": "So I think a big part of the way that we promote it to young people is by showing them, like I talked about scaffolding before, you meet them where they are."
+  },
+  {
+   "start": 616.76,
+   "end": 624.26,
+   "text": "So I write children's books so that little kids can see themselves doing robotics, can see themselves doing programming at a level they understand."
+  },
+  {
+   "start": 624.48,
+   "end": 629.8,
+   "text": "My engineering research is in robotics education, engineering education."
+  },
+  {
+   "start": 630.0,
+   "end": 634.04,
+   "text": "I have flower bots, open source robots that are modular, that grow with the student."
+  },
+  {
+   "start": 634.52,
+   "end": 637.92,
+   "text": "So if you're a little kid, then you are doing graphical programming."
+  },
+  {
+   "start": 638.08,
+   "end": 640.04,
+   "text": "And I can still tell you the basics of robotics."
+  },
+  {
+   "start": 640.18,
+   "end": 645.32,
+   "text": "If you're a high school student, you may be doing Arduino programming or Raspberry Pi or something like that."
+  },
+  {
+   "start": 645.32,
+   "end": 660.62,
+   "text": "But you start to grow them into STEM so that when, especially if it's a young lady or if it's a black or brown student, they're in class and they're in middle school and somebody goes, girls aren't good at math or there's no such thing as a black or brown engineer."
+  },
+  {
+   "start": 660.62,
+   "end": 662.9,
+   "text": "and go, no, I saw one in a book."
+  },
+  {
+   "start": 663.16,
+   "end": 664.2,
+   "text": "I know I can do this."
+  },
+  {
+   "start": 664.2,
+   "end": 666.08,
+   "text": "Or I saw one who taught me robotics."
+  },
+  {
+   "start": 666.48,
+   "end": 667.94,
+   "text": "I know I can do this."
+  },
+  {
+   "start": 668.26,
+   "end": 669.46,
+   "text": "But you have to get them"
+  },
+  {
+   "start": 669.46,
+   "end": 671.68,
+   "text": "and have those authentic connections with them"
+  },
+  {
+   "start": 671.68,
+   "end": 674.52,
+   "text": "to combat anything that goes against that."
+  },
+  {
+   "start": 674.58,
+   "end": 675.84,
+   "text": "So that when they're sitting in kindergarten,"
+  },
+  {
+   "start": 675.94,
+   "end": 678.0,
+   "text": "somebody says, draw a picture of an engineer."
+  },
+  {
+   "start": 678.5,
+   "end": 680.72,
+   "text": "They draw something other than a white guy, right?"
+  },
+  {
+   "start": 680.8,
+   "end": 682.34,
+   "text": "No offense, Isaac, you're awesome."
+  },
+  {
+   "start": 682.44,
+   "end": 683.82,
+   "text": "Oh, none taken, none taken."
+  },
+  {
+   "start": 684.22,
+   "end": 686.18,
+   "text": "You want people to be able to see themselves."
+  },
+  {
+   "start": 686.18,
+   "end": 688.44,
+   "text": "So you would want to say, I draw a picture of me."
+  },
+  {
+   "start": 688.54,
+   "end": 690.0,
+   "text": "So I'm also the visiting scientist."
+  },
+  {
+   "start": 690.0,
+   "end": 692.32,
+   "text": "at the Children's Museum of Indianapolis."
+  },
+  {
+   "start": 692.46,
+   "end": 694.06,
+   "text": "And that's a big part of what I do there"
+  },
+  {
+   "start": 694.06,
+   "end": 697.14,
+   "text": "is help the young people to see when they come over"
+  },
+  {
+   "start": 697.14,
+   "end": 698.86,
+   "text": "and I have robots on the floor, like, can I touch?"
+  },
+  {
+   "start": 698.9,
+   "end": 699.96,
+   "text": "I'm like, absolutely."
+  },
+  {
+   "start": 700.52,
+   "end": 703.34,
+   "text": "The whole thing is about you touching and engaging,"
+  },
+  {
+   "start": 703.58,
+   "end": 705.08,
+   "text": "taking it apart, putting it back together,"
+  },
+  {
+   "start": 705.24,
+   "end": 706.94,
+   "text": "break it and show you that I can fix it."
+  },
+  {
+   "start": 707.2,
+   "end": 709.0,
+   "text": "But if I'm putting technology down and saying,"
+  },
+  {
+   "start": 709.2,
+   "end": 711.32,
+   "text": "oh, you can't touch that, that's too special"
+  },
+  {
+   "start": 711.32,
+   "end": 713.0,
+   "text": "or that you might damage it,"
+  },
+  {
+   "start": 713.32,
+   "end": 715.98,
+   "text": "then I'm not teaching you what it is that you need to learn"
+  },
+  {
+   "start": 715.98,
+   "end": 717.76,
+   "text": "to know that you too can do STEM."
+  },
+  {
+   "start": 718.2,
+   "end": 719.62,
+   "text": "So I think that's just a big part of it."
+  },
+  {
+   "start": 719.62,
+   "end": 724.26,
+   "text": "hands-on and minds-on activities, no matter what age you are, designing them to be appropriate for"
+  },
+  {
+   "start": 724.26,
+   "end": 729.62,
+   "text": "that. I mean, I remember doing the last year, was it? I helped with the one Girl Scout event in"
+  },
+  {
+   "start": 729.62,
+   "end": 734.0,
+   "text": "Indianapolis. That was a ton of fun. Circle the City. Yeah. Circle the City was at the State"
+  },
+  {
+   "start": 734.0,
+   "end": 739.54,
+   "text": "Museum. We used to do that every year. They moved it to later in the year, so I don't think we did"
+  },
+  {
+   "start": 739.54,
+   "end": 744.52,
+   "text": "it this year. But yeah, any kind of authentic relationships like that. In fact, there's a group"
+  },
+  {
+   "start": 744.52,
+   "end": 749.32,
+   "text": "that now goes to Lost Creek Elementary near the school at least once a week and does an after"
+  },
+  {
+   "start": 749.32,
+   "end": 754.44,
+   "text": "school program in robotics. Robotics, programming, even just talking to them, allowing them to see"
+  },
+  {
+   "start": 754.44,
+   "end": 759.06,
+   "text": "you. Sometimes the kids are just curious and they just want to ask you, what's it like there? What's"
+  },
+  {
+   "start": 759.06,
+   "end": 763.06,
+   "text": "it like at Rose Hulman? What's it like to go to school? But just making those connections and"
+  },
+  {
+   "start": 763.06,
+   "end": 767.66,
+   "text": "they'll remember those things. It's kind of weird to think about with where I am today, but I mean,"
+  },
+  {
+   "start": 767.68,
+   "end": 771.96,
+   "text": "my high school wasn't like an engineering high school. I mean, we didn't have shop. I mean,"
+  },
+  {
+   "start": 771.96,
+   "end": 776.68,
+   "text": "we didn't have engineering classes, period. We had some AP science classes and that was kind of it."
+  },
+  {
+   "start": 776.68,
+   "end": 780.12,
+   "text": "We didn't have a lot of those opportunities, but I could see that as I was going through"
+  },
+  {
+   "start": 780.12,
+   "end": 782.94,
+   "text": "the grades, all the grades behind me, all of a sudden they'd start popping up these"
+  },
+  {
+   "start": 782.94,
+   "end": 785.5,
+   "text": "little STEM classes, little robots and all these other different things."
+  },
+  {
+   "start": 785.56,
+   "end": 787.56,
+   "text": "I'm like, that's the kind of stuff I wanted to be doing."
+  },
+  {
+   "start": 788.2,
+   "end": 792.6,
+   "text": "It was exciting to see that there was more and more of that, that appearing."
+  },
+  {
+   "start": 792.82,
+   "end": 795.74,
+   "text": "I mean, in Chillicothe, Ohio, that's where a lot of my family's from."
+  },
+  {
+   "start": 795.92,
+   "end": 799.96,
+   "text": "A family friend of ours is like the STEM program coordinator or something or other for the"
+  },
+  {
+   "start": 799.96,
+   "end": 800.46,
+   "text": "school system."
+  },
+  {
+   "start": 800.5,
+   "end": 803.62,
+   "text": "And she's gotten some of the schools like STEM certified in the whole nine yards."
+  },
+  {
+   "start": 803.62,
+   "end": 805.88,
+   "text": "and they're doing things with 3D printers"
+  },
+  {
+   "start": 805.88,
+   "end": 808.02,
+   "text": "and they have all these fancy little labs and stuff."
+  },
+  {
+   "start": 808.14,
+   "end": 809.78,
+   "text": "And seeing all that, it's really exciting."
+  },
+  {
+   "start": 809.98,
+   "end": 811.22,
+   "text": "I'm just a little jealous of it."
+  },
+  {
+   "start": 811.22,
+   "end": 815.24,
+   "text": "But I think that's exactly why Rose students"
+  },
+  {
+   "start": 815.24,
+   "end": 817.38,
+   "text": "started the first robotics competition team,"
+  },
+  {
+   "start": 817.48,
+   "end": 818.68,
+   "text": "which is a high school team"
+  },
+  {
+   "start": 818.68,
+   "end": 820.96,
+   "text": "that is primarily mentored by our students"
+  },
+  {
+   "start": 820.96,
+   "end": 823.5,
+   "text": "because they knew how integral first was"
+  },
+  {
+   "start": 823.5,
+   "end": 825.96,
+   "text": "to their experience and them being inspired"
+  },
+  {
+   "start": 825.96,
+   "end": 827.82,
+   "text": "to want to go into an engineering discipline."
+  },
+  {
+   "start": 828.5,
+   "end": 830.78,
+   "text": "So giving back is not only just for"
+  },
+  {
+   "start": 830.78,
+   "end": 831.64,
+   "text": "who you're giving back to,"
+  },
+  {
+   "start": 831.68,
+   "end": 832.7,
+   "text": "but it's also for yourself"
+  },
+  {
+   "start": 832.7,
+   "end": 836.56,
+   "text": "because it's making you're a more well-rounded member of society and all of that will make you"
+  },
+  {
+   "start": 836.56,
+   "end": 842.22,
+   "text": "a better engineer or mathematician or scientist. Absolutely. I definitely think the importance of"
+  },
+  {
+   "start": 842.22,
+   "end": 846.54,
+   "text": "like seeing it hands-on and like believing you can do it yourself, you know, cause like"
+  },
+  {
+   "start": 846.54,
+   "end": 851.66,
+   "text": "I'm a science major, so not even engineering, but like just engineering in general and science are"
+  },
+  {
+   "start": 851.66,
+   "end": 857.36,
+   "text": "pretty similar, but I have extended family who, they're two brothers and they're like 10 years"
+  },
+  {
+   "start": 857.36,
+   "end": 862.1,
+   "text": "older than me. So when I was a kid, they competed in battle bots. Oh, okay. Yeah. They did it for"
+  },
+  {
+   "start": 862.1,
+   "end": 867.38,
+   "text": "like five years in a row and I just remember always like we were always watching the competitions"
+  },
+  {
+   "start": 867.38,
+   "end": 871.06,
+   "text": "you know because it's like oh we know them and it's just like seeing all of those it's like oh"
+  },
+  {
+   "start": 871.06,
+   "end": 875.48,
+   "text": "that'd be actually a really cool thing to do and like that's actually awesome and like it is"
+  },
+  {
+   "start": 875.48,
+   "end": 880.44,
+   "text": "possible and you see all these different people just making a bunch of fun robots and it's pretty"
+  },
+  {
+   "start": 880.44,
+   "end": 887.14,
+   "text": "cool it's like I said earlier it's almost not even about the what but the why and the how so"
+  },
+  {
+   "start": 887.14,
+   "end": 897.52,
+   "text": "So as long as I am doing something with you that makes your eyes get bright or turns on that light bulb and makes you excited, that's what the important part is."
+  },
+  {
+   "start": 897.52,
+   "end": 907.04,
+   "text": "My activity I did at the museum last week was we literally, we had LEDs and batteries and we stuck them in origami to make a little Minecraft creeper."
+  },
+  {
+   "start": 907.76,
+   "end": 913.56,
+   "text": "And that was just enough for the kids to get excited because it was more about you're doing something with your hands."
+  },
+  {
+   "start": 913.64,
+   "end": 915.02,
+   "text": "You're turning something on and off."
+  },
+  {
+   "start": 915.02,
+   "end": 920.04,
+   "text": "you make yourself spin or wiggle or light up or whatever. And that's enough to know that you are"
+  },
+  {
+   "start": 920.04,
+   "end": 925.6,
+   "text": "now a creator of technology. My daughter is really into video games. And what I've always told her,"
+  },
+  {
+   "start": 925.66,
+   "end": 929.9,
+   "text": "I'm trying to get you to the point where you are more a creator of technology than a consumer of"
+  },
+  {
+   "start": 929.9,
+   "end": 933.9,
+   "text": "technology. Nothing wrong with playing video games or going on to be a gamer and make millions of"
+  },
+  {
+   "start": 933.9,
+   "end": 938.92,
+   "text": "dollars. But can you design the next video game so that your mind can create as well?"
+  },
+  {
+   "start": 939.42,
+   "end": 943.34,
+   "text": "I don't know how many times of like people who've worked with embedded assistants and stuff,"
+  },
+  {
+   "start": 943.34,
+   "end": 947.04,
+   "text": "Like the feeling that you get when you turn the little light on, like it never the little"
+  },
+  {
+   "start": 947.04,
+   "end": 949.68,
+   "text": "LED just flashes, meaning like it's something flashed correctly."
+  },
+  {
+   "start": 949.96,
+   "end": 954.22,
+   "text": "It doesn't go away because, I mean, you're making a tangible change in the world."
+  },
+  {
+   "start": 954.56,
+   "end": 955.28,
+   "text": "It might be small."
+  },
+  {
+   "start": 955.42,
+   "end": 956.06,
+   "text": "It's just an LED."
+  },
+  {
+   "start": 956.34,
+   "end": 957.92,
+   "text": "But you did that."
+  },
+  {
+   "start": 958.0,
+   "end": 961.7,
+   "text": "It wasn't, oh, my parents did that or this random person over there did that."
+  },
+  {
+   "start": 961.74,
+   "end": 962.48,
+   "text": "It's you."
+  },
+  {
+   "start": 962.56,
+   "end": 966.36,
+   "text": "You, for example, with the batteries in the LED, you connected the leads, you plugged"
+  },
+  {
+   "start": 966.36,
+   "end": 967.98,
+   "text": "it in and the light turned on."
+  },
+  {
+   "start": 968.28,
+   "end": 969.02,
+   "text": "It's very satisfying."
+  },
+  {
+   "start": 969.5,
+   "end": 969.68,
+   "text": "Yeah."
+  },
+  {
+   "start": 969.68,
+   "end": 974.28,
+   "text": "And I think it gives you a lot more appreciation then for when you are the consumer on the"
+  },
+  {
+   "start": 974.28,
+   "end": 979.24,
+   "text": "other side, because like as someone who I also play some video games and like when I'm"
+  },
+  {
+   "start": 979.24,
+   "end": 983.94,
+   "text": "taking my CS classes for my minor in data science, I'm like, we had to create video"
+  },
+  {
+   "start": 983.94,
+   "end": 991.1,
+   "text": "games and just knowing how, yeah, for like 120 and 220, like knowing how difficult that"
+  },
+  {
+   "start": 991.1,
+   "end": 996.34,
+   "text": "is to think about the games that like I play and like my games that I created aren't even"
+  },
+  {
+   "start": 996.34,
+   "end": 1001.28,
+   "text": "close to that, let alone like this was really niche, but there's a game called Stardew Valley."
+  },
+  {
+   "start": 1001.44,
+   "end": 1006.46,
+   "text": "Don't know if either of you guys know. No, I know that. Yeah. But it was created by one person,"
+  },
+  {
+   "start": 1006.46,
+   "end": 1011.78,
+   "text": "one single person. And it's like this huge, insane, like complex, in-depth game. And like,"
+  },
+  {
+   "start": 1012.28,
+   "end": 1017.42,
+   "text": "I have so much more passion and understanding for it on the side of like, oh, creating video games"
+  },
+  {
+   "start": 1017.42,
+   "end": 1023.52,
+   "text": "is really hard. It's kind of like the satisfaction of knowing that something you conceived in your"
+  },
+  {
+   "start": 1023.52,
+   "end": 1028.82,
+   "text": "mind and built with your hands, no matter how simple it is, is now bringing yourself or somebody"
+  },
+  {
+   "start": 1028.82,
+   "end": 1033.3,
+   "text": "else satisfaction. There's nothing like it. You know, there's not a lot of other fields like"
+  },
+  {
+   "start": 1033.3,
+   "end": 1037.58,
+   "text": "science, technology, engineering, or math, where you're going to see that kind of thing happening."
+  },
+  {
+   "start": 1037.58,
+   "end": 1042.72,
+   "text": "I mean, and it's just exciting. And so giving that to little kids as well. One of my colleagues"
+  },
+  {
+   "start": 1042.72,
+   "end": 1048.32,
+   "text": "was talking to me about a possible grant we would write, where you have senior engineering students"
+  },
+  {
+   "start": 1048.32,
+   "end": 1053.32,
+   "text": "work with little kids. And the little kids would say, hey, I want to design X, knowing they don't"
+  },
+  {
+   "start": 1053.32,
+   "end": 1057.6,
+   "text": "have the technical ability. And then the college student helps them to bring their invention to"
+  },
+  {
+   "start": 1057.6,
+   "end": 1063.4,
+   "text": "life. That sounds fun. Because you give that to them because they have the creativity. They have"
+  },
+  {
+   "start": 1063.4,
+   "end": 1067.84,
+   "text": "the curiosity. They have the mind. They just don't have the technical skill set yet, whereas the"
+  },
+  {
+   "start": 1067.84,
+   "end": 1072.98,
+   "text": "college student would. And how do you think Rose specifically fosters an environment? Like,"
+  },
+  {
+   "start": 1073.04,
+   "end": 1078.1,
+   "text": "obviously that's a good example, but like just specifically fosters an environment for just like"
+  },
+  {
+   "start": 1078.1,
+   "end": 1084.82,
+   "text": "diverse ideas and diverse like state of minds? I think that the kick and the BIC are the biggest"
+  },
+  {
+   "start": 1084.82,
+   "end": 1088.58,
+   "text": "place where I see it. I think for an engineering school coming from a Georgia Tech, I like to tell"
+  },
+  {
+   "start": 1088.58,
+   "end": 1092.6,
+   "text": "people that it's not that the experience, the academic experience at Georgia Tech and Rose"
+  },
+  {
+   "start": 1092.6,
+   "end": 1097.58,
+   "text": "Holman is all that different. The main difference is how much we encourage collaboration, how much"
+  },
+  {
+   "start": 1097.58,
+   "end": 1102.86,
+   "text": "we encourage teamwork, how many labs, especially in electrical and computer engineering we have."
+  },
+  {
+   "start": 1102.98,
+   "end": 1107.66,
+   "text": "So that now when our students graduate, they have way more hands-on experience than let's say a"
+  },
+  {
+   "start": 1107.66,
+   "end": 1112.24,
+   "text": "Purdue or somewhere like that, because it's really difficult when you have a class of 200 or 100"
+  },
+  {
+   "start": 1112.24,
+   "end": 1116.74,
+   "text": "students to have that many. And then if you do have them, they're being taught by grad students,"
+  },
+  {
+   "start": 1116.74,
+   "end": 1122.5,
+   "text": "not by PhDs and professors. But when you go to like the kick and the big, you're now seeing"
+  },
+  {
+   "start": 1122.5,
+   "end": 1127.42,
+   "text": "where you are giving legs to the technical things you learned in class. And the reason I like that"
+  },
+  {
+   "start": 1127.42,
+   "end": 1131.26,
+   "text": "even better than the labs is because the labs are kind of cookie cutter. They're kind of structured."
+  },
+  {
+   "start": 1131.76,
+   "end": 1135.62,
+   "text": "You know, your professor has walked through it from soup to nuts to make sure it works. And you"
+  },
+  {
+   "start": 1135.62,
+   "end": 1140.56,
+   "text": "now got to type up the memo or fill out the worksheet. But if you're over in the kicker,"
+  },
+  {
+   "start": 1140.6,
+   "end": 1145.9,
+   "text": "the BIC, and you're on the combat robotics team or the concrete canoe team, that's all you, baby."
+  },
+  {
+   "start": 1146.34,
+   "end": 1150.74,
+   "text": "You know the goal and you got to figure out how to get there. And you got the windy road and the"
+  },
+  {
+   "start": 1150.74,
+   "end": 1156.16,
+   "text": "pathway. So I think that, and even some ventures getting on some authentic engineering projects"
+  },
+  {
+   "start": 1156.16,
+   "end": 1161.56,
+   "text": "being sponsored by a company are things that Rose Homan does that you're not going to even"
+  },
+  {
+   "start": 1161.56,
+   "end": 1165.86,
+   "text": "see somewhere else. I think also capstone, but that's not something that stands out because a"
+  },
+  {
+   "start": 1165.86,
+   "end": 1170.52,
+   "text": "lot of schools have the capstone. But I just think us having a big garage of stuff where people can"
+  },
+  {
+   "start": 1170.52,
+   "end": 1176.9,
+   "text": "go over there and like, I think Reese mentioned, and then 3D print my elephants or laser cut or"
+  },
+  {
+   "start": 1176.9,
+   "end": 1181.46,
+   "text": "water jet and all of that. I mean, how many students do you think are graduating from college"
+  },
+  {
+   "start": 1181.46,
+   "end": 1185.62,
+   "text": "being able to use all that different kind of machinery to actually create something?"
+  },
+  {
+   "start": 1185.96,
+   "end": 1188.24,
+   "text": "And even better, like having the opportunity to use it. I mean,"
+  },
+  {
+   "start": 1188.24,
+   "end": 1192.16,
+   "text": "And of course, Reese and I are both tour guides, but going through there, I mean, I always talk"
+  },
+  {
+   "start": 1192.16,
+   "end": 1195.92,
+   "text": "about, and this is like one of the things that really drew me to Rose. I mean, academics aside,"
+  },
+  {
+   "start": 1195.92,
+   "end": 1200.58,
+   "text": "it's really the community of saying where the information isn't hidden. If you want to learn"
+  },
+  {
+   "start": 1200.58,
+   "end": 1205.22,
+   "text": "something, you say you want to learn it and then you do. I mean, the example I always give is with"
+  },
+  {
+   "start": 1205.22,
+   "end": 1211.32,
+   "text": "concrete canoe. I mean, I'm a computer engineer. I know nothing about concrete, but if for some"
+  },
+  {
+   "start": 1211.32,
+   "end": 1215.72,
+   "text": "reason I just had a burning passion to work on a concrete canoe, I could go talk to them and they"
+  },
+  {
+   "start": 1215.72,
+   "end": 1218.68,
+   "text": "would teach me about it because that's the kind of environment we have here and being able to go"
+  },
+  {
+   "start": 1218.68,
+   "end": 1225.54,
+   "text": "in and for example, with the 3d printers, I knew exactly nothing about 3d printers coming into here"
+  },
+  {
+   "start": 1225.54,
+   "end": 1229.7,
+   "text": "and just spring quarter freshman year. I just said, Hey, I really, I think these things are"
+  },
+  {
+   "start": 1229.7,
+   "end": 1233.48,
+   "text": "cool. I want to mess around with them. So I took the little intro class of the maker lab and I"
+  },
+  {
+   "start": 1233.48,
+   "end": 1238.64,
+   "text": "started messing around and designing some things and just trying to teach myself stuff. The next"
+  },
+  {
+   "start": 1238.64,
+   "end": 1242.46,
+   "text": "thing I knew Tom Robey, the facilities manager was like, Hey, you're here a lot. I need someone"
+  },
+  {
+   "start": 1242.46,
+   "end": 1246.74,
+   "text": "help work on the 3d printers next year should i hire you and i said yes yeah now you like and now"
+  },
+  {
+   "start": 1246.74,
+   "end": 1251.44,
+   "text": "i'm learning even more stuff i mean you are the 3d printer yeah pretty much the 3d printer guy"
+  },
+  {
+   "start": 1251.44,
+   "end": 1256.42,
+   "text": "but yeah like he is the guy but see that's and that's what's so important and because"
+  },
+  {
+   "start": 1256.42,
+   "end": 1261.54,
+   "text": "rose does that it's beyond you guys like my daughter did rose power last summer oh that"
+  },
+  {
+   "start": 1261.54,
+   "end": 1269.06,
+   "text": "sounded like it's such a cool experience it was and she now at 15 knows more about you know laser"
+  },
+  {
+   "start": 1269.06,
+   "end": 1274.84,
+   "text": "cutting water jet 3d printing than i did right and so she doesn't even want to be an engineer"
+  },
+  {
+   "start": 1274.84,
+   "end": 1279.54,
+   "text": "but the knowledge that she has gained here being able to get her hands on and minds on that stuff"
+  },
+  {
+   "start": 1279.54,
+   "end": 1283.4,
+   "text": "will go with her wherever someday she wants to be an artist someday she wants to be a writer"
+  },
+  {
+   "start": 1283.4,
+   "end": 1288.68,
+   "text": "whatever she is that knowledge does not leave her now and that's not something that a lot of"
+  },
+  {
+   "start": 1288.68,
+   "end": 1294.1,
+   "text": "her peers are going to have yeah i always like to say when i'm on tours i always like to say rose"
+  },
+  {
+   "start": 1294.1,
+   "end": 1299.96,
+   "text": "does really well. It feels like you're doing graduate level work as an undergraduate. I feel"
+  },
+  {
+   "start": 1299.96,
+   "end": 1304.72,
+   "text": "like we just have so many hands-on opportunities and working in those team works that I think"
+  },
+  {
+   "start": 1304.72,
+   "end": 1309.5,
+   "text": "you're getting really good experience that most people go to grad school for. And it's like,"
+  },
+  {
+   "start": 1309.52,
+   "end": 1313.62,
+   "text": "you're getting that at an undergrad. And sometimes we'll have students come on the"
+  },
+  {
+   "start": 1313.62,
+   "end": 1317.26,
+   "text": "tour and they'll say, I don't know, I'm debating between Rose and Carnegie Mellon. And I know I"
+  },
+  {
+   "start": 1317.26,
+   "end": 1321.18,
+   "text": "want to eventually go to grad school. And I'm scared that if I come to Rose home and I won't"
+  },
+  {
+   "start": 1321.18,
+   "end": 1325.64,
+   "text": "be in a research group my freshman year. Well, I kind of feel like that's not what undergraduate"
+  },
+  {
+   "start": 1325.64,
+   "end": 1330.3,
+   "text": "is for. Undergraduate college is really for you to get that foundation. And you're going to get"
+  },
+  {
+   "start": 1330.3,
+   "end": 1335.12,
+   "text": "that technical experience if you, like Isaac said, if you're proactive and you seek it out,"
+  },
+  {
+   "start": 1335.36,
+   "end": 1340.72,
+   "text": "you will get it. But not being in a research group from freshman to senior year and having"
+  },
+  {
+   "start": 1340.72,
+   "end": 1344.92,
+   "text": "three publications before you graduate is not going to guarantee that you're going to get into"
+  },
+  {
+   "start": 1344.92,
+   "end": 1348.94,
+   "text": "grad school or have a good graduate school experience. I know that our students also go"
+  },
+  {
+   "start": 1348.94,
+   "end": 1352.76,
+   "text": "to grad school, but they were able to live as undergraduates first and not feel the pressures"
+  },
+  {
+   "start": 1352.76,
+   "end": 1357.28,
+   "text": "of a master's student as a freshman in college. I mean, not to say that undergraduate research is"
+  },
+  {
+   "start": 1357.28,
+   "end": 1361.52,
+   "text": "an opportunity, but it's nice to choose what you're putting yourself into. Because I mean,"
+  },
+  {
+   "start": 1361.52,
+   "end": 1365.18,
+   "text": "with all the extracurriculars here, I mean, it is really about what you put into it. It's not meant"
+  },
+  {
+   "start": 1365.18,
+   "end": 1368.58,
+   "text": "to be an extra stressor on top of all those academics you're already doing, because we know"
+  },
+  {
+   "start": 1368.58,
+   "end": 1371.8,
+   "text": "you're going to do that. But we want you to do these enriching things if you have time to,"
+  },
+  {
+   "start": 1371.9,
+   "end": 1374.86,
+   "text": "of course, because you should be getting like sleep and eating and having a social life,"
+  },
+  {
+   "start": 1374.96,
+   "end": 1378.86,
+   "text": "et cetera, et cetera, because those are all very important. But having the opportunity to"
+  },
+  {
+   "start": 1378.86,
+   "end": 1383.46,
+   "text": "do just about anything is definitely a unique position to be in."
+  },
+  {
+   "start": 1383.96,
+   "end": 1388.42,
+   "text": "Yeah. And I think it adds like when it comes to like, especially like internships and careers,"
+  },
+  {
+   "start": 1388.42,
+   "end": 1394.56,
+   "text": "like the stuff we do at Rose is like good stuff to put on resumes, like stuff we have to do for"
+  },
+  {
+   "start": 1394.56,
+   "end": 1399.08,
+   "text": "classes, like projects that I have to do for classes, I can put on my resume and it makes"
+  },
+  {
+   "start": 1399.08,
+   "end": 1402.94,
+   "text": "me look so good to an employer. And it's like, oh, I actually had to do that to get an A in this"
+  },
+  {
+   "start": 1402.94,
+   "end": 1408.84,
+   "text": "class. It just benefits because you learn all this well-rounded stuff. And then the extra stuff is"
+  },
+  {
+   "start": 1408.84,
+   "end": 1413.46,
+   "text": "even extra, extra, and it makes you look even better. And it's just like, they do really well"
+  },
+  {
+   "start": 1413.46,
+   "end": 1417.24,
+   "text": "fostering like that type of environment. I mean, that's why we have all these design courses. I"
+  },
+  {
+   "start": 1417.24,
+   "end": 1421.24,
+   "text": "mean, Dr. Simone even said that we're learning about this whole systems design engineering stuff"
+  },
+  {
+   "start": 1421.24,
+   "end": 1425.94,
+   "text": "and like companies come to Rose for Rose to teach them about that process. I mean, it's really cool"
+  },
+  {
+   "start": 1425.94,
+   "end": 1430.0,
+   "text": "to see that we're getting all this experience. So then when we go into industry or graduate school"
+  },
+  {
+   "start": 1430.0,
+   "end": 1433.68,
+   "text": "or wherever, I mean, just like Dr. Barry said, we're bringing that with us. Even if we aren't"
+  },
+  {
+   "start": 1433.68,
+   "end": 1437.6,
+   "text": "actively using it, we have those experiences and we've learned from those. So we're able to put"
+  },
+  {
+   "start": 1437.6,
+   "end": 1443.52,
+   "text": "our best foot forward. It is. And I think you will really get the appreciation for your degree"
+  },
+  {
+   "start": 1443.52,
+   "end": 1448.38,
+   "text": "after you leave. I can't tell you the number of students who come back and will tell me I got to"
+  },
+  {
+   "start": 1448.38,
+   "end": 1454.54,
+   "text": "work. And when I realized I could get my work done in eight hours, or I wasn't having to stay up all"
+  },
+  {
+   "start": 1454.54,
+   "end": 1459.34,
+   "text": "night anymore, even on an internship, I'm going to my supervisor, like, can you give me more? And"
+  },
+  {
+   "start": 1459.34,
+   "end": 1464.06,
+   "text": "I'm like, no, because you know, it's not healthy the way engineering and science school beats you"
+  },
+  {
+   "start": 1464.06,
+   "end": 1470.22,
+   "text": "up. But it's totally preparing you for the real world. And I had a student like, yeah,"
+  },
+  {
+   "start": 1470.22,
+   "end": 1474.18,
+   "text": "they were shocked when I finished what they gave me for the week and a day. Well, yeah,"
+  },
+  {
+   "start": 1474.18,
+   "end": 1478.8,
+   "text": "because we fire hose you around here. And now you're in the real world where people work like"
+  },
+  {
+   "start": 1478.8,
+   "end": 1483.5,
+   "text": "they actually have some sense. So you take advantage of that. You get a hobby. You read"
+  },
+  {
+   "start": 1483.5,
+   "end": 1487.84,
+   "text": "a book. You become more well-rounded. You get to go exercise now. You get to do all the things you"
+  },
+  {
+   "start": 1487.84,
+   "end": 1491.7,
+   "text": "couldn't do because you were sleeping in the engineering building trying to get your assignments"
+  },
+  {
+   "start": 1491.7,
+   "end": 1499.94,
+   "text": "done yeah it adds character it's the work you have to put in to get that degree and to be successful"
+  },
+  {
+   "start": 1499.94,
+   "end": 1506.22,
+   "text": "and it's only four years and also it's kind of fun sometimes it makes really fun stories and"
+  },
+  {
+   "start": 1506.22,
+   "end": 1510.82,
+   "text": "obviously it's not every every day to where it's like dangerous but it's to where it's like it's"
+  },
+  {
+   "start": 1510.82,
+   "end": 1516.38,
+   "text": "what has to be done and it's like the people who come here nobody comes into rose like oh we're"
+  },
+  {
+   "start": 1516.38,
+   "end": 1520.78,
+   "text": "good like i'm just gonna it's gonna be so easy like everyone comes into rose knowing that they're"
+  },
+  {
+   "start": 1520.78,
+   "end": 1524.92,
+   "text": "going to have to do the work and then they do have to do the work. Yeah. It's their bonding"
+  },
+  {
+   "start": 1524.92,
+   "end": 1529.98,
+   "text": "war stories. It's like when a student comes to me and it's like, it took me six hours to get"
+  },
+  {
+   "start": 1529.98,
+   "end": 1533.44,
+   "text": "the homework done. Well, good. Welcome to engineering school. You just had your first"
+  },
+  {
+   "start": 1533.44,
+   "end": 1538.04,
+   "text": "entry point. I think they're telling you that looking for the shock value. Welcome. Now you're"
+  },
+  {
+   "start": 1538.04,
+   "end": 1541.06,
+   "text": "doing what everybody else has been doing around here. I said you haven't lived, so you had to"
+  },
+  {
+   "start": 1541.06,
+   "end": 1545.92,
+   "text": "sleep in the engineering building at least once to get your assignment done. That's why our seating"
+  },
+  {
+   "start": 1545.92,
+   "end": 1551.86,
+   "text": "is so comfortable, you know? Oh yeah. I mean, absolutely. But no, I mean, my, my dad, he's an"
+  },
+  {
+   "start": 1551.86,
+   "end": 1556.62,
+   "text": "alumni and he says that, I mean, he was telling people that if you can survive a Rose-Hulman exam"
+  },
+  {
+   "start": 1556.62,
+   "end": 1560.2,
+   "text": "week, like finals week, you can survive anything because nothing in the real world is going to"
+  },
+  {
+   "start": 1560.2,
+   "end": 1564.86,
+   "text": "require four straight hours of concentration at any given moment. I mean, it really does prepare"
+  },
+  {
+   "start": 1564.86,
+   "end": 1569.7,
+   "text": "you for a really wide variety of things and it is hard, but I mean, I won't lie. I, I have not"
+  },
+  {
+   "start": 1569.7,
+   "end": 1574.64,
+   "text": "found a class yet that I have not enjoyed. Yeah. I mean, I'm, I'm loving it. Yeah. It's hard work"
+  },
+  {
+   "start": 1574.64,
+   "end": 1580.38,
+   "text": "that pays off. I'd never seen anything like it though. Cause you know, I went to several schools."
+  },
+  {
+   "start": 1580.52,
+   "end": 1584.52,
+   "text": "I taught at one before Rose Holman is the only place I've ever heard of that gets four hour"
+  },
+  {
+   "start": 1584.52,
+   "end": 1590.58,
+   "text": "final exams. My PhD qualifying exam was eight. So you're talking about now undergraduate final"
+  },
+  {
+   "start": 1590.58,
+   "end": 1596.26,
+   "text": "exam is half the length of a PhD qualifier, which is why I have never written a four hour final"
+  },
+  {
+   "start": 1596.26,
+   "end": 1601.8,
+   "text": "because I'm like, this is not the PhD qualifier, but you're right. After you have gone through"
+  },
+  {
+   "start": 1601.8,
+   "end": 1608.26,
+   "text": "four days of multiple four-hour exams, grad school qualifying exams should be, I mean,"
+  },
+  {
+   "start": 1608.36,
+   "end": 1612.96,
+   "text": "baby cakes to you because honestly, most of them are going to be on the same subject matter that"
+  },
+  {
+   "start": 1612.96,
+   "end": 1618.18,
+   "text": "you probably were taking those finals on. But yeah, I mean, it does. It prepares you. And like"
+  },
+  {
+   "start": 1618.18,
+   "end": 1622.84,
+   "text": "I said, it's not that Rose Homan is any different than Georgia Tech, but it makes your journey a"
+  },
+  {
+   "start": 1622.84,
+   "end": 1627.9,
+   "text": "whole lot easier when you know you've got support resources to help you to be successful, including"
+  },
+  {
+   "start": 1627.9,
+   "end": 1632.68,
+   "text": "things I had never heard of, like having tutors in the dorm who go to bed when everybody finishes"
+  },
+  {
+   "start": 1632.68,
+   "end": 1636.68,
+   "text": "getting help. You don't see stuff like that. You know, other schools, they will have a tutoring"
+  },
+  {
+   "start": 1636.68,
+   "end": 1641.76,
+   "text": "or a learning center, but it closes at eight. You know, that's it. There's no tutor in the dorm."
+  },
+  {
+   "start": 1641.88,
+   "end": 1646.24,
+   "text": "There's no dedicated tutor for your class. And if you just don't get in there, you just don't get"
+  },
+  {
+   "start": 1646.24,
+   "end": 1650.6,
+   "text": "in there. So it's those kinds of things. Or professors that have office hours even."
+  },
+  {
+   "start": 1650.8,
+   "end": 1656.44,
+   "text": "Oh yeah, no. It's really nice having those. Being able to actually connect with them."
+  },
+  {
+   "start": 1656.44,
+   "end": 1669.58,
+   "text": "I was on sabbatical at another university a couple of years ago and I was teaching our human robot interaction class and I was sitting in the office and literally when I looked out the door and looked down the hallway, I was the only person there."
+  },
+  {
+   "start": 1669.98,
+   "end": 1676.84,
+   "text": "So I was just kind of like, I don't know what people do when they need help because nobody is in their office ever."
+  },
+  {
+   "start": 1677.44,
+   "end": 1678.96,
+   "text": "So that's different."
+  },
+  {
+   "start": 1678.96,
+   "end": 1686.2,
+   "text": "I mean, and I've had a student leave and go to grad school and come back to Rose and go, I did not realize it wasn't like this everywhere."
+  },
+  {
+   "start": 1686.36,
+   "end": 1688.14,
+   "text": "And I'm like, I try to tell you guys."
+  },
+  {
+   "start": 1689.34,
+   "end": 1690.14,
+   "text": "Try to warn you."
+  },
+  {
+   "start": 1690.84,
+   "end": 1694.38,
+   "text": "Yeah, it's just, it's very, there's help is all around at Rose."
+  },
+  {
+   "start": 1694.52,
+   "end": 1697.52,
+   "text": "And it's just, it's what needs to be done."
+  },
+  {
+   "start": 1697.6,
+   "end": 1698.34,
+   "text": "And it's what we get."
+  },
+  {
+   "start": 1698.44,
+   "end": 1699.16,
+   "text": "And it's very nice."
+  },
+  {
+   "start": 1699.5,
+   "end": 1701.78,
+   "text": "And it's also nice that it is students teaching students."
+  },
+  {
+   "start": 1701.94,
+   "end": 1705.2,
+   "text": "So once again, that kind of that diversity thing comes in because you're right."
+  },
+  {
+   "start": 1705.44,
+   "end": 1707.14,
+   "text": "Everybody does think about things differently."
+  },
+  {
+   "start": 1707.14,
+   "end": 1708.76,
+   "text": "I mean, I tutor some people in high school."
+  },
+  {
+   "start": 1708.76,
+   "end": 1714.64,
+   "text": "I've tutored some people here. I'm a TA currently. I've TA'd for a class or two and everyone thinks"
+  },
+  {
+   "start": 1714.64,
+   "end": 1719.44,
+   "text": "differently. And I've always had a lot of fun. I mean, even when I was in scouts, I was instructor"
+  },
+  {
+   "start": 1719.44,
+   "end": 1724.48,
+   "text": "at one point. So it was my job to get all the new scouts, their first rank. And I remember that,"
+  },
+  {
+   "start": 1724.8,
+   "end": 1729.76,
+   "text": "for example, one of the kids was on the spectrum and I had an amazing relationship with him and"
+  },
+  {
+   "start": 1729.76,
+   "end": 1733.62,
+   "text": "we learned a lot together. And it is really rewarding to be able to see those different"
+  },
+  {
+   "start": 1733.62,
+   "end": 1736.48,
+   "text": "trains of thought, because then when you're actually interacting with people on a team,"
+  },
+  {
+   "start": 1736.48,
+   "end": 1741.58,
+   "text": "then you're saying you're able to better analyze like how does this person think how are they"
+  },
+  {
+   "start": 1741.58,
+   "end": 1746.82,
+   "text": "seeing things i mean my mom for example she is the most visual person i have ever seen"
+  },
+  {
+   "start": 1746.82,
+   "end": 1752.96,
+   "text": "and i remember we were painting my senior parking space in high school and we like we mapped out we"
+  },
+  {
+   "start": 1752.96,
+   "end": 1755.96,
+   "text": "had a little blueprint for it and whatnot i could look at the thing upside down and know exactly"
+  },
+  {
+   "start": 1755.96,
+   "end": 1759.46,
+   "text": "where she needed to go but she would look at it upside down and be completely lost so she had to"
+  },
+  {
+   "start": 1759.46,
+   "end": 1762.82,
+   "text": "flip the thing around i mean everyone thinks differently and it's it's cool to be able to"
+  },
+  {
+   "start": 1762.82,
+   "end": 1766.76,
+   "text": "interact with people who think differently because it causes you to think differently."
+  },
+  {
+   "start": 1767.14,
+   "end": 1772.34,
+   "text": "It gives you empathy and understanding, as does tutoring, right? I always say you don't know if"
+  },
+  {
+   "start": 1772.34,
+   "end": 1777.44,
+   "text": "you really understand something until you're able to explain it to someone else. I remember when I"
+  },
+  {
+   "start": 1777.44,
+   "end": 1782.54,
+   "text": "was probably a little bit older than you all, I started working at Ford and there was this guy,"
+  },
+  {
+   "start": 1782.64,
+   "end": 1787.82,
+   "text": "we were in some kind of training class, and he annoyed the fire out of me because he just kept"
+  },
+  {
+   "start": 1787.82,
+   "end": 1791.3,
+   "text": "asking all these questions and you're like, God, this is so boring. We want to get out of here."
+  },
+  {
+   "start": 1791.3,
+   "end": 1793.46,
+   "text": "But it's like he won't stop asking questions."
+  },
+  {
+   "start": 1793.64,
+   "end": 1798.42,
+   "text": "And obviously, he wasn't just annoying me because when we went to lunch break, he was eating by himself."
+  },
+  {
+   "start": 1798.98,
+   "end": 1801.32,
+   "text": "And I said, I'm going to challenge myself today."
+  },
+  {
+   "start": 1801.42,
+   "end": 1802.68,
+   "text": "I'm going to go sit with him."
+  },
+  {
+   "start": 1803.68,
+   "end": 1806.3,
+   "text": "And it was the greatest conversation."
+  },
+  {
+   "start": 1806.72,
+   "end": 1812.0,
+   "text": "Like, he was a totally different person when he wasn't in the class interrupting the instructor and talking."
+  },
+  {
+   "start": 1812.46,
+   "end": 1819.88,
+   "text": "And it just taught me to reach out to connect with people who are not exactly like you or who you don't think you will vibe with."
+  },
+  {
+   "start": 1819.88,
+   "end": 1822.1,
+   "text": "and you can learn something from anybody, right?"
+  },
+  {
+   "start": 1822.3,
+   "end": 1823.3,
+   "text": "You can learn something."
+  },
+  {
+   "start": 1823.36,
+   "end": 1824.26,
+   "text": "What did I learn today?"
+  },
+  {
+   "start": 1824.36,
+   "end": 1826.48,
+   "text": "Well, let me talk to somebody who's not just like me."
+  },
+  {
+   "start": 1827.36,
+   "end": 1828.22,
+   "text": "Yeah, absolutely."
+  },
+  {
+   "start": 1828.7,
+   "end": 1829.74,
+   "text": "I think that's super important."
+  },
+  {
+   "start": 1829.74,
+   "end": 1832.96,
+   "text": "And as we kind of start wrapping up here,"
+  },
+  {
+   "start": 1833.06,
+   "end": 1834.5,
+   "text": "our time here, Dr. Barry,"
+  },
+  {
+   "start": 1834.6,
+   "end": 1836.54,
+   "text": "do you have any final comments"
+  },
+  {
+   "start": 1836.54,
+   "end": 1839.32,
+   "text": "or any final advice for just anyone interested"
+  },
+  {
+   "start": 1839.32,
+   "end": 1841.18,
+   "text": "in going into STEM or already in it,"
+  },
+  {
+   "start": 1841.22,
+   "end": 1842.0,
+   "text": "anything like that?"
+  },
+  {
+   "start": 1842.16,
+   "end": 1843.08,
+   "text": "Just words of wisdom."
+  },
+  {
+   "start": 1843.92,
+   "end": 1845.08,
+   "text": "I'm not very wise,"
+  },
+  {
+   "start": 1845.16,
+   "end": 1846.12,
+   "text": "but I'll give you some words anyway."
+  },
+  {
+   "start": 1846.62,
+   "end": 1848.64,
+   "text": "I think things we have already mentioned"
+  },
+  {
+   "start": 1848.64,
+   "end": 1849.6,
+   "text": "are extremely important."
+  },
+  {
+   "start": 1849.88,
+   "end": 1855.8,
+   "text": "engaging in hands-on and minds-on activities, looking to work with people who are and who are"
+  },
+  {
+   "start": 1855.8,
+   "end": 1861.28,
+   "text": "not like you so that you can have better solutions to problems, right? Being on multidisciplinary"
+  },
+  {
+   "start": 1861.28,
+   "end": 1867.26,
+   "text": "diverse teams, encouraging Rose students and Rose Holman in general to keep bringing in diverse"
+  },
+  {
+   "start": 1867.26,
+   "end": 1875.64,
+   "text": "populations, whether it's socioeconomic, racial, gender, ability, all of the above, and to think"
+  },
+  {
+   "start": 1875.64,
+   "end": 1882.26,
+   "text": "about how you can bring multidisciplinary STEM activities to young people so that they can see"
+  },
+  {
+   "start": 1882.26,
+   "end": 1886.82,
+   "text": "themselves and then want to come to a place like Rose Home. And like I mentioned, by doing outreach"
+  },
+  {
+   "start": 1886.82,
+   "end": 1893.2,
+   "text": "and workshops and books, and I also do hip hop slam poetry and all of these different crazy"
+  },
+  {
+   "start": 1893.2,
+   "end": 1897.04,
+   "text": "things, because there's no such thing as making a fool of myself if I'm able to get even a few"
+  },
+  {
+   "start": 1897.04,
+   "end": 1903.14,
+   "text": "people excited about the potential of where STEM can take them. Very well said. I think that was"
+  },
+  {
+   "start": 1903.14,
+   "end": 1909.94,
+   "text": "very wise oh thank you reese i swear all of our guests are able to summarize things so well and"
+  },
+  {
+   "start": 1909.94,
+   "end": 1914.16,
+   "text": "it's it's never ceases to amaze me it's very impressive i think we think about these things"
+  },
+  {
+   "start": 1914.16,
+   "end": 1918.9,
+   "text": "a lot so that's why you all we always have them in the back of our mind true well thank you very"
+  },
+  {
+   "start": 1918.9,
+   "end": 1924.26,
+   "text": "much for taking time out of your i'm sure busy day to spend some time with us we appreciate you"
+  },
+  {
+   "start": 1924.26,
+   "end": 1929.68,
+   "text": "and thank you so much for having me and thank you two for doing this yeah we try we've been"
+  },
+  {
+   "start": 1929.68,
+   "end": 1935.62,
+   "text": "having a lot of fun with it so it's been a lot of fun we learn a lot and to everyone listening"
+  },
+  {
+   "start": 1935.62,
+   "end": 1941.56,
+   "text": "thank you guys for spending your time with us as well and listening to another episode of rose pod"
+  },
+  {
+   "start": 1941.56,
+   "end": 1946.62,
+   "text": "don't forget to subscribe to get all the rest of our episodes you can find us on instagram"
+  },
+  {
+   "start": 1946.62,
+   "end": 1952.92,
+   "text": "at rose holman do you have anything to plug dr barry i want to plug my children's book there's"
+  },
+  {
+   "start": 1952.92,
+   "end": 1957.8,
+   "text": "a robot series has been coming out since march there's a robot in my closet there's a robot at"
+  },
+  {
+   "start": 1957.8,
+   "end": 1963.8,
+   "text": "my summer camp. There's a robot in my classroom. They're for kids from baby to eight or nine years"
+  },
+  {
+   "start": 1963.8,
+   "end": 1969.32,
+   "text": "old, but don't wait. There's more. I do have something for our older STEM enthusiasts as well."
+  },
+  {
+   "start": 1969.44,
+   "end": 1974.12,
+   "text": "And that is my romance novels. The Rose students have already found them online. So I put them in"
+  },
+  {
+   "start": 1974.12,
+   "end": 1979.7,
+   "text": "the library for you guys as well, but I write them under a pseudonym because we don't want to mix up"
+  },
+  {
+   "start": 1979.7,
+   "end": 1986.24,
+   "text": "my romance novels with my professor work. So it's Carlotta Ardell.com. But you know, even if it's"
+  },
+  {
+   "start": 1986.24,
+   "end": 1988.24,
+   "text": "not books, just doing something to get"
+  },
+  {
+   "start": 1988.24,
+   "end": 1990.36,
+   "text": "young people excited about STEM, I think"
+  },
+  {
+   "start": 1990.36,
+   "end": 1991.68,
+   "text": "is just extremely important."
+  },
+  {
+   "start": 1992.06,
+   "end": 1993.9,
+   "text": "Absolutely. And it's fun. I mean,"
+  },
+  {
+   "start": 1994.1,
+   "end": 1995.54,
+   "text": "go have some fun with things."
+  },
+  {
+   "start": 1996.0,
+   "end": 1997.02,
+   "text": "Try something new."
+  },
+  {
+   "start": 1997.7,
+   "end": 1999.34,
+   "text": "Well, thank you to everybody."
+  },
+  {
+   "start": 1999.68,
+   "end": 2001.84,
+   "text": "Thank you. And yeah,"
+  },
+  {
+   "start": 2001.88,
+   "end": 2003.76,
+   "text": "we'll see you next time. Sounds good."
+  },
+  {
+   "start": 2003.98,
+   "end": 2006.2,
+   "text": "Bye-bye. Bye-bye. Peace out."
+  }
+ ]
+}

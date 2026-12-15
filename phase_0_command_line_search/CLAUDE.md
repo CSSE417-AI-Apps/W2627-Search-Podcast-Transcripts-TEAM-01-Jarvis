@@ -36,11 +36,13 @@ Use only the standard library where we can: `urllib` and `xml.etree.ElementTree`
 - `--limit N` counts only files actually downloaded, taken round-robin over the podcasts, oldest first within each.
 
 **s3**
-- Output: `{filename, source, segments: [{start, end, speaker, text}]}`, where `source` is `feed_vtt` or Whisper. Both paths produce the identical shape; nothing downstream knows which was used.
-- VTT: keep speaker names from `<v NAME>`; split long cues into sentences of at most 300 characters.
-- Whisper only runs when there's no VTT: `faster-whisper`, `large-v3-turbo`, `language="en"`, `vad_filter=True`, `condition_on_previous_text=False`. `speaker` is `null`. Pick the device for the machine running it (`device="cuda"`, `compute_type="float16"` on an NVIDIA GPU; otherwise CPU).
-- Header first: `Podcast episode title: …`, then `Podcast episode description: …` (long descriptions split into lines of at most 300 characters), speaker `Episode info`, `start = end = 0`.
-- Ctrl-C finishes the current episode, then stops.
+- Output: `{guid, title, source, segments: [{start, end, text}]}`, where `source` is `feed_vtt` or `whisper`. **No speakers**: the `<v NAME>` tags are dropped. Both paths produce the identical shape; nothing downstream knows which was used. Written via a `.part` file, then renamed.
+- VTT: strip all markup; split long cues into sentences of at most 300 characters, sharing the cue's time span in proportion to each piece's length.
+- Whisper only runs when there's no VTT: `faster-whisper`, `large-v3-turbo`, `language="en"`, `vad_filter=True`, `condition_on_previous_text=False`. Device order cuda, mps, cpu; a device counts as working only if it also transcribes `hello_world.wav`, else the next is tried.
+- Header first: `Podcast episode title: …`, then `Podcast episode description: …` (long descriptions split into lines of at most 300 characters), text only, `start = end = 0`.
+- Ctrl-C stops the run, and the summary table still prints. (Not yet "finish the current episode first": a Ctrl-C during Whisper interrupts it, and nothing half-written is left because of the `.part` rename.)
+- Flags: optional podcast name (positional or `--podcast`), `--limit N`, `--force`. No `--whisper-only` yet.
+- An episode with an existing transcript is skipped, so `--force` is the only way to refresh a header. The "rerunning refreshes headers" idea in the table above is not implemented.
 - Benchmark a few episodes with `--limit` before a full run, then hand the full-run command to a human; it can take a day. Put logs in `data/logs/`.
 
 **s4**
@@ -66,26 +68,20 @@ Use only the standard library where we can: `urllib` and `xml.etree.ElementTree`
 - Five questions we wrote, run against both sizes, with notes on which size wins and why.
 - A running list of search misses (queries that should have worked). It becomes the evaluation set in Lab 2.
 
-## Status (last updated 2026-12-14)
+## Status (last updated 2026-12-15)
 
-s1 and s2 are done. **s3_transcribe.py is in progress**, being built a little at a time so a human can read the code as it appears (keep doing that: small additions, then stop and ask).
+s1 and s2 are done. **s3_transcribe.py is built and tested piece by piece; the full run has not been done.** We built it a little at a time so a human could read the code as it appeared (keep doing that for new code: small additions, then stop and ask).
 
-Done in `s3_transcribe.py`: module docstring, imports, `main()` (calls `parse_args()`, then prints the args as a placeholder), `parse_args()` (optional positional podcast name or `--podcast`, `--limit N`, `--force`), and the `__main__` guard.
+How it works: `main()` picks the podcasts, `plan_podcast()` turns every episode into a *job* (has a VTT or finished audio, and no transcript yet, or `--force`) or a *non-job* with a reason, then `print_plan`, `print_estimate`, `load_whisper_model` (only if some job needs audio), `transcribe_job` per job, `print_summary`. The job and non-job shapes are in a comment above `choose_podcasts`.
 
-Still to write, in this order:
-1. Pick the podcasts from `data/podcasts.json` (print valid names on a bad name), then loop over each `episodes.json`.
-2. Skip an episode if `transcripts/{filename}.json` exists (unless `--force`); honor `--limit`.
-3. VTT path: `raw_transcripts/{filename}.vtt` to segments (strip `<v …>` tags and other markup, split cues longer than 300 characters into sentences, share the cue's time span in proportion to length).
-4. Whisper path: `audio/{filename}.*` (not `.part`) with faster-whisper (settings in the s3 notes above; device order cuda, mps, cpu with fallback).
-5. Write `transcripts/{filename}.json` via a `.part` file and rename. Ctrl-C finishes the current episode, then stops. Summary table at the end.
+Tested: the VTT path on three tech-wont-save-us episodes and the Whisper path on rosepod episodes (20 minutes of audio took about 2 minutes on this Mac with `mps`). Not tested: a run mixing both paths, Ctrl-C partway through, the cuda and cpu fallbacks.
 
-**Decisions that differ from the s3 notes above (update those notes when s3 is finished):**
-- Output is `{guid, title, source, segments: [{start, end, text}]}`. No `filename` field and **no speakers**: drop the `<v NAME>` tags and the `speaker` key. `source` is `feed_vtt` or `whisper`.
-- Open question: keep the header segments (`Podcast episode title: …`, `Podcast episode description: …`, `start = end = 0`) at the start of `segments`, text only? Root CLAUDE.md says every transcript has them; the plan is to keep them unless told otherwise. Settle this before s4.
+Known gaps and open questions:
+- Decided (2026-12-15): keep the header segments (title and description at the start of `segments`, text only, `start = end = 0`), as the root CLAUDE.md says. s4 chunks them on their own.
+- Run it with `.venv/bin/python` when any job needs Whisper: the default `python` has no `faster-whisper` and fails with a traceback in `load_whisper_model`. VTT-only runs work with any Python.
+- Ctrl-C: see the s3 notes above.
+- No log file: for a long run, redirect, e.g. `.venv/bin/python phase_0_command_line_search/s3_transcribe.py 2>&1 | tee data/logs/s3.log`.
+- Only `tech-wont-save-us` (4 VTTs) and `rosepod` (9 mp3s) are downloaded so far. The other podcasts need `s2_download.py` before s3 has anything to do for them.
+- `data/*/transcripts/` is committed, so the test transcripts (3 in `tech-wont-save-us`, 3 in `rosepod`) will show up in `git status`. They're valid new-format files; keep them or delete them before committing.
 
-**Cleanup needed:** an earlier test run left transcripts in the *old* format (with speakers) in `data/tech-wont-save-us/transcripts/` (4 files) and `data/rosepod/transcripts/` (1 file). Delete them before the real run, or they'll be skipped as "done".
-
-**Facts learned:**
-- Use `.venv/bin/python` for the Whisper path: the default `python` has no `faster-whisper`. The VTT path needs only the standard library.
-- Whisper on this Mac (Apple silicon, `mps`, experimental) transcribed a 20-minute episode in about 110 s after the model loaded.
-- Only `tech-wont-save-us` (VTTs) and `rosepod` (9 mp3s) have been downloaded so far; the other podcasts still need `s2_download.py`.
+Next: run `s3_transcribe.py` on one more podcast after `s2_download.py` (a human starts the long Whisper run), then write `s4_chunk.py`.

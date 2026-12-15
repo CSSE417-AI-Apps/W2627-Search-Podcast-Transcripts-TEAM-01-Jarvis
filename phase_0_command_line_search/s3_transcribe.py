@@ -366,8 +366,33 @@ def segments_from_whisper(audio_path, whisper_model):
 
 
 def print_summary(podcasts, jobs, non_jobs, start_time):
-    """Print a table of results per podcast (done, failed, skipped) and the time taken since start_time."""
-    pass  # TODO
+    """Print a table of results per podcast (done, failed, skipped) and the time taken since start_time.
+
+    "Not started" means the run stopped (Ctrl-C) before the job. Jobs cut off by --limit aren't in
+    jobs at all, so they aren't counted. "Skipped" is the non-jobs (already done, or not downloaded yet).
+    """
+    columns = ["Done", "Failed", "Not started", "Skipped"]
+    rows = {}
+    for podcast in podcasts:
+        name = podcast["folder_name"]
+        statuses = [j["status"] for j in jobs if j["podcast"] == name]
+        rows[name] = [
+            statuses.count("Done"),
+            statuses.count("Failed"),
+            statuses.count("Not started"),
+            sum(1 for n in non_jobs if n["podcast"] == name),
+        ]
+    rows["Total"] = [sum(row[i] for row in rows.values()) for i in range(len(columns))]
+
+    name_width = max(len(name) for name in rows)
+    print("\n" + " " * name_width + "  " + "  ".join(columns))
+    for name, row in rows.items():
+        print(f"{name:<{name_width}}  " + "  ".join(f"{value:>{len(column)}}" for value, column in zip(row, columns)))
+
+    for job in jobs:
+        if job["status"] == "Failed":
+            print(f"Failed: {job['podcast']}/{job['episode']['filename']}  {job['episode']['title'][:50]}")
+    print(f"\nDone in {format_duration(time.monotonic() - start_time)}.")
 
 
 def parse_args():

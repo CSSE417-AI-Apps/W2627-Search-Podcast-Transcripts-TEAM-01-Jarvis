@@ -1,1697 +1,1421 @@
 {
- "filename": "1a4768e98f60b41e",
+ "guid": "1f41b1c7-4f60-4c8d-bee5-d1504aaead32",
+ "title": "Why STEM?",
  "source": "whisper",
  "segments": [
   {
    "start": 0,
    "end": 0,
-   "speaker": "Episode info",
    "text": "Podcast episode title: Why STEM?"
   },
   {
    "start": 0,
    "end": 0,
-   "speaker": "Episode info",
    "text": "Podcast episode description: In our first ever podcast episode, Rose-Hulman Provost Dr. Rick Samper sits down with our student hosts Isaac and Reese to chat about his career path in STEM, becoming okay with failure, learning by doing in labs, and the beauty and creativity in engineering."
   },
   {
    "start": 0,
    "end": 0,
-   "speaker": "Episode info",
    "text": "With extensive teaching and industry experience, Dr. Stamper’s background includes positions as an area manager at Proctor & Gamble, Design Team Leader at General Electric, and forming a small company to develop medical devices. Dr."
   },
   {
    "start": 0,
    "end": 0,
-   "speaker": "Episode info",
    "text": "Stamper has been featured in the Princeton Reviews Best 300 Professors book, and is among a handful of faculty to have received the Dean’s Outstanding Teacher and Board of Trustees Outstanding Scholar awards. He currently serves as the Vice President for Academic Affairs and Provost at Rose-Hulman."
   },
   {
    "start": 0,
    "end": 0,
-   "speaker": "Episode info",
    "text": "Episode Quotes:Rethinking the multi-divisional model"
   },
   {
    "start": 0,
    "end": 0,
-   "speaker": "Episode info",
    "text": "02:01: There's lots of opportunities to be challenged, but STEM in general does a really nice job of that. The things you create, your ideas, are tested against reality. So, for instance, at Purdue, I designed a robot in 1988 that would catch a ball as it was rolling along a tabletop."
   },
   {
    "start": 0,
    "end": 0,
-   "speaker": "Episode info",
    "text": "Does the robot catch the ball or not? So, your ideas are tested against reality, and your failures are very evident in that case. So, it does a nice job of that. And as a result, it causes you to constantly question yourself and ask if you're seeing the world correctly."
   },
   {
    "start": 0,
    "end": 0,
-   "speaker": "Episode info",
    "text": "Are your internal models correct and suitable for the situation? I think that does a really nice job of preparing you to go off and actually be an engineer, mathematician, or scientist. And it makes you a little less fearful of failure, too."
   },
   {
    "start": 0,
    "end": 0,
-   "speaker": "Episode info",
    "text": "And I think that's important to not be too afraid of failure."
   },
   {
    "start": 0,
    "end": 0,
-   "speaker": "Episode info",
    "text": "Creativity in STEM Education"
   },
   {
    "start": 0,
    "end": 0,
-   "speaker": "Episode info",
    "text": "15:57: One of the things our faculty do really well is to work in this creative aspect and give you a chance to exercise your creativity. And that's our own form of art."
   },
   {
    "start": 0,
    "end": 0,
-   "speaker": "Episode info",
    "text": "STEM is beyond the pragmatic"
   },
   {
    "start": 0,
    "end": 0,
-   "speaker": "Episode info",
    "text": "51:40: There are a couple of different ways to look at why you'd want to study STEM. There are some really pragmatic reasons that everyone seems to be aware of: there are good careers in engineering, math, and science that provide a nice foundation for other careers."
   },
   {
    "start": 0,
    "end": 0,
-   "speaker": "Episode info",
    "text": "And so, you clearly have that return on investment argument; it stands up really well. And, as far as students, I'd encourage them not to overlook what appears to be mundane at first."
   },
   {
    "start": 0,
    "end": 0,
-   "speaker": "Episode info",
    "text": "Show Links:Guest Profile:"
   },
   {
    "start": 0,
    "end": 0,
-   "speaker": "Episode info",
    "text": "Richard E. Stamper | Rose-HulmanRichard E. Stamper - LinkedIn"
   },
   {
    "start": 4.3,
    "end": 9.76,
-   "speaker": null,
    "text": "Hello, and welcome to the first episode of RosePod Classes to Careers, the Rose-Hulman"
   },
   {
    "start": 9.76,
    "end": 12.94,
-   "speaker": null,
    "text": "Podcast. As a reminder, my name is Rhys."
   },
   {
    "start": 13.44,
    "end": 19.92,
-   "speaker": null,
    "text": "And I'm Isaac, and we are your hosts. Today, we will be talking about what a education in STEM"
   },
   {
    "start": 19.92,
    "end": 24.98,
-   "speaker": null,
    "text": "can do for you. We're going to get a little bit of help from our guest today, Dr. Rick Stamper,"
   },
   {
    "start": 25.1,
    "end": 29.72,
-   "speaker": null,
    "text": "who is the provost and the vice president of academic affairs here at Rose-Hulman."
   },
   {
    "start": 30.06,
    "end": 33.48,
-   "speaker": null,
    "text": "Can you tell us a little bit about how you've gotten to where you are today, Dr. Stamper?"
   },
   {
    "start": 33.48,
    "end": 52.26,
-   "speaker": null,
    "text": "Sure. So I'm a Rose alum, graduated in 1985, worked for Procter & Gamble a bit, working in an automated packing system there, have a master's from Purdue, got a focus in robotics, left there, worked for General Electric, mostly designing refrigerators in the U.S. and Japan."
   },
   {
    "start": 52.26,
    "end": 61.36,
-   "speaker": null,
    "text": "And then I followed my wife's career to Washington, D.C., where I decided to get a Ph.D. at the University of Maryland in robotics and mechanisms."
   },
   {
    "start": 61.78,
    "end": 70.42,
-   "speaker": null,
    "text": "And then I've been at Rose-Hulman for 25 years and have held about every position in academic affairs over those 25 years."
   },
   {
    "start": 70.68,
    "end": 73.44,
-   "speaker": null,
    "text": "Now, what about you two? What major are you guys?"
   },
   {
    "start": 73.76,
    "end": 76.04,
-   "speaker": null,
    "text": "I'm a biochemistry major and I'm a sophomore."
   },
   {
    "start": 76.58,
    "end": 76.88,
-   "speaker": null,
    "text": "Okay."
   },
   {
    "start": 76.88,
    "end": 81.98,
-   "speaker": null,
    "text": "And then I am a junior computer engineering major. So two very different sides of the STEM spectrum."
   },
   {
    "start": 81.98,
    "end": 83.28,
-   "speaker": null,
    "text": "Ah, okay."
   },
   {
    "start": 83.28,
    "end": 85.16,
-   "speaker": null,
    "text": "Got a straight science and technology."
   },
   {
    "start": 85.38,
    "end": 85.88,
-   "speaker": null,
    "text": "Very good."
   },
   {
    "start": 86.34,
    "end": 89.0,
-   "speaker": null,
    "text": "I will start us off with the first question."
   },
   {
    "start": 89.34,
    "end": 94.14,
-   "speaker": null,
    "text": "Do you feel like your STEM education helped you achieve all of the accomplishments that"
   },
   {
    "start": 94.14,
    "end": 97.54,
-   "speaker": null,
    "text": "you have gotten or achieved throughout your lifetime?"
   },
   {
    "start": 97.94,
    "end": 98.34,
-   "speaker": null,
    "text": "Sure."
   },
   {
    "start": 98.56,
    "end": 104.86,
-   "speaker": null,
    "text": "I mean, clearly it gave me the sort of the technical foundations to pursue my STEM passions"
   },
   {
    "start": 104.86,
    "end": 106.6,
-   "speaker": null,
    "text": "and be an engineer."
   },
   {
    "start": 107.04,
    "end": 110.96,
-   "speaker": null,
    "text": "But one thing I think it did a really nice job of was teaching me to fail."
   },
   {
    "start": 110.96,
    "end": 114.18,
-   "speaker": null,
    "text": "and giving me lots of lessons in humility."
   },
   {
    "start": 114.48,
    "end": 116.48,
-   "speaker": null,
    "text": "And I see you're both shaking your head."
   },
   {
    "start": 116.62,
    "end": 117.14,
-   "speaker": null,
    "text": "Yes."
   },
   {
    "start": 117.54,
    "end": 120.38,
-   "speaker": null,
    "text": "And thinking that you often feel that at Rose-Hulman."
   },
   {
    "start": 120.48,
    "end": 123.98,
-   "speaker": null,
    "text": "I mean, you know, there's lots of opportunities to be challenged."
   },
   {
    "start": 124.54,
    "end": 127.36,
-   "speaker": null,
    "text": "But STEM in general does a really nice job of that."
   },
   {
    "start": 127.78,
    "end": 131.74,
-   "speaker": null,
    "text": "The things you create, your ideas are tested against reality."
   },
   {
    "start": 132.12,
    "end": 136.96,
-   "speaker": null,
    "text": "So, for instance, at Purdue, I designed a robot in 1988"
   },
   {
    "start": 136.96,
    "end": 140.54,
-   "speaker": null,
    "text": "that would catch a ball as it was rolling along a tabletop."
   },
   {
    "start": 140.96,
    "end": 143.18,
-   "speaker": null,
    "text": "Does the robot catch the ball or not?"
   },
   {
    "start": 143.72,
    "end": 146.06,
-   "speaker": null,
    "text": "You know, so your ideas are tested against reality"
   },
   {
    "start": 146.06,
    "end": 147.96,
-   "speaker": null,
    "text": "and it's really easy to,"
   },
   {
    "start": 148.16,
    "end": 151.08,
-   "speaker": null,
    "text": "your failures are very evident in that case."
   },
   {
    "start": 151.24,
    "end": 152.94,
-   "speaker": null,
    "text": "So it does a nice job of that."
   },
   {
    "start": 153.08,
    "end": 155.5,
-   "speaker": null,
    "text": "And as a result, it causes you"
   },
   {
    "start": 155.5,
    "end": 158.8,
-   "speaker": null,
    "text": "to sort of constantly question yourself"
   },
   {
    "start": 158.8,
    "end": 160.96,
-   "speaker": null,
    "text": "and ask if you're seeing the world correctly."
   },
   {
    "start": 160.96,
    "end": 163.12,
-   "speaker": null,
    "text": "Are your internal models correct"
   },
   {
    "start": 163.12,
    "end": 164.94,
-   "speaker": null,
    "text": "and suitable for the situation?"
   },
   {
    "start": 165.62,
    "end": 167.72,
-   "speaker": null,
    "text": "And so I think that does a really nice job"
   },
   {
    "start": 167.72,
    "end": 169.16,
-   "speaker": null,
    "text": "of preparing you to go off"
   },
   {
    "start": 169.16,
    "end": 172.38,
-   "speaker": null,
    "text": "and actually be an engineer, mathematician, or scientist."
   },
   {
    "start": 173.26,
    "end": 174.52,
-   "speaker": null,
    "text": "Absolutely, absolutely."
   },
   {
    "start": 174.6,
    "end": 177.12,
-   "speaker": null,
    "text": "Yeah, and makes you a little less fearful of failure too."
   },
   {
    "start": 177.58,
    "end": 178.76,
-   "speaker": null,
    "text": "And I think that's important"
   },
   {
    "start": 178.76,
    "end": 180.62,
-   "speaker": null,
    "text": "to not be too afraid of failure."
   },
   {
    "start": 180.92,
    "end": 182.52,
-   "speaker": null,
    "text": "It definitely is just part of the process."
   },
   {
    "start": 183.52,
    "end": 186.98,
-   "speaker": null,
    "text": "I mean, Edison created a thousand failed light bulbs,"
   },
   {
    "start": 187.16,
    "end": 188.52,
-   "speaker": null,
    "text": "but he only needs one that worked."
   },
   {
    "start": 188.92,
    "end": 189.36,
-   "speaker": null,
    "text": "Absolutely."
   },
   {
    "start": 189.92,
    "end": 191.32,
-   "speaker": null,
    "text": "How do you think a STEM education"
   },
   {
    "start": 191.32,
    "end": 192.94,
-   "speaker": null,
    "text": "impacts society as a whole?"
   },
   {
    "start": 193.56,
    "end": 195.36,
-   "speaker": null,
    "text": "That's a really big question."
   },
   {
    "start": 195.68,
    "end": 197.04,
-   "speaker": null,
    "text": "And there, you know,"
   },
   {
    "start": 197.04,
    "end": 199.5,
-   "speaker": null,
    "text": "if we've brought in our philosophy majors,"
   },
   {
    "start": 199.5,
    "end": 202.26,
-   "speaker": null,
    "text": "we could probably spend an entire podcast on that one."
   },
   {
    "start": 202.32,
    "end": 204.1,
-   "speaker": null,
    "text": "You might wanna do a whole podcast just there."
   },
   {
    "start": 204.64,
    "end": 206.24,
-   "speaker": null,
    "text": "I guess the angle I'll take on it,"
   },
   {
    "start": 206.32,
    "end": 208.36,
-   "speaker": null,
    "text": "I don't know if this is still something,"
   },
   {
    "start": 209.04,
    "end": 210.56,
-   "speaker": null,
    "text": "the sort of question that comes up"
   },
   {
    "start": 210.56,
    "end": 212.16,
-   "speaker": null,
    "text": "in the middle of the night in a dorm room or not."
   },
   {
    "start": 212.78,
    "end": 214.86,
-   "speaker": null,
    "text": "Like if you were forced to be alive"
   },
   {
    "start": 214.86,
    "end": 218.02,
-   "speaker": null,
    "text": "at some other time in history or any time in history,"
   },
   {
    "start": 218.66,
    "end": 221.44,
-   "speaker": null,
    "text": "and you just be randomly replaced by someone on the world,"
   },
   {
    "start": 222.08,
    "end": 223.16,
-   "speaker": null,
    "text": "I would take now."
   },
   {
    "start": 223.66,
    "end": 226.9,
-   "speaker": null,
    "text": "And I believe that's largely due to the advances"
   },
   {
    "start": 226.9,
    "end": 230.32,
-   "speaker": null,
    "text": "that have been created by engineering, math, and science."
   },
   {
    "start": 230.94,
    "end": 233.72,
-   "speaker": null,
    "text": "You know, those advances are key to the difference"
   },
   {
    "start": 233.72,
    "end": 235.78,
-   "speaker": null,
    "text": "to living now and living in the past."
   },
   {
    "start": 236.48,
    "end": 238.98,
-   "speaker": null,
    "text": "Things like fertilizer, sanitation systems,"
   },
   {
    "start": 239.22,
    "end": 242.44,
-   "speaker": null,
    "text": "electrification, medicine, the list goes on and on."
   },
   {
    "start": 243.24,
    "end": 245.94,
-   "speaker": null,
    "text": "You don't have to go back very far in time"
   },
   {
    "start": 245.94,
    "end": 249.36,
-   "speaker": null,
    "text": "to when most people lived with backbreaking labor"
   },
   {
    "start": 249.36,
    "end": 252.06,
-   "speaker": null,
    "text": "and short lifespans, and those were the norm."
   },
   {
    "start": 252.44,
    "end": 253.92,
-   "speaker": null,
    "text": "And I think engineering, math, science"
   },
   {
    "start": 253.92,
    "end": 255.56,
-   "speaker": null,
    "text": "has really changed that"
   },
   {
    "start": 255.56,
    "end": 257.24,
-   "speaker": null,
    "text": "and created a better life for people."
   },
   {
    "start": 257.5,
    "end": 258.22,
-   "speaker": null,
    "text": "When would you pick?"
   },
   {
    "start": 258.3,
    "end": 260.46,
-   "speaker": null,
    "text": "When would you live if you could pick a time?"
   },
   {
    "start": 260.94,
    "end": 261.62,
-   "speaker": null,
    "text": "I'm not really sure."
   },
   {
    "start": 261.92,
    "end": 264.08,
-   "speaker": null,
    "text": "I think that you're absolutely correct"
   },
   {
    "start": 264.08,
    "end": 264.94,
-   "speaker": null,
    "text": "that this day and age,"
   },
   {
    "start": 265.04,
    "end": 267.1,
-   "speaker": null,
    "text": "there are so many amazing things that are going on."
   },
   {
    "start": 267.52,
    "end": 269.56,
-   "speaker": null,
    "text": "I'm taking operating systems at the moment."
   },
   {
    "start": 269.9,
    "end": 272.14,
-   "speaker": null,
    "text": "And Dr. Hayes, my professor had mentioned"
   },
   {
    "start": 272.14,
    "end": 273.96,
-   "speaker": null,
    "text": "that there has been an improvement"
   },
   {
    "start": 273.96,
    "end": 275.96,
-   "speaker": null,
    "text": "to something that we're using in class"
   },
   {
    "start": 275.96,
    "end": 279.26,
-   "speaker": null,
    "text": "that happened during our time at Rose,"
   },
   {
    "start": 279.26,
    "end": 280.8,
-   "speaker": null,
    "text": "just in the past couple of years."
   },
   {
    "start": 281.46,
    "end": 283.14,
-   "speaker": null,
    "text": "Just the rate that everything is changing at"
   },
   {
    "start": 283.14,
    "end": 284.26,
-   "speaker": null,
    "text": "is truly incredible."
   },
   {
    "start": 284.26,
    "end": 286.36,
-   "speaker": null,
    "text": "And it's really cool to be able to be a part of that."
   },
   {
    "start": 286.92,
    "end": 287.44,
-   "speaker": null,
    "text": "It is."
   },
   {
    "start": 287.54,
    "end": 292.36,
-   "speaker": null,
    "text": "And the practical impact that has on daily lives is pretty remarkable."
   },
   {
    "start": 292.72,
    "end": 297.54,
-   "speaker": null,
    "text": "You don't have to go back very far to when life was much harsher than it is now."
   },
   {
    "start": 297.94,
    "end": 300.1,
-   "speaker": null,
    "text": "Yeah, I agree as well."
   },
   {
    "start": 300.2,
    "end": 304.02,
-   "speaker": null,
    "text": "Like, I feel like we're just constantly advancing and just moving forward."
   },
   {
    "start": 304.26,
    "end": 308.16,
-   "speaker": null,
    "text": "So if not living now, I would want to live like in the future when it's even like,"
   },
   {
    "start": 308.96,
    "end": 311.48,
-   "speaker": null,
    "text": "it's even way more advanced and we don't have to do anything."
   },
   {
    "start": 311.84,
    "end": 313.22,
-   "speaker": null,
    "text": "Everything is done for us."
   },
   {
    "start": 314.14,
    "end": 314.58,
-   "speaker": null,
    "text": "Absolutely."
   },
   {
    "start": 314.98,
    "end": 319.8,
-   "speaker": null,
    "text": "You do have to wonder what's going to happen because this life would be unimaginable to"
   },
   {
    "start": 319.8,
    "end": 321.94,
-   "speaker": null,
    "text": "someone that was born in the 1900s."
   },
   {
    "start": 322.42,
    "end": 324.36,
-   "speaker": null,
    "text": "I mean, literally, just unimaginable."
   },
   {
    "start": 324.56,
    "end": 326.18,
-   "speaker": null,
    "text": "We're making a podcast right now."
   },
   {
    "start": 326.3,
    "end": 327.76,
-   "speaker": null,
    "text": "They wouldn't even know what a podcast was."
   },
   {
    "start": 327.76,
    "end": 328.06,
-   "speaker": null,
    "text": "This is true."
   },
   {
    "start": 328.28,
    "end": 328.84,
-   "speaker": null,
    "text": "This is true."
   },
   {
    "start": 329.08,
    "end": 329.52,
-   "speaker": null,
    "text": "Absolutely."
   },
   {
    "start": 330.22,
    "end": 334.58,
-   "speaker": null,
    "text": "Okay, a little bit of a change, but how do you think that critical thinking skills and"
   },
   {
    "start": 334.58,
    "end": 338.3,
-   "speaker": null,
    "text": "transferable skills are attained through getting a STEM education?"
   },
   {
    "start": 338.3,
    "end": 345.44,
-   "speaker": null,
    "text": "I think you've touched on it where it's a refining and an improvement of the critical thinking skills."
   },
   {
    "start": 345.96,
    "end": 355.78,
-   "speaker": null,
    "text": "You know, the students that we recruit bring in those sort of skills, the clarity of thought, the ability to gather and analyze data, the ability to be creative."
   },
   {
    "start": 356.28,
    "end": 361.58,
-   "speaker": null,
    "text": "But it's a chance to practice and hone those skills is what happens here."
   },
   {
    "start": 361.84,
    "end": 366.22,
-   "speaker": null,
    "text": "Definitely one of my favorite parts of Rose is all of the labs."
   },
   {
    "start": 366.22,
    "end": 371.18,
-   "speaker": null,
    "text": "almost every one of my classes has a lab in one way or another. And I was working on a lab earlier"
   },
   {
    "start": 371.18,
    "end": 376.96,
-   "speaker": null,
    "text": "today. And even then I learned a different way to think about things that I hadn't thought about"
   },
   {
    "start": 376.96,
    "end": 384.04,
-   "speaker": null,
    "text": "before. Wednesdays are my lab day. I had three labs today. So here we are now. Oh my goodness."
   },
   {
    "start": 384.46,
    "end": 391.2,
-   "speaker": null,
    "text": "The life of a biochemist. Exactly. Because every science class I take has a lab, but I will say"
   },
   {
    "start": 391.2,
    "end": 397.38,
-   "speaker": null,
    "text": "like I agree with the labs being the best part. I think it's just, it's so much more interactive"
   },
   {
    "start": 397.38,
    "end": 403.26,
-   "speaker": null,
    "text": "and independent. And I feel like that's the best way you learn, like, or at least for me. And I"
   },
   {
    "start": 403.26,
    "end": 409.24,
-   "speaker": null,
    "text": "feel like a lot of people here, like learning by doing is like the best way to learn, especially"
   },
   {
    "start": 409.24,
    "end": 415.54,
-   "speaker": null,
    "text": "when you're trying to get a STEM education. Oh, absolutely. And that's been a bit of the"
   },
   {
    "start": 415.54,
    "end": 420.86,
-   "speaker": null,
    "text": "evolution of engineering education. And I think Rose has done a really nice job of that. There"
   },
   {
    "start": 420.86,
    "end": 426.52,
-   "speaker": null,
    "text": "was a time when it was really just sort of lecture and teach the fundamentals was the"
   },
   {
    "start": 426.52,
    "end": 433.84,
-   "speaker": null,
    "text": "primary mechanism of teaching engineering. And then we've integrated more hands-on lab"
   },
   {
    "start": 433.84,
    "end": 439.84,
-   "speaker": null,
    "text": "experiences. And then we've integrated more project experiences as well. I mean, people"
   },
   {
    "start": 439.84,
    "end": 443.94,
-   "speaker": null,
    "text": "use this analogy. I don't know if you guys have heard it before, though. It's almost"
   },
   {
    "start": 443.94,
    "end": 451.64,
-   "speaker": null,
    "text": "as if you have a football team and just give them the playbook and have them work out and"
   },
   {
    "start": 451.64,
    "end": 458.9,
-   "speaker": null,
    "text": "practice the sort of the skills of football if you just have the lectures in class. And then"
   },
   {
    "start": 458.9,
    "end": 465.08,
-   "speaker": null,
    "text": "if you have the labs, it's like scrimmaging and practicing, but then there's also going out and"
   },
   {
    "start": 465.08,
    "end": 472.54,
-   "speaker": null,
    "text": "actually playing the game. And we try to do more of the scrimmaging and practicing and playing the"
   },
   {
    "start": 472.54,
    "end": 478.4,
-   "speaker": null,
    "text": "game, as opposed to just talking about the skills, but actually have you out there trying it out."
   },
   {
    "start": 478.8,
    "end": 481.04,
-   "speaker": null,
    "text": "Labs are like football, basically."
   },
   {
    "start": 481.54,
    "end": 486.56,
-   "speaker": null,
    "text": "Yeah. Yeah. Although it'd be, it's the first time that you actually have to sort of"
   },
   {
    "start": 486.56,
    "end": 490.34,
-   "speaker": null,
    "text": "interact with the material and counter what happens."
   },
   {
    "start": 490.62,
    "end": 491.18,
-   "speaker": null,
    "text": "Yeah, exactly."
   },
   {
    "start": 491.7,
    "end": 493.56,
-   "speaker": null,
    "text": "We try to get students out in the field more."
   },
   {
    "start": 493.8,
    "end": 494.2,
-   "speaker": null,
    "text": "Yeah."
   },
   {
    "start": 494.36,
    "end": 499.7,
-   "speaker": null,
    "text": "And try to get you out actually playing the game, as opposed to just reading about it. But you"
   },
   {
    "start": 499.7,
    "end": 504.46,
-   "speaker": null,
    "text": "actually have to read about it as well. Playing the game is fun. I've gotten to mess with a lot"
   },
   {
    "start": 504.46,
    "end": 510.06,
-   "speaker": null,
    "text": "of fun toys. Yeah, that's true. I've definitely enjoyed myself. And that's what's nice about"
   },
   {
    "start": 510.06,
    "end": 513.3,
-   "speaker": null,
    "text": "having all these design classes and things like that that are incorporated into the curriculum"
   },
   {
    "start": 513.3,
    "end": 518.24,
-   "speaker": null,
    "text": "because it gives you a chance to go from start to finish. How do you design this? What kind of"
   },
   {
    "start": 518.24,
    "end": 523.58,
-   "speaker": null,
    "text": "people are using it? So it has to be whatever it is needs to be designed to work with your target"
   },
   {
    "start": 523.58,
    "end": 526.98,
-   "speaker": null,
    "text": "audience, that kind of stuff. Working through that whole process is definitely rewarding."
   },
   {
    "start": 527.4,
    "end": 527.96,
-   "speaker": null,
    "text": "Yeah, for sure."
   },
   {
    "start": 528.38,
    "end": 532.14,
-   "speaker": null,
    "text": "We've kind of already covered this through some of our other discussion, but how do you"
   },
   {
    "start": 532.14,
    "end": 537.38,
-   "speaker": null,
    "text": "feel that a Rose-Hulman education, or Rose-Hulman as a whole even, helps its students accomplish"
   },
   {
    "start": 537.38,
    "end": 541.36,
-   "speaker": null,
    "text": "all of these things, all of these different skills, all of this critical thinking impacting"
   },
   {
    "start": 541.36,
    "end": 541.96,
-   "speaker": null,
    "text": "society?"
   },
   {
    "start": 542.36,
    "end": 543.14,
-   "speaker": null,
    "text": "I think you're right."
   },
   {
    "start": 543.18,
    "end": 548.18,
-   "speaker": null,
    "text": "I think we have kind of covered that ground, but we do provide the fundamental knowledge"
   },
   {
    "start": 548.18,
    "end": 554.04,
-   "speaker": null,
    "text": "and then we give you a chance to exercise those skills, be it in labs or projects or"
   },
   {
    "start": 554.04,
    "end": 555.7,
-   "speaker": null,
    "text": "other external engagements."
   },
   {
    "start": 555.7,
+   "end": 566.8,
+   "text": "Yeah, I think Rose is really good. Everyone comes here for STEM, you know, I think if you want to pursue STEM. We also mentioned earlier how Rose definitely throws some challenges at you."
+  },
+  {
+   "start": 566.8,
    "end": 574.04,
-   "speaker": null,
-   "text": "Yeah, I think Rose is really good. Everyone comes here for STEM, you know, I think if you want to pursue STEM. We also mentioned earlier how Rose definitely throws some challenges at you. But like, in the end, that's kind of the whole point, because that's what you need in order to get a great STEM education."
+   "text": "But like, in the end, that's kind of the whole point, because that's what you need in order to get a great STEM education."
   },
   {
    "start": 574.94,
    "end": 580.9,
-   "speaker": null,
    "text": "Overall, what would you say your advice is to future college students and families?"
   },
   {
    "start": 581.46,
    "end": 586.92,
-   "speaker": null,
    "text": "And why, if they're at all interested, that they should definitely pursue a degree in STEM?"
   },
   {
    "start": 587.66,
    "end": 592.58,
-   "speaker": null,
    "text": "Ah, well, first, I guess I wouldn't want to just wave away the at all interested."
   },
   {
    "start": 593.0,
    "end": 597.46,
-   "speaker": null,
    "text": "I mean, I think it really, it should align with your passion and what you want to do."
   },
   {
    "start": 597.46,
    "end": 602.78,
-   "speaker": null,
    "text": "You know, there's lots of wonderful careers out there, with STEM careers being one of them."
   },
   {
    "start": 602.78,
    "end": 607.28,
-   "speaker": null,
    "text": "And I think a person's interest and passion should align with that."
   },
   {
    "start": 607.52,
    "end": 610.1,
-   "speaker": null,
    "text": "And so, first, just to be clear about that."
   },
   {
    "start": 610.74,
    "end": 616.2,
-   "speaker": null,
    "text": "But I think there's a couple of different ways to look at why you'd want to study STEM."
   },
   {
    "start": 616.38,
    "end": 622.14,
-   "speaker": null,
    "text": "I think there's some really pragmatic reasons that everyone seems to be aware of."
   },
   {
    "start": 622.32,
    "end": 626.98,
-   "speaker": null,
    "text": "You know, there's good careers in engineering, math, science, and provides a nice foundation for other careers."
   },
   {
    "start": 626.98,
    "end": 631.78,
-   "speaker": null,
    "text": "and so that you clearly have that, you know, that sort of the return on investment argument"
   },
   {
    "start": 631.78,
    "end": 638.06,
-   "speaker": null,
    "text": "stands up really well. And as far as advice to students, I'd encourage them not to overlook"
   },
   {
    "start": 638.06,
    "end": 644.12,
-   "speaker": null,
    "text": "what appears to be mundane at first. For instance, like I designed refrigerators"
   },
   {
    "start": 644.12,
    "end": 649.74,
-   "speaker": null,
    "text": "for almost six years, but it sounds pretty mundane designing refrigerators. I mean, like I can,"
   },
   {
    "start": 649.74,
    "end": 655.14,
-   "speaker": null,
    "text": "I can just see the excitement in your eyes about refrigerators, but it turned out to be really cool"
   },
   {
    "start": 655.14,
    "end": 664.18,
-   "speaker": null,
    "text": "and impactful. In the 90s, there was probably a community of 100 refrigerator design engineers"
   },
   {
    "start": 664.18,
    "end": 669.0,
-   "speaker": null,
    "text": "across a couple of companies in the U.S. And at that point in time, if I remember correctly,"
   },
   {
    "start": 669.42,
    "end": 677.82,
-   "speaker": null,
    "text": "U.S. household refrigerators consumed about 15% of household electricity. And over a course of"
   },
   {
    "start": 677.82,
    "end": 683.22,
-   "speaker": null,
    "text": "about 10 years, we cut the energy consumption of all refrigerators in half. So when you're"
   },
   {
    "start": 683.22,
    "end": 690.48,
-   "speaker": null,
    "text": "starting to talk about seven, 8% of all domestic energy consumption for households. That's pretty"
   },
   {
    "start": 690.48,
    "end": 694.8,
-   "speaker": null,
    "text": "impressive, really. It's something that was a lot of fun. And it's just a lot of fun to go to"
   },
   {
    "start": 694.8,
    "end": 700.58,
-   "speaker": null,
    "text": "a big box store and see something you design sitting there. But so my advice would be to"
   },
   {
    "start": 700.58,
    "end": 706.5,
-   "speaker": null,
    "text": "not overlook the mundane or what apparently is mundane. But back to the why study STEM,"
   },
   {
    "start": 706.5,
    "end": 720.84,
-   "speaker": null,
    "text": "There is this pragmatic side, you know, the return on investment argument. There's also, I think, a really good and more abstract reason is just to create a better life for people."
   },
   {
    "start": 720.84,
    "end": 730.06,
-   "speaker": null,
    "text": "You know, engineers, mathematicians, and scientists, as I mentioned earlier, are central to creating a better situation for people in society."
   },
   {
    "start": 730.68,
    "end": 738.56,
-   "speaker": null,
    "text": "And so I think there's that more sort of abstract overall good that can be done by engineer, mathematician, and scientist."
   },
   {
    "start": 739.56,
    "end": 749.06,
-   "speaker": null,
    "text": "And then the other thing, and people will sometimes roll their eyes at me when I say this, but I think a lot of students here really get this and understand this."
   },
   {
    "start": 749.06,
    "end": 755.26,
-   "speaker": null,
    "text": "it's a chance to create something beautiful. Like most people don't see engineering as a"
   },
   {
    "start": 755.26,
    "end": 761.42,
-   "speaker": null,
    "text": "creative endeavor. I do. I see engineering as a creative endeavor. And it may not always be"
   },
   {
    "start": 761.42,
    "end": 767.04,
-   "speaker": null,
    "text": "beautiful in the aesthetic sense, even though it is sometimes. There's beauty in an object"
   },
   {
    "start": 767.04,
    "end": 774.04,
-   "speaker": null,
    "text": "that's perfectly suited for its intended purpose. Absolutely. Yeah. Yeah. And it makes me,"
   },
   {
    "start": 774.04,
    "end": 777.98,
-   "speaker": null,
    "text": "I'm just so happy to see both of you shake your heads with that."
   },
   {
    "start": 778.5,
    "end": 781.62,
-   "speaker": null,
    "text": "We gave an alumni award to a guy named Justin Smith."
   },
   {
    "start": 781.74,
    "end": 787.38,
-   "speaker": null,
    "text": "He's an alum from here, Rose alum, Senior Director at SpaceX for Guidance Navigation"
   },
   {
    "start": 787.38,
    "end": 793.96,
-   "speaker": null,
    "text": "Controls, and he shared a video of the first time that a SpaceX recovered rockets, and"
   },
   {
    "start": 793.96,
    "end": 796.98,
-   "speaker": null,
    "text": "he was sort of a central player in creating that."
   },
   {
    "start": 797.5,
    "end": 802.04,
-   "speaker": null,
    "text": "I don't know if you've seen this, where the rocket turns around, comes back, and lands"
   },
   {
    "start": 802.04,
    "end": 808.8,
-   "speaker": null,
    "text": "softly and they can recover and reuse the rocket stage. And for me to see all those systems"
   },
   {
    "start": 808.8,
    "end": 815.42,
-   "speaker": null,
    "text": "interact in this coordinated dance to return that rocket, it was kind of eye-wateringly beautiful"
   },
   {
    "start": 815.42,
    "end": 822.36,
-   "speaker": null,
    "text": "to me. I mean, I think it was something of beauty. And there's an opportunity for engineers,"
   },
   {
    "start": 822.62,
    "end": 827.96,
-   "speaker": null,
    "text": "mathematicians, and scientists to create that kind of beauty. And so I, you know, aside from"
   },
   {
    "start": 827.96,
    "end": 833.5,
-   "speaker": null,
    "text": "the return on investment argument, the ones that I get really excited about are the students who"
   },
   {
    "start": 833.5,
    "end": 837.34,
-   "speaker": null,
    "text": "like see that beauty. And it just made me really happy to see both of you shake your heads with"
   },
   {
    "start": 837.34,
    "end": 841.96,
-   "speaker": null,
    "text": "that. I don't know. Does that, does that resonate with you two at all? Absolutely. I've, I mean,"
   },
   {
    "start": 841.96,
    "end": 846.76,
-   "speaker": null,
    "text": "I've talked to employers, I've talked to other students and especially in the realm of computer"
   },
   {
    "start": 846.76,
    "end": 853.58,
-   "speaker": null,
    "text": "engineering and such, the feeling never fades of the, or the, the excitement never fades when"
   },
   {
    "start": 853.58,
    "end": 857.98,
-   "speaker": null,
    "text": "something works like it's supposed to for the first time yeah you're programming something and"
   },
   {
    "start": 857.98,
    "end": 865.42,
-   "speaker": null,
    "text": "that little led turns on it's it's it's such an incredible feeling because you've taken something"
   },
   {
    "start": 865.42,
    "end": 870.68,
-   "speaker": null,
    "text": "regardless of how complicated it is and you've you've made something happen in the world even"
   },
   {
    "start": 870.68,
    "end": 875.9,
-   "speaker": null,
    "text": "if it's just an led turning on it's a start yeah i mean once again edison he literally turned on"
   },
   {
    "start": 875.9,
    "end": 882.02,
-   "speaker": null,
    "text": "the light and that was an incredible thing for the time so i i definitely agree that it's there"
   },
   {
    "start": 882.02,
    "end": 887.86,
-   "speaker": null,
    "text": "is something beautiful about how everything seems to mesh together in such a perfect way once when"
   },
   {
    "start": 887.86,
    "end": 892.86,
-   "speaker": null,
    "text": "you've gone through and designed something like that yeah yeah it's like our own form of art i"
   },
   {
    "start": 892.86,
    "end": 897.98,
-   "speaker": null,
    "text": "feel like because i definitely get that i feel like more with the straight science it's a little"
   },
   {
    "start": 897.98,
    "end": 902.7,
-   "speaker": null,
    "text": "different because you're not normally looking for one specific result you know whatever result you"
   },
   {
    "start": 902.7,
    "end": 909.54,
-   "speaker": null,
    "text": "get like you go based off that you know but i am getting a minor in data science so i'm taking my"
   },
   {
    "start": 909.54,
    "end": 916.08,
-   "speaker": null,
    "text": "first like CS classes and I will completely agree with that like when you get something to work"
   },
   {
    "start": 916.08,
    "end": 920.66,
-   "speaker": null,
    "text": "and one of those softwares when you program something to work and you like pass all the tests"
   },
   {
    "start": 920.66,
    "end": 926.32,
-   "speaker": null,
    "text": "I don't think I've ever been happier in my entire life I know exactly what you mean it's so relieving"
   },
   {
    "start": 926.32,
    "end": 933.72,
-   "speaker": null,
    "text": "and it's very accomplishing but like and there definitely is places like that in science but I"
   },
   {
    "start": 933.72,
    "end": 938.64,
-   "speaker": null,
    "text": "just feel like it's definitely seen a lot in technology but you know there's definitely good"
   },
   {
    "start": 938.64,
    "end": 944.2,
-   "speaker": null,
    "text": "points where like, there's normally a purpose of the lab that I'm doing. And the whole point of"
   },
   {
    "start": 944.2,
    "end": 949.34,
-   "speaker": null,
    "text": "the lab is to get there, but whether or not you get there, like you still write about it, but it"
   },
   {
    "start": 949.34,
    "end": 954.52,
-   "speaker": null,
    "text": "definitely is a lot nicer and a lot more accomplishing when I do complete what was supposed"
   },
   {
    "start": 954.52,
    "end": 960.68,
-   "speaker": null,
    "text": "to be done for the lab. Yeah. One of the things I think our faculty do really well is work in"
   },
   {
    "start": 960.68,
    "end": 966.74,
-   "speaker": null,
    "text": "this creative aspect and give you a chance to exercise your creativity. And I'm going to borrow"
   },
   {
    "start": 966.74,
    "end": 971.62,
-   "speaker": null,
    "text": "your phrase. That's our own form of art. I like that. Absolutely. Because if we're talking from"
   },
   {
    "start": 971.62,
    "end": 976.9,
-   "speaker": null,
    "text": "a drawing standpoint, I can't do much, but I can make some really pretty circuits if anyone needs"
   },
   {
    "start": 976.9,
    "end": 984.12,
-   "speaker": null,
    "text": "those. Yeah. It's unfair when people here are like really good artists. Cause it's like, how"
   },
   {
    "start": 984.12,
    "end": 988.84,
-   "speaker": null,
    "text": "can you be good at everything now? How can you be a STEM major and also an insane artist? Like"
   },
   {
    "start": 988.84,
    "end": 995.2,
-   "speaker": null,
    "text": "that's not fair. We each have our own things though. Absolutely. Absolutely. Yeah, I do."
   },
   {
    "start": 995.2,
    "end": 998.94,
-   "speaker": null,
    "text": "I'm glad that you see the beauty in it. I mean, because it does, it takes a trained eye"
   },
   {
    "start": 998.94,
    "end": 1003.16,
-   "speaker": null,
    "text": "to see the beauty in a lot of what we do. And I'm glad you see that."
   },
   {
    "start": 1003.38,
    "end": 1008.06,
-   "speaker": null,
    "text": "And especially as you go along in classes, I mean, that eye-watering beauty type thing,"
   },
   {
    "start": 1008.34,
    "end": 1012.52,
-   "speaker": null,
    "text": "the amount of times when I've had that kind of eureka moment when you realize, oh, that's how"
   },
   {
    "start": 1012.52,
    "end": 1018.6,
-   "speaker": null,
    "text": "this like item XYZ works. You never, a lot of times you don't think about how does that little"
   },
   {
    "start": 1018.6,
    "end": 1022.78,
-   "speaker": null,
    "text": "thing where you tap the credit card and it magically lets you pay work? Or how does things"
   },
   {
    "start": 1022.78,
    "end": 1026.76,
-   "speaker": null,
    "text": "like this work, we're talking to each other over the internet and different rooms and the whole"
   },
   {
    "start": 1026.76,
    "end": 1032.22,
-   "speaker": null,
    "text": "nine yards. And when you actually realize the amount of things that have to go together to"
   },
   {
    "start": 1032.22,
    "end": 1037.38,
-   "speaker": null,
    "text": "make something like that happen and how flawlessly it all goes together, it definitely changes your"
   },
   {
    "start": 1037.38,
    "end": 1042.92,
-   "speaker": null,
    "text": "perspective on things. I also still don't know how some of that works, but I would agree as well."
   },
   {
    "start": 1043.72,
    "end": 1048.96,
-   "speaker": null,
    "text": "There's different parts. I think just overall topic we're kind of getting to is just STEM is"
   },
   {
    "start": 1048.96,
    "end": 1057.3,
-   "speaker": null,
    "text": "so rewarding like just of a major of a passion of a career like it's just there's always something"
   },
   {
    "start": 1057.3,
    "end": 1062.08,
-   "speaker": null,
    "text": "different it's never the same day over and over again like you're always doing something different"
   },
   {
    "start": 1062.08,
    "end": 1069.08,
-   "speaker": null,
    "text": "and it's just it makes it really it's pretty fun overall I'd say it's fun absolutely I immensely"
   },
   {
    "start": 1069.08,
    "end": 1074.6,
-   "speaker": null,
    "text": "enjoy myself here doing all this kind of stuff and and especially with STEM another thing to"
   },
   {
    "start": 1074.6,
    "end": 1078.88,
-   "speaker": null,
    "text": "definitely keep in mind if you're thinking about pursuing a degree in STEM is that there's a lot"
   },
   {
    "start": 1078.88,
    "end": 1084.48,
-   "speaker": null,
    "text": "of places a singular degree can take you. Yeah. So say you get a degree in mechanical engineering,"
   },
   {
    "start": 1084.72,
    "end": 1088.18,
-   "speaker": null,
    "text": "maybe go into robotics, maybe go into manufacturing, maybe you go into"
   },
   {
    "start": 1088.18,
    "end": 1094.5,
-   "speaker": null,
    "text": "a specific subset of production lines and that kind of stuff. There's about a bajillion and a"
   },
   {
    "start": 1094.5,
    "end": 1101.12,
-   "speaker": null,
    "text": "half places you can take a career. I'd broaden it out a lot more than that. I mean, law, medicine,"
   },
   {
    "start": 1101.84,
    "end": 1106.38,
-   "speaker": null,
    "text": "business. Oh, that's also true. Yeah. Patent lawyers and things like that. It's one of the"
   },
   {
    "start": 1106.38,
    "end": 1110.86,
-   "speaker": null,
    "text": "nice things, or even, not even just patent law, just the, although that's a really good one."
   },
   {
    "start": 1111.28,
    "end": 1117.74,
-   "speaker": null,
    "text": "The skills you develop provide a nice foundation for just almost any career. That's one of the"
   },
   {
    "start": 1117.74,
    "end": 1123.88,
-   "speaker": null,
    "text": "nice aspects of it. Yeah. I definitely think you can go any direction. I mean, like, personally,"
   },
   {
    "start": 1124.06,
    "end": 1128.8,
-   "speaker": null,
    "text": "like, I want to go into forensics eventually, but like, I know a ton of the other science"
   },
   {
    "start": 1128.8,
    "end": 1134.46,
-   "speaker": null,
    "text": "majors, we all want to go different places. So like, that's just so interesting to see. And all"
   },
   {
    "start": 1134.46,
    "end": 1139.32,
-   "speaker": null,
    "text": "the STEM majors in general, like it's pretty rare that you get two people who want to go into the"
   },
   {
    "start": 1139.32,
    "end": 1145.38,
-   "speaker": null,
    "text": "exact same thing, which is pretty nice. It gives you a baseline to go in like any direction that"
   },
   {
    "start": 1145.38,
    "end": 1152.3,
-   "speaker": null,
    "text": "you want to. One key opens up a lot of doors. Exactly. Do you have any final words of advice"
   },
   {
    "start": 1152.3,
    "end": 1161.18,
-   "speaker": null,
    "text": "or any final words in general before we wrap this episode up? No, other than thanks for inviting"
   },
   {
    "start": 1161.18,
    "end": 1166.48,
-   "speaker": null,
    "text": "me. I'm thrilled to have been the first guest. I didn't know. Yeah, absolutely. You set a very"
   },
   {
    "start": 1166.48,
    "end": 1173.38,
-   "speaker": null,
    "text": "high bar for the future guests on the podcast here. I think that kind of wraps up our first"
   },
   {
    "start": 1173.38,
    "end": 1179.64,
-   "speaker": null,
    "text": "episode about STEM as a whole and just why you should choose STEM and the many, many, many"
   },
   {
    "start": 1179.64,
    "end": 1185.32,
-   "speaker": null,
    "text": "careers that STEM can take you to. Next episode, we will be talking about all kinds of new STEM"
   },
   {
    "start": 1185.32,
    "end": 1191.28,
-   "speaker": null,
    "text": "related things. So make sure you join back in then. Dr. Stamper, thank you again. You were an"
   },
   {
    "start": 1191.28,
    "end": 1196.08,
-   "speaker": null,
    "text": "amazing guest. We were very happy to have you. I'm thrilled to be here. Thanks for inviting me."
   }
  ]
