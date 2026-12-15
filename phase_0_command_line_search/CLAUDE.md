@@ -46,7 +46,7 @@ Use only the standard library where we can: `urllib` and `xml.etree.ElementTree`
 - Benchmark a few episodes with `--limit` before a full run, then hand the full-run command to a human; it can take a day. Put logs in `data/logs/`.
 
 **s4**
-- `chunk_segments(segments, size, overlap)` returns `(first, last)` segment-index pairs: add whole segments until the next would pass `size`, then back up about `overlap` characters of whole segments.
+- `chunk_segments(segments, size, overlap)` returns `(first, last)` segment-index pairs: add whole segments until the next would pass `size`, then back up at least `overlap` characters of whole segments (less only if the next segment wouldn't fit). Every chunk moves forward.
 - Sizes are characters, not tokens. Overlap: 100 for size 500, 150 for size 1000.
 - Transcripts have no header, so s4 adds header lines from `episodes.json` before chunking: `Podcast episode title: …`, then `Podcast episode description: …` (long descriptions: more lines of at most 300 characters), `start = end = 0`. The header is chunked on its own, so chunk `000` never mixes title and talk.
 - Chunk: `{id, folder_name, filename, text, start, end, segment_first, segment_last}`, `id = {folder_name}/{filename}/{NNN}`.
